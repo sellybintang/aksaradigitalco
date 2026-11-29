@@ -1099,3 +1099,5 @@ body.u-opened .dk-world, .u-shot .dk-world { opacity: 1; }
 /* mode foto katalog (?shot=…): sampul langsung dalam keadaan akhir, tanpa menunggu animasi pembuka */
 .u-shot .nu-cover .nu-lay, .u-shot .nu-cover .dk-veil, .u-shot .nu-cover .lw-sparks,
 .u-shot .nu-cover .nu-cover__text > *, .u-shot .nu-cover .dk-cover__aksi { animation: none !important; opacity: 1 !important; filter: none !important; }
+/* tampilan gulir (video produk): sampul memudar sendiri setelah menyelam */
+.nu-cover.dk-pudar { transition: opacity .7s ease; opacity: 0; pointer-events: none; }

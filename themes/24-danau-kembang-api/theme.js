@@ -428,9 +428,16 @@ ${secs}
       // seperti akhir video referensi: teks memudar, bingkai bunga & lampu "terlewati" kamera,
       // lalu kamera menyelam ke danau — disambung panorama yang sama di belakang halaman isi
       const cover = root.querySelector('#cover');
-      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return Promise.resolve();
+      // sampul disembunyikan setelah selesai: di mode slide mesin memudarkannya dulu (±1,2 dtk),
+      // di tampilan gulir (?rekam=1 untuk video produk) sampul harus hilang sendiri agar isi undangan terlihat
+      const slide = () => document.body.classList.contains('u-slide');
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) { setTimeout(() => cover.classList.add('is-gone'), slide() ? 1300 : 0); return Promise.resolve(); }
       cover.classList.add('dk-masuk');
-      return new Promise((ok) => setTimeout(ok, 1150));
+      return new Promise((ok) => setTimeout(() => {
+        ok();
+        if (slide()) setTimeout(() => cover.classList.add('is-gone'), 1400);
+        else { cover.classList.add('dk-pudar'); setTimeout(() => cover.classList.add('is-gone'), 700); }
+      }, 1150));
     },
   };
 })();
