@@ -1059,3 +1059,40 @@ body.u-opened .dk-world, .u-shot .dk-world { opacity: 1; }
 .nu-cover .dk-lay--danau { animation: dk-pan 4.4s .2s both cubic-bezier(.45,.05,.3,1), dk-maju 30s 4.6s ease-out forwards; }
 @keyframes dk-maju { from { transform: scale(1); } to { transform: scale(1.05); } }
 .nu-cover .dk-lay--kolibri { top: -10% !important; }  /* kolibri sedikit naik agar tidak menyentuh "THE WEDDING OF" */
+
+/* =====================================================================
+   Pembukaan 3D halus seperti video referensi (tanpa tirai):
+   0–4,2 dtk  kamera meluncur pelan menyusuri danau (zoom dekat, kecepatan rata)
+   4,2–6,4    kamera mundur; kabut terang muncul
+   4,8–6,8    lapisan depan masuk "dari dekat kamera": besar & buram → pas & tajam (tanpa pantulan)
+   6,4–8,6    teks: The Wedding of → nama (buram → tajam) → tanggal → tamu → tombol
+   ===================================================================== */
+.nu-cover .nu-panel, .nu-cover .pr-panel { display: none !important; }
+.nu-cover .dk-lay--danau { transform-origin: 50% 64%;
+  animation: dk-luncur 4.2s 0s both cubic-bezier(.37,0,.63,1), dk-mundur 2.2s 4.2s forwards cubic-bezier(.33,0,.15,1), dk-maju 30s 6.4s ease-out forwards !important; }
+@keyframes dk-luncur { 0% { transform: scale(1.62) translateX(15%); opacity: .2; } 10% { opacity: 1; } 100% { transform: scale(1.62) translateX(-11%); opacity: 1; } }
+@keyframes dk-mundur { from { transform: scale(1.62) translateX(-11%); } to { transform: scale(1) translateX(0); } }
+.nu-cover .dk-veil { animation: dk-fade 2s 4.6s both !important; }
+/* lapisan depan masuk dari dekat kamera */
+@keyframes dk-dekat { from { opacity: 0; transform: scale(var(--s0, 1.35)); filter: blur(7px); } 55% { opacity: 1; } to { opacity: 1; transform: none; filter: none; } }
+.nu-cover .dk-lay--lampu { --s0: 1.5; transform-origin: 50% 70%; animation: dk-dekat 2s 4.8s both cubic-bezier(.16,.84,.3,1) !important; }
+.nu-cover .dk-lay--kembang { --s0: 1.25; transform-origin: 50% 68%; animation: dk-dekat 2s 5.1s both cubic-bezier(.16,.84,.3,1), dk-twinkle 2.6s 7.2s ease-in-out infinite !important; }
+.nu-cover .dk-lay--kanopi { --s0: 1.45; transform-origin: 50% 0; animation: dk-dekat 2.1s 4.95s both cubic-bezier(.16,.84,.3,1), nu-sway 6.5s 7.1s ease-in-out infinite !important; }
+.nu-cover .dk-lay--kolibri { --s0: 1.6; transform-origin: 50% 20%; animation: dk-dekat 2.2s 5.4s both cubic-bezier(.16,.84,.3,1), dk-hover 3.2s 7.6s ease-in-out infinite !important; }
+.nu-cover .dk-lay--bunga { --s0: 1.4; transform-origin: 50% 100%; animation: dk-dekat 2s 5.2s both cubic-bezier(.16,.84,.3,1) !important; }
+.nu-cover .lw-sparks { opacity: 0; animation: dk-fade 1.5s 6.6s both; }
+/* teks */
+.nu-cover .nu-cover__text > .nu-cover__sub { animation: nu-t-in 1.2s 6.4s both !important; }
+.nu-cover .nu-cover__text > .nu-cover__names { animation: nu-blur-in 1.6s 6.8s both !important; }
+.nu-cover .nu-cover__text > .nu-cover__date { animation: nu-t-in 1.1s 7.6s both !important; }
+.nu-cover .nu-cover__text > .nu-cover__guest { animation: nu-t-in 1.1s 7.9s both !important; }
+.nu-cover .dk-cover__aksi { animation: nu-t-in 1.3s 8.4s both !important; }
+
+/* buka undangan: teks memudar, bingkai "terlewati" kamera, kamera menyelam ke danau */
+.nu-cover.dk-masuk .nu-cover__text, .nu-cover.dk-masuk .dk-cover__aksi { transition: opacity .6s ease, filter .6s ease; opacity: 0; filter: blur(6px); }
+.nu-cover.dk-masuk .dk-lay--danau { animation: none !important; transform: scale(1.3); transition: transform 1.15s cubic-bezier(.55,0,.25,1); }
+.nu-cover.dk-masuk .dk-lay--kanopi { animation: none !important; transform-origin: 50% 0; transform: scale(1.7); opacity: 0; transition: transform 1.1s cubic-bezier(.55,0,.25,1), opacity 1s ease; }
+.nu-cover.dk-masuk .dk-lay--bunga { animation: none !important; transform-origin: 50% 100%; transform: scale(1.6); opacity: 0; transition: transform 1.1s cubic-bezier(.55,0,.25,1), opacity 1s ease; }
+.nu-cover.dk-masuk .dk-lay--lampu, .nu-cover.dk-masuk .dk-lay--kembang { animation: none !important; transform-origin: 50% 66%; transform: scale(1.8); opacity: 0; transition: transform 1.1s cubic-bezier(.55,0,.25,1), opacity .9s ease; }
+.nu-cover.dk-masuk .dk-lay--kolibri { animation: none !important; transform: translateY(-14%) scale(1.3); opacity: 0; transition: transform 1.1s ease, opacity .8s ease; }
+.nu-cover.dk-masuk .dk-veil { animation: none !important; opacity: .45; transition: opacity 1s ease; }

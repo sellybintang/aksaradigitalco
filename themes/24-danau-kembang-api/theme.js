@@ -318,7 +318,7 @@ ${secs}
       const world = root.querySelector('.dk-world');
       if (world) {
         const halaman = [...root.querySelectorAll('#main > *')];
-        const KAMERA = [[1, 0], [1.14, -7], [1.24, 6], [1.32, -5], [1.2, 8], [1.28, -8], [1.12, 4], [1.36, 0]];
+        const KAMERA = [[1.08, 0], [1.14, -7], [1.24, 6], [1.32, -5], [1.2, 8], [1.28, -8], [1.12, 4], [1.36, 0]];
         const diam = document.documentElement.classList.contains('u-shot') || matchMedia('(prefers-reduced-motion: reduce)').matches;
         const aktif = () => {
           if (document.body.classList.contains('u-slide')) return Math.max(0, halaman.findIndex((s) => s.classList.contains('u-slide-on')));
@@ -326,7 +326,8 @@ ${secs}
           halaman.forEach((s, i) => { const r = s.getBoundingClientRect(); const d = Math.abs(r.top + r.height / 2 - innerHeight / 2); if (d < jarak) { jarak = d; best = i; } });
           return best;
         };
-        let z = 1, x = 0, px = 0, py = 0, tpx = 0, tpy = 0;
+        // mulai dari posisi kamera saat sampul "menyelam" (zoom 1.3), lalu mundur pelan ke halaman pertama
+        let z = 1.3, x = 0, px = 0, py = 0, tpx = 0, tpy = 0;
         addEventListener('pointermove', (e) => { tpx = e.clientX / innerWidth * 2 - 1; tpy = e.clientY / innerHeight * 2 - 1; }, { passive: true });
         addEventListener('deviceorientation', (e) => { if (e.gamma != null) { tpx = Math.max(-1, Math.min(1, e.gamma / 25)); tpy = Math.max(-1, Math.min(1, (e.beta - 45) / 30)); } }, { passive: true });
         const kamera = () => {
@@ -424,13 +425,12 @@ ${secs}
     },
 
     onOpen(root) {
-      // kertas batik bersobek menutup, lalu tersibak lagi memperlihatkan isi undangan
+      // seperti akhir video referensi: teks memudar, bingkai bunga & lampu "terlewati" kamera,
+      // lalu kamera menyelam ke danau — disambung panorama yang sama di belakang halaman isi
       const cover = root.querySelector('#cover');
-      cover.classList.add('is-closing');
-      return new Promise((ok) => {
-        setTimeout(() => { cover.classList.add('is-open'); ok(); }, 950);
-        setTimeout(() => cover.classList.add('is-gone'), 2300);
-      });
+      if (matchMedia('(prefers-reduced-motion: reduce)').matches) return Promise.resolve();
+      cover.classList.add('dk-masuk');
+      return new Promise((ok) => setTimeout(ok, 1150));
     },
   };
 })();
