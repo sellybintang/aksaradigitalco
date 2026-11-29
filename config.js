@@ -2,7 +2,7 @@
 // Selama apiUrl kosong, hanya undangan demo (folder demo-data/) yang bisa dibuka.
 window.UNDANGAN_CONFIG = {
   apiUrl: 'https://script.google.com/macros/s/AKfycbygb6WUZUU9MsdT9HKMSZNLtZX0U5YOu0s2VvNXQzmat8BznOeKDYksaTVckUgs0kcB-w/exec',
-  brand: 'Aksara Digital',      // muncul kecil di footer & gambar katalog
+  brand: 'Aksara Digital Co',      // muncul kecil di footer & gambar katalog
   domain: 'aksaradigitalco.pages.dev', // contoh link di gambar katalog "nama tamu"
   timezone: 'Asia/Jakarta',     // untuk tombol "Simpan ke Kalender"
   musikDefault: '/assets/music/undangan-digital.mp3',   // dipakai bila kolom musik kosong & tema tidak punya musik bawaan

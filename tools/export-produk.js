@@ -55,7 +55,7 @@ const PRODUK = {
   'jawa/hijau/tf': '21-prambanan~tanpa-foto',
   'istana/hijau/df': '22-taman-istana',
   'wisteria/ungu/df': '23-lembah-wisteria',
-  'danau/tosca/df': '24-danau-kembang-api',
+  'wisteria/angsa/df': '24-danau-kembang-api',
 };
 
 // keunikan tiap tema (untuk deskripsi)

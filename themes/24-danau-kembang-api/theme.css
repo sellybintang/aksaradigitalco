@@ -1096,3 +1096,6 @@ body.u-opened .dk-world, .u-shot .dk-world { opacity: 1; }
 .nu-cover.dk-masuk .dk-lay--lampu, .nu-cover.dk-masuk .dk-lay--kembang { animation: none !important; transform-origin: 50% 66%; transform: scale(1.8); opacity: 0; transition: transform 1.1s cubic-bezier(.55,0,.25,1), opacity .9s ease; }
 .nu-cover.dk-masuk .dk-lay--kolibri { animation: none !important; transform: translateY(-14%) scale(1.3); opacity: 0; transition: transform 1.1s ease, opacity .8s ease; }
 .nu-cover.dk-masuk .dk-veil { animation: none !important; opacity: .45; transition: opacity 1s ease; }
+/* mode foto katalog (?shot=…): sampul langsung dalam keadaan akhir, tanpa menunggu animasi pembuka */
+.u-shot .nu-cover .nu-lay, .u-shot .nu-cover .dk-veil, .u-shot .nu-cover .lw-sparks,
+.u-shot .nu-cover .nu-cover__text > *, .u-shot .nu-cover .dk-cover__aksi { animation: none !important; opacity: 1 !important; filter: none !important; }
