@@ -1032,3 +1032,30 @@ body.u-opened .dk-world, .u-shot .dk-world { opacity: 1; }
   background: linear-gradient(rgba(248,243,236,0) 0, rgba(248,243,236,.76) 12%, rgba(248,243,236,.8) 88%, rgba(248,243,236,0) 100%); }
 .nu-sec--dark::before {
   background: linear-gradient(rgba(20,40,34,0) 0, rgba(20,40,34,.7) 12%, rgba(20,40,34,.74) 88%, rgba(20,40,34,0) 100%); }
+
+/* =====================================================================
+   Sampul (opening) versi spesifikasi: teks di tengah layar, tombol terpisah di bawah
+   ===================================================================== */
+.nu-cover__text { left: 7% !important; right: 7% !important; top: 50% !important; transform: translateY(-52%); color: #232c28; }
+.nu-cover__text::before { inset: -8cqw -6cqw; background: radial-gradient(closest-side, rgba(252,249,244,.9), rgba(252,249,244,.62) 58%, transparent); }
+.nu-cover__sub { font: 500 3.6cqw/1.2 var(--serif) !important; font-style: normal !important; text-transform: uppercase !important;
+  letter-spacing: .2em !important; color: #a17842 !important; margin-bottom: 2.5cqw !important; }
+.nu-cover__names { margin: 0 !important; font: 400 17cqw/.82 var(--script) !important; color: #232c28 !important;
+  text-shadow: 0 2px 12px rgba(252,249,244,.95), 0 0 2px rgba(252,249,244,.9) !important; }
+.nu-cover__names span { margin: 1.5cqw 0; }
+.nu-cover__names em { font: 300 9cqw/1 var(--serif) !important; font-style: normal !important; color: #a17842 !important; margin: 1cqw 0 !important; }
+.nu-cover__date { margin-top: 5.5cqw !important; font: 500 3.6cqw var(--serif) !important; letter-spacing: .14em !important; text-transform: uppercase; color: #6f7672 !important; }
+.nu-cover__guest { margin: 7cqw 0 0 !important; padding: 0 !important; background: none !important; border: 0 !important; display: grid; gap: 1cqw; }
+.nu-cover__guest small { font: 500 3.9cqw/1.4 var(--serif) !important; letter-spacing: 0 !important; text-transform: none !important; color: #232c28 !important; }
+.nu-cover__guest b { font: 700 4.7cqw/1.25 var(--serif) !important; color: #a17842 !important; }
+/* tombol buka: terpisah di bawah, pil hijau tua bergaris emas */
+.dk-cover__aksi { position: absolute; z-index: 7; left: 0; right: 0; bottom: 10%; display: flex; justify-content: center; pointer-events: none; }
+.dk-cover__aksi .dk-btn-buka { pointer-events: auto; padding: 3.4cqw 9cqw; border-radius: 999px; background: #1a3029; color: #fff;
+  border: 1px solid #a17842; box-shadow: 0 10px 24px rgba(14,21,18,.35);
+  font: 600 3cqw var(--sans); letter-spacing: .16em; text-transform: uppercase; transition: background .3s ease, color .3s ease; }
+.dk-cover__aksi .dk-btn-buka:hover { background: #a17842; color: #0e1512; }
+.nu-cover .dk-cover__aksi { animation: nu-t-in 1.5s 5.4s both; }
+/* latar danau: setelah sapuan kamera, maju sangat pelan (30 dtk) */
+.nu-cover .dk-lay--danau { animation: dk-pan 4.4s .2s both cubic-bezier(.45,.05,.3,1), dk-maju 30s 4.6s ease-out forwards; }
+@keyframes dk-maju { from { transform: scale(1); } to { transform: scale(1.05); } }
+.nu-cover .dk-lay--kolibri { top: -10% !important; }  /* kolibri sedikit naik agar tidak menyentuh "THE WEDDING OF" */

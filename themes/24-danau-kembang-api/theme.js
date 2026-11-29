@@ -84,7 +84,7 @@
       const g = d.groom, b = d.bride, e0 = d.events[0] || {};
       const dt = h.parseDate(e0.start);
       const stamp = dt ? `${pad(dt.getDate())} . ${pad(dt.getMonth() + 1)} . ${dt.getFullYear()}` : '';
-      const guest = h.guest || 'Tamu Undangan';
+      const guest = h.guest || 'Para Sahabat & Kerabat';
       const ini = h.initials(g.nick, b.nick);
       // versi tanpa foto: diminta lewat kolom tanpa_foto, atau otomatis bila tidak ada foto sama sekali
       const ilus = d.noPhoto || (!d.couplephoto && !d.cover && !g.photo && !b.photo);
@@ -229,11 +229,10 @@
     <div class="nu-cover__text">
       <p class="nu-cover__sub">The Wedding of</p>
       <h1 class="nu-cover__names"><span>${h.esc(g.nick)}</span><em>&amp;</em><span>${h.esc(b.nick)}</span></h1>
-      <p class="nu-cover__date">${h.esc(stamp)}</p>
-      <div class="nu-cover__guest"><small>Kepada Yth. Bapak/Ibu/Saudara/i</small><b>${h.esc(guest)}</b></div>
-      <button class="nu-btn nu-btn--navy" data-open>Buka Undangan</button>
-      <p class="nu-cover__note">Mohon maaf apabila ada kesalahan penulisan nama/gelar</p>
-    </div>`)}
+      <p class="nu-cover__date">${h.esc(h.date(e0.start) || stamp)}</p>
+      <div class="nu-cover__guest"><small>Kepada Yth. Bapak/Ibu/Saudara/i,</small><b>${h.esc(guest)}</b></div>
+    </div>
+    <div class="dk-cover__aksi"><button class="nu-btn nu-btn--navy dk-btn-buka" data-open>Buka Undangan</button></div>`)}
   ${panels()}
 </section>
 
