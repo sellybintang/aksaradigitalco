@@ -15,6 +15,15 @@
   const NOTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3z"/></svg>';
   const ENVELOPE = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
   const MAP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l5-2 6 2 5-2v12l-5 2-6-2-5 2z M9 5v12 M15 7v12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 3.2c1.6 0 2.8 1.2 2.8 2.7 0 2-2.8 4.6-2.8 4.6S9.2 7.9 9.2 5.9c0-1.5 1.2-2.7 2.8-2.7z" fill="currentColor"/></svg>';
+  // lentera gantung tradisional dengan cahaya hangat (halaman Doa & Keluarga)
+  const LANTERN = `<svg class="rb-lantern" viewBox="0 0 40 120" aria-hidden="true">
+    <path class="rb-lantern__cord" d="M20 0v34"/>
+    <path class="rb-lantern__cap" d="M12 38h16l-3-5h-10z"/>
+    <rect class="rb-lantern__glass" x="11" y="38" width="18" height="34" rx="3"/>
+    <path class="rb-lantern__bars" d="M17 38v34M23 38v34"/>
+    <path class="rb-lantern__cap" d="M10 72h20l-4 6h-12z"/>
+    <circle class="rb-lantern__flame" cx="20" cy="56" r="5"/>
+  </svg>`;
   const pad = (n) => String(n).padStart(2, '0');
 
   // ornamen bunga garis emas untuk sudut bingkai
@@ -96,6 +105,10 @@
     <b>${h.esc(guest)}</b>
   </div>
   <button class="rb-btn rb-btn--solid" data-open>${ENVELOPE}<span>Buka Undangan</span></button>
+  <div class="rb-quick">
+    <button type="button" class="rb-quick__item" data-open data-jump="rb-rsvp">${ENVELOPE}<span>RSVP</span></button>
+    ${e0.maps ? `<a class="rb-quick__item" href="${h.esc(h.mapsUrl(e0))}" target="_blank" rel="noopener">${MAP}<span>Map</span></a>` : ''}
+  </div>
   <p class="rb-cover__note">Mohon maaf apabila ada kesalahan penulisan nama/gelar</p>
 </section>
 
@@ -126,15 +139,16 @@
     </div>
   </section>
 
-  ${d.quote ? `
-  <section class="rb-quote" data-reveal>
-    <span class="rb-script rb-quote__basmalah">Bismillahirrahmanirrahim</span>
-    <p>“${h.esc(d.quote)}”</p>${d.quoteSource ? `<cite>${h.esc(d.quoteSource)}</cite>` : ''}
-  </section>` : ''}
-
-  <section class="rb-sec rb-sec--frame">
-    ${sectionTitle('couple', 'Tuan Rumah', 'Kami yang Berbahagia')}
-    <p class="rb-lead" data-reveal>Dengan penuh rasa syukur, kami memohon doa restu agar kediaman baru ini menjadi tempat yang penuh berkah, ketenangan, dan kebahagiaan.</p>
+  <!-- Doa & Makna Rumah + Keluarga: satu halaman bernuansa ruang tamu malam dengan lentera menyala -->
+  <section class="rb-sec rb-doa">
+    <div class="rb-lanterns" aria-hidden="true">${LANTERN}${LANTERN}</div>
+    ${d.quote ? `
+    <div class="rb-quote" data-reveal>
+      <span class="rb-script rb-quote__basmalah">Bismillahirrahmanirrahim</span>
+      <p>“${h.esc(d.quote)}”</p>${d.quoteSource ? `<cite>${h.esc(d.quoteSource)}</cite>` : ''}
+    </div>` : ''}
+    ${sectionTitle('couple', 'Doa &amp; Keluarga', 'Kami yang Berbahagia')}
+    <p class="rb-lead" data-reveal>Dengan penuh rasa syukur, semoga kediaman baru ini menjadi tempat yang penuh berkah, teduh, dan selalu hangat oleh silaturahmi.</p>
     ${d.couplephoto && d.couplephoto !== photo ? `<div class="rb-family" data-reveal>${h.img(d.couplephoto, 'Foto keluarga')}</div>` : ''}
     <div class="rb-hosts">${host(g, 'Bapak')}${host(b, 'Ibu')}</div>
   </section>
@@ -146,8 +160,14 @@
   </section>` : ''}
 
   <section class="rb-sec rb-sec--art">
-    ${sectionTitle('events', 'Waktu &amp; Tempat', 'Rangkaian Acara')}
+    ${sectionTitle('events', 'Waktu, Tempat &amp; Jamuan', 'Rangkaian Acara')}
     ${d.events.map(event).join('')}
+    ${d.dishes.length ? `
+    <article class="rb-dishes" data-reveal>
+      <small>Jamuan yang Kami Siapkan</small>
+      <ul>${d.dishes.map((x) => `<li>${h.esc(x)}</li>`).join('')}</ul>
+      <p>Mari bersantap bersama dalam suasana hangat kekeluargaan.</p>
+    </article>` : ''}
     ${art('rb-art--events')}
   </section>
 
@@ -177,7 +197,7 @@
         <label><input type="radio" name="hadir" value="Masih Ragu"><span>Ragu</span></label>
       </fieldset>
       <label>Jumlah Tamu<select name="jumlah"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
-      <label>Doa &amp; Ucapan<textarea name="ucapan" rows="3" maxlength="500" placeholder="Tulis doa untuk kediaman baru kami"></textarea></label>
+      <label>Titipan Doa<textarea name="ucapan" rows="3" maxlength="500" placeholder="Titipkan doa untuk rumah & keluarga kami"></textarea></label>
       <button type="submit" class="rb-btn rb-btn--solid">${ENVELOPE}<span>Kirim</span></button>
       <p class="rb-form__done" data-rsvp-done hidden>Terima kasih atas konfirmasi dan doanya.</p>
     </form>
@@ -187,7 +207,7 @@
        Kolom rekening & alamat_kado sengaja diabaikan di tema ini. -->
 
   <section class="rb-sec">
-    ${sectionTitle('wishes', 'Doa &amp; Harapan', 'Doa &amp; Ucapan')}
+    ${sectionTitle('wishes', 'Titipan Doa', 'Doa Tamu')}
     <div class="rb-wishes" data-wishes></div>
   </section>
 
@@ -215,6 +235,16 @@
       const close = () => { lb.hidden = true; img.src = ''; };
       root.querySelectorAll('[data-zoom]').forEach((b) => b.addEventListener('click', () => { if (!b.dataset.zoom) return; img.src = b.dataset.zoom; lb.hidden = false; }));
       lb.addEventListener('click', close);
+      // tombol cepat di sampul (mis. RSVP): buka undangan, lalu langsung ke bagian tujuan
+      root.querySelectorAll('[data-jump]').forEach((b) => b.addEventListener('click', () => {
+        const id = b.dataset.jump; let n = 0;
+        const wait = setInterval(() => {
+          if (document.body.classList.contains('u-opened') || ++n > 60) {
+            clearInterval(wait);
+            setTimeout(() => { const el = document.getElementById(id); if (el) el.scrollIntoView({ behavior: 'smooth' }); }, 300);
+          }
+        }, 100);
+      }));
       document.addEventListener('keydown', (e) => { if (e.key === 'Escape') close(); });
     },
 

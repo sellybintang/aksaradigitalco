@@ -35,7 +35,13 @@ Kolom sama dengan undangan pernikahan, tidak perlu kolom baru.
 | `cerita` | Cerita rumah: `2025|Mulai Membangun|Isi cerita` (satu momen per baris) |
 | `galeri` | Foto sudut rumah |
 
-Judul tab: "Syukuran Rumah Baru · Keluarga Ahmad & Sarah". Menu bawah memakai label **Keluarga**.
+| `jamuan` | Opsional: daftar hidangan, mis. `Nasi Tumpeng|Sate Ayam|Es Buah` → tampil "Jamuan yang Kami Siapkan" di halaman Acara |
+
+**Alur "masuk ke rumah baru":** Sampul (nama tamu, Joglo, tombol Buka Undangan + tombol cepat RSVP & Map) →
+Kartu undangan → Doa & Keluarga (latar malam, lentera menyala) → Hitung mundur → Acara + Jamuan → Cerita rumah →
+Galeri → RSVP (titipan doa) → Doa Tamu → Penutup.
+**Navigasi:** tanpa panah samping; geser/ketuk + titik emas di atas menu bawah; bingkai emas di setiap halaman.
+Judul tab: "Syukuran Rumah Baru · Keluarga Ahmad & Sarah". Menu bawah: **Beranda · Acara · RSVP · Doa Tamu · Musik**.
 Keterangan waktu otomatis dari jam acara (perkiraan): 12.30–14.59 Ba'da Dzuhur · 15.30–17.29 Ba'da Ashar ·
 18.30–19.29 Ba'da Maghrib · 19.30–20.59 Ba'da Isya. Di luar rentang itu tidak ditampilkan.
 
