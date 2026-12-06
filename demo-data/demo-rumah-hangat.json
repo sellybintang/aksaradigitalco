@@ -1,0 +1,42 @@
+{
+  "slug": "demo-rumah-hangat",
+  "template": "26-rumah-hangat",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "pria_nama": "Dimas Pratama",
+  "pria_panggilan": "Dimas",
+  "wanita_nama": "Nadia Kirana",
+  "wanita_panggilan": "Nadia",
+  "akad_judul": "Tasyakuran Rumah Baru",
+  "akad_mulai": "2027-02-14 10:00",
+  "akad_selesai": "2027-02-14 11:30",
+  "akad_tempat": "Kediaman Keluarga Bp. Dimas",
+  "akad_alamat": "Jl. Kenanga Raya No. 21, Perumahan Griya Asri, Bandung",
+  "kutipan": "Ya Tuhanku, tempatkanlah aku pada tempat yang diberkahi, dan Engkau adalah sebaik-baik Pemberi tempat.",
+  "kutipan_sumber": "QS. Al-Mu'minun: 29",
+  "cerita": "2023|Mencari Rumah|Belasan rumah kami datangi, hingga akhirnya jatuh hati pada rumah mungil dengan pintu lengkung ini.\n2025|Menata Pelan-pelan|Akhir pekan kami habiskan mengecat dinding dan menanam pot-pot kecil di teras.\n2027|Siap Menyambut|Rumah ini kini siap menyambut keluarga, tetangga & sahabat. Alhamdulillah.",
+  "jamuan": "Nasi Liwet|Ayam Goreng Kremes|Sayur Asem|Sambal & Lalapan|Aneka Kue Basah|Es Teh Manis",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Bu RT Sulastri",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat datang di lingkungan kami, semoga betah dan rumahnya selalu penuh berkah."
+    },
+    {
+      "nama": "Om Hendra",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat menempati rumah baru, semoga jadi tempat pulang yang paling hangat."
+    },
+    {
+      "nama": "Sinta & Raka",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Ikut bahagia! Semoga rumahnya selalu ramai tawa dan rezeki."
+    }
+  ],
+  "resepsi_judul": "Ramah Tamah & Makan Siang",
+  "resepsi_mulai": "2027-02-14 12:00",
+  "resepsi_selesai": "2027-02-14 15:00",
+  "resepsi_tempat": "Kediaman Keluarga Bp. Dimas",
+  "resepsi_alamat": "Jl. Kenanga Raya No. 21, Perumahan Griya Asri, Bandung"
+}

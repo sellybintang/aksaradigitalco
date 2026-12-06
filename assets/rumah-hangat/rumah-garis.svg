@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" width="400" height="250">
+  <!-- Ilustrasi orisinal: rumah modern gaya garis + blok warna bergeser (ala cetak risograf).
+       Palet tema Rumah Hangat: sage, terakota, pasir, hijau tua. Latar transparan. -->
+  <g stroke="#2f4a3c" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- matahari & awan -->
+    <circle cx="318" cy="52" r="22" fill="#f0c58a" stroke="none"/>
+    <circle cx="322" cy="48" r="22"/>
+    <path d="M60 64c4-10 18-12 24-4 6-6 18-3 19 6h-43z" fill="#fbf6ee" stroke-width="1.8"/>
+
+    <!-- blok warna (sengaja bergeser dari garis) -->
+    <path d="M100 216V118l62-48 62 48v98z" fill="#e7d6bf" stroke="none" transform="translate(-5 4)"/>
+    <rect x="224" y="140" width="104" height="76" fill="#a9bea6" stroke="none" transform="translate(-5 4)"/>
+    <path d="M140 216v-50a22 22 0 0 1 44 0v50z" fill="#c8664a" stroke="none" transform="translate(-4 3)"/>
+    <circle cx="162" cy="116" r="13" fill="#f6dfa6" stroke="none" transform="translate(-3 3)"/>
+    <rect x="248" y="158" width="58" height="34" fill="#f6dfa6" stroke="none" transform="translate(-3 3)"/>
+
+    <!-- garis rumah -->
+    <path d="M100 216V118l62-48 62 48v98"/>
+    <path d="M88 126l74-60 74 60"/>
+    <path d="M140 216v-50a22 22 0 0 1 44 0v50"/>
+    <path d="M162 152v64"/>
+    <circle cx="155" cy="190" r="1.8" fill="#2f4a3c"/><circle cx="169" cy="190" r="1.8" fill="#2f4a3c"/>
+    <circle cx="162" cy="116" r="13"/>
+    <path d="M149 116h26M162 103v26" stroke-width="1.6"/>
+    <path d="M224 140h104v76H224"/>
+    <path d="M218 134h116"/>
+    <rect x="248" y="158" width="58" height="34"/>
+    <path d="M277 158v34" stroke-width="1.6"/>
+    <!-- lampu teras -->
+    <path d="M196 150v8"/><path d="M192 158h8l-1 7h-6z" fill="#f0c58a"/>
+    <!-- tanah & tangga -->
+    <path d="M40 216h330"/>
+    <path d="M136 222h52M132 228h60" stroke-width="1.8"/>
+
+    <!-- pohon kiri -->
+    <path d="M62 216v-56" />
+    <path d="M62 178l-12-12M62 190l12-10" stroke-width="1.8"/>
+    <path d="M40 150c-8-22 6-46 26-46 22 0 32 22 24 42-6 14-44 20-50 4z" fill="#a9bea6" stroke="none" transform="translate(-4 4)"/>
+    <path d="M40 150c-8-22 6-46 26-46 22 0 32 22 24 42-6 14-44 20-50 4z"/>
+
+    <!-- tanaman pot di samping pintu -->
+    <path d="M114 216l-3-20h22l-3 20z" fill="#c8664a"/>
+    <path d="M122 196c-2-14-10-22-18-24M122 196c0-16 4-26 10-30M122 196c4-10 10-14 16-14" stroke="#4f7a5c"/>
+    <path d="M194 216l-2-14h16l-2 14z" fill="#e7d6bf"/>
+    <path d="M200 202c-1-10 2-16 6-20M200 202c-3-8-8-11-12-11" stroke="#4f7a5c"/>
+
+    <!-- semak kanan -->
+    <path d="M330 216c-6-16 4-28 18-26 4-10 22-8 22 6 10 2 10 16 2 20z" fill="#a9bea6" stroke="none" transform="translate(-4 3)"/>
+    <path d="M330 216c-6-16 4-28 18-26 4-10 22-8 22 6 10 2 10 16 2 20z"/>
+    <!-- bunga kecil -->
+    <g stroke="none"><circle cx="342" cy="200" r="3" fill="#c8664a"/><circle cx="356" cy="194" r="3" fill="#f0c58a"/><circle cx="364" cy="206" r="2.6" fill="#c8664a"/>
+    <circle cx="106" cy="174" r="2.6" fill="#f0c58a"/><circle cx="136" cy="168" r="2.6" fill="#c8664a"/></g>
+  </g>
+</svg>
