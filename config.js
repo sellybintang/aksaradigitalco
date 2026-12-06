@@ -25,6 +25,7 @@ window.UNDANGAN_CONFIG = {
     AD010: '22-taman-istana',
     AD011: '23-lembah-wisteria',
     AD012: '24-danau-kembang-api',
+    AD013: '25-rumah-baru',          // Syukuran Rumah Baru (bukan pernikahan)
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)

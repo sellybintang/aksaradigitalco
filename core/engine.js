@@ -230,7 +230,9 @@
     dock.setAttribute('aria-label', 'Menu undangan');
     dock.style.cssText = `--dock-bg:${w.bg || '#1d1d1f'};--dock-ac:${w.aksen || '#c9a24a'};--dock-tx:${w.teks || '#fff'};--dock-font:${f.label || 'system-ui, sans-serif'}`;
     const svg = (p) => `<svg viewBox="0 0 24 24" aria-hidden="true">${p}</svg>`;
-    dock.innerHTML = items.map((it) => `<button type="button" data-goto="${it.i}">${svg(it.icon)}<span>${it.label}</span></button>`).join('');
+    // meta.json "menu" boleh mengganti label untuk acara selain pernikahan, mis. { "Mempelai": "Keluarga" }
+    const label = (l) => esc((meta.menu && meta.menu[l]) || l);
+    dock.innerHTML = items.map((it) => `<button type="button" data-goto="${it.i}">${svg(it.icon)}<span>${label(it.label)}</span></button>`).join('');
     const music = document.querySelector('#app [data-music]');
     if (music) {   // tombol musik tema dipindah ke menu bawah
       dock.insertAdjacentHTML('beforeend', `<button type="button" class="u-dock__music" aria-label="Putar/hentikan musik">${svg('<path class="u-eq" d="M6 16V9M10 18V6M14 16V9M18 14v-3"/>')}<span>Musik</span></button>`);
@@ -502,7 +504,9 @@
       // tombol peta di demo tetap tampil seperti dulu (link dibuat dari alamat bila kolom maps kosong)
       d.events.forEach((e) => { if (!e.maps && (e.place || e.address)) e.maps = h.mapsUrl(e); });
     } else if (!d.noMusic && !d.music) d.music = media(meta.musik || CFG.musikDefault || '', 'audio');
-    document.title = `The Wedding of ${d.groom.nick} & ${d.bride.nick}`;
+    // Judul tab: pernikahan (bawaan) atau acara lain dari meta.json "acara", mis. "Syukuran Rumah Baru"
+    const names = [d.groom.nick, d.bride.nick].filter(Boolean).join(' & ');
+    document.title = meta.acara ? `${meta.acara} · Keluarga ${names}` : `The Wedding of ${names}`;
     document.body.dataset.theme = theme;
     app.innerHTML = Theme.render(d, h);
     setupMusic(app, d);

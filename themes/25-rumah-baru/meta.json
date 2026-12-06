@@ -1,0 +1,17 @@
+{
+  "nama": "Rumah Baru",
+  "tagline": "Undangan syukuran rumah baru yang hangat & homey",
+  "demo": "demo-rumah-baru",
+  "musik": "/assets/music/undangan-digital.mp3",
+  "acara": "Syukuran Rumah Baru",
+  "menu": { "Mempelai": "Keluarga" },
+  "terang": true,
+  "warna": { "bg": "#3a2c24", "bg2": "#5a4334", "kertas": "#f7f0e5", "aksen": "#c8693f", "teks": "#f7f0e5", "teksRedup": "rgba(247,240,229,.72)" },
+  "font": { "judul": "'Fraunces', Georgia, serif", "label": "'Plus Jakarta Sans', sans-serif", "url": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["hero", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [["hero", "Pembuka"], ["couple", "Tuan Rumah"], ["events", "Acara"], ["story", "Cerita Rumah"]],
+    "fitur": ["events", "hero", "couple"]
+  }
+}
