@@ -28,15 +28,14 @@ body[data-theme="25-rumah-baru"] small { font: 600 .6rem var(--rb-sans); letter-
 /* ---------- bingkai emas ganda + ornamen sudut ---------- */
 .rb-frame { position: absolute; inset: 14px; pointer-events: none; border: 2px solid var(--rb-gold); z-index: 0; }
 .rb-frame::before { content: ''; position: absolute; inset: 6px; border: 1px solid var(--rb-gold-l); }
-.rb-corner { position: absolute; width: 96px; height: 96px; fill: none; stroke: var(--rb-gold); stroke-width: 1.3; stroke-linecap: round; }
-.rb-corner__flower path { fill: rgba(226, 114, 91, .16); stroke: var(--rb-gold); }
+/* kluster bunga (bougainvillea bergaya garis emas) di kiri atas & kanan bawah, isi krem–sage–terakota */
+.rb-corner { position: absolute; width: 132px; height: 132px; fill: none; stroke: var(--rb-gold); stroke-width: 1.3; stroke-linecap: round; }
+.rb-corner__flower path { fill: rgba(226, 114, 91, .32); stroke: var(--rb-gold); }
 .rb-corner__flower circle { fill: var(--rb-gold); stroke: none; }
-.rb-corner__flower--s path { fill: rgba(157, 193, 131, .22); }
-.rb-corner__leaf { fill: rgba(157, 193, 131, .35); stroke: var(--rb-gold); stroke-width: 1; }
-.rb-corner--tl { top: -10px; left: -10px; }
-.rb-corner--tr { top: -10px; right: -10px; transform: scaleX(-1); }
-.rb-corner--bl { bottom: -10px; left: -10px; transform: scaleY(-1); }
-.rb-corner--br { bottom: -10px; right: -10px; transform: scale(-1); }
+.rb-corner__flower--s path { fill: rgba(245, 230, 200, .9); }
+.rb-corner__leaf { fill: rgba(157, 193, 131, .55); stroke: var(--rb-gold); stroke-width: 1; }
+.rb-corner--tl { top: -14px; left: -14px; }
+.rb-corner--br { bottom: -14px; right: -14px; transform: scale(-1); }
 .rb-flourish { display: block; width: 170px; height: 14px; margin: 6px auto 0; fill: none; stroke: var(--rb-gold); stroke-width: 1.2; }
 .rb-flourish circle { fill: var(--rb-gold); stroke: none; }
 
@@ -58,12 +57,15 @@ body[data-theme="25-rumah-baru"] small { font: 600 .6rem var(--rb-sans); letter-
 .rb-cover.is-gone { opacity: 0; visibility: hidden; pointer-events: none; }
 .rb-cover > :not(.rb-frame) { position: relative; z-index: 1; }
 .rb-cover__head { animation: rb-up 1s .15s ease both; }
-.rb-cover__head h1, .rb-hero__text h1 { margin: 2px 0 0; font: 700 2.35rem/1.05 var(--rb-deco); color: var(--rb-gold); letter-spacing: .02em; }
+.rb-cover__head h1, .rb-zone--a h1 { margin: 2px 0 0; font: 700 2.35rem/1.05 var(--rb-deco); color: var(--rb-gold); letter-spacing: .02em; }
 .rb-cover__invite { margin: 4px 0 0; font: italic 400 1rem/1.5 var(--rb-serif); color: var(--rb-navy); animation: rb-up 1s .35s ease both; }
-.rb-cover__hosts, .rb-hero__hosts { display: grid; justify-items: center; animation: rb-up 1s .5s ease both; }
-.rb-cover__hosts b, .rb-hero__hosts b { font: 700 1.45rem/1.15 var(--rb-sc); color: var(--rb-navy); }
-.rb-cover__hosts b span, .rb-hero__hosts b span, .rb-footer h2 span { font-family: var(--rb-script); font-weight: 400; color: var(--rb-gold); font-size: 1.15em; }
-.rb-cover__when { margin: 2px 0 0; font: 500 .7rem var(--rb-sans); letter-spacing: .08em; text-transform: uppercase; color: var(--rb-navy); animation: rb-up 1s .6s ease both; }
+/* nama tuan rumah: emas Great Vibes (Zona B) · tanggal: Montserrat tebal navy (Zona D) */
+.rb-hostline { margin: 2px 0 0; font: 400 2.1rem/1.15 var(--rb-script); color: var(--rb-gold); }
+.rb-hostline span { color: var(--rb-gold-d); }
+.rb-cover .rb-hostline { animation: rb-up 1s .5s ease both; }
+.rb-when { display: grid; gap: 2px; margin: 2px 0 0; font: 700 .76rem var(--rb-sans); letter-spacing: .06em; text-transform: uppercase; color: var(--rb-navy); }
+.rb-when__note { font-weight: 500; text-transform: none; letter-spacing: .02em; font-size: .78rem; color: var(--rb-navy-m); }
+.rb-cover .rb-when { animation: rb-up 1s .6s ease both; }
 .rb-art--cover { width: calc(100% + 60px); margin: 0 -30px; animation: rb-up 1.2s .7s ease both; }
 .rb-cover__guest { display: grid; gap: 2px; animation: rb-up 1s .85s ease both; }
 .rb-cover__guest b { font: italic 400 1.15rem var(--rb-serif); color: var(--rb-navy); }
@@ -80,12 +82,29 @@ body[data-theme="25-rumah-baru"] small { font: 600 .6rem var(--rb-sans); letter-
 .rb-cover.is-entering::after { opacity: 1; }
 
 /* ---------- pembuka ---------- */
-.rb-hero { position: relative; display: grid; justify-items: center; align-content: center; gap: 14px; padding: 54px 30px 50px; text-align: center; }
+.rb-hero { position: relative; display: grid; justify-items: center; align-content: center; gap: 9px; padding: 36px 30px 30px; text-align: center; }
+.rb-hero .rb-zone--a h1 { font-size: 2.1rem; }
+.rb-hero .rb-zone--b { gap: 6px; }
+.rb-hero .rb-zone__text { font-size: .84rem; line-height: 1.6; }
+.rb-hero .rb-hostline { font-size: 1.9rem; }
+.rb-hero .rb-closing { padding: 13px 18px; }
+.rb-hero .rb-closing p { font-size: .84rem; line-height: 1.6; }
+.rb-hero .rb-closing__dua { margin-top: 4px !important; }
+.rb-hero .rb-action svg { width: 40px; height: 40px; padding: 8px; }
 .rb-hero > :not(.rb-frame) { position: relative; z-index: 1; }
 .rb-hero__photo { width: min(78%, 300px); aspect-ratio: 4 / 5; border-radius: 150px 150px 10px 10px; overflow: hidden; border: 5px solid #fff; box-shadow: 0 0 0 1.5px var(--rb-gold), 0 16px 34px rgba(25, 47, 93, .18); }
 .rb-hero__photo img, .rb-hero__photo .u-ph { width: 100%; height: 100%; object-fit: cover; }
 .rb-art--hero { width: calc(100% + 60px); margin: 0 -30px; }
-.rb-hero__hosts p { margin: 6px 0 0; font-size: .82rem; color: var(--rb-navy-m); }
+.rb-zone { margin: 0; }
+.rb-zone--b { display: grid; justify-items: center; gap: 10px; }
+.rb-zone__text { margin: 0; max-width: 32ch; font: 400 .88rem/1.7 var(--rb-sans); color: var(--rb-navy); }
+.rb-zone--d { font: 400 .88rem/1.6 var(--rb-sans); color: var(--rb-navy); }
+.rb-zone--d b { font-weight: 600; }
+/* Zona E: ikon garis tipis RSVP (kiri) & Map (kanan) */
+.rb-actions { display: flex; justify-content: center; gap: 46px; margin-top: 4px; }
+.rb-action { display: grid; justify-items: center; gap: 6px; color: var(--rb-navy); text-decoration: none; font: 600 .6rem var(--rb-sans); letter-spacing: .1em; text-transform: uppercase; }
+.rb-action svg { width: 44px; height: 44px; padding: 9px; border: 1.2px solid var(--rb-navy); border-radius: 50%; transition: background .25s, color .25s; }
+.rb-action:hover svg { background: var(--rb-navy); color: var(--rb-cream); }
 
 /* ---------- doa ---------- */
 .rb-quote { margin: 0; padding: 48px 34px; text-align: center; background: var(--rb-navy); color: var(--rb-cream); }
@@ -168,10 +187,12 @@ body[data-theme="25-rumah-baru"] small { font: 600 .6rem var(--rb-sans); letter-
 /* ---------- penutup ---------- */
 .rb-footer { position: relative; display: grid; justify-items: center; align-content: center; gap: 12px; padding: 60px 34px 96px; text-align: center; }
 .rb-footer > :not(.rb-frame) { position: relative; z-index: 1; }
-.rb-closing { max-width: 330px; padding: 22px 20px; border: 1.5px solid var(--rb-gold); outline: 1px solid var(--rb-gold-l); outline-offset: -7px; border-radius: 4px; background: #fffdf6; }
+.rb-closing { max-width: 330px; padding: 20px 20px; border: 1.5px solid var(--rb-gold); outline: 1px solid var(--rb-navy); outline-offset: -7px; border-radius: 4px; background: #fffdf6; }
 .rb-closing p { margin: 0; font: italic 400 .9rem/1.75 var(--rb-serif); color: var(--rb-navy); }
 .rb-closing__dua { margin-top: 10px !important; font-style: normal !important; font-weight: 400; color: var(--rb-gold-d) !important; }
-.rb-footer h2 { margin: 0; font: 700 1.4rem/1.25 var(--rb-sc); color: var(--rb-navy); }
+.rb-art--footer { width: calc(100% + 68px); margin: 0 -34px; }
+.rb-footer__thanks { margin: 0; font: italic 400 .92rem/1.7 var(--rb-serif); color: var(--rb-navy); }
+.rb-footer .rb-script { font-size: 1.6rem; color: var(--rb-navy-m); }
 body[data-theme="25-rumah-baru"] .rb-footer small { color: var(--rb-navy-m); letter-spacing: .14em; }
 
 .rb-lightbox { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 20px; background: rgba(12, 22, 44, .92); }

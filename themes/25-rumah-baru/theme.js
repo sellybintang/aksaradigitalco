@@ -25,7 +25,18 @@
     <g class="rb-corner__flower rb-corner__flower--s" transform="translate(62 14) scale(.6)"><path d="M0-13c5 4 5 9 0 13-5-4-5-9 0-13zM13 0c-4 5-9 5-13 0 4-5 9-5 13 0zM0 13c-5-4-5-9 0-13 5 4 5 9 0 13zM-13 0c4-5 9-5 13 0-4 5-9 5-13 0z"/><circle r="2.6"/></g>
     <path class="rb-corner__leaf" d="M18 58c-8-2-12-8-12-14 7 1 11 6 12 14zM46 20c2-8 8-12 14-12-1 7-6 11-14 12zM24 82c-7 2-13-1-16-6 6-2 12 0 16 6z"/>
   </svg>`;
-  const corners = () => ['tl', 'tr', 'bl', 'br'].map(corner).join('');
+  // sesuai panduan: kluster bunga di sudut kiri atas & kanan bawah bingkai
+  const corners = () => ['tl', 'br'].map(corner).join('');
+  // keterangan waktu salat (perkiraan umum) untuk jam acara, mis. 16.00 → "Ba'da Ashar"
+  const badda = (dt) => {
+    if (!dt) return '';
+    const m = dt.getHours() * 60 + dt.getMinutes();
+    if (m >= 750 && m < 900) return "Ba'da Dzuhur";
+    if (m >= 930 && m < 1050) return "Ba'da Ashar";
+    if (m >= 1110 && m < 1170) return "Ba'da Maghrib";
+    if (m >= 1170 && m < 1260) return "Ba'da Isya";
+    return '';
+  };
   const flourish = '<svg class="rb-flourish" viewBox="0 0 220 18" aria-hidden="true"><path d="M2 9h80M138 9h80"/><path d="M84 9c8-8 16-8 26 0 10 8 18 8 26 0"/><circle cx="110" cy="9" r="2.4"/></svg>';
 
   window.UndanganTheme = {
@@ -40,6 +51,8 @@
         const dt = h.parseDate(e.start); if (!dt) return '';
         return `${h.date(e.start)} | Pukul ${h.time(e.start).replace(':', '.')} ${e.tz || 'WIB'}`;
       };
+      const whenNote = (e) => { const n = badda(h.parseDate(e.start)); return n ? `<span class="rb-when__note">(${n})</span>` : ''; };
+      const place = h.esc(e0.address || e0.place || '');
       const art = (cls) => `<div class="rb-art ${cls || ''}"><img src="${ART}" alt="Ilustrasi rumah Joglo" decoding="async"></div>`;
       const photo = d.cover || d.couplephoto;
 
@@ -75,8 +88,8 @@
     ${flourish}
   </div>
   <p class="rb-cover__invite">Hadirilah &amp; Berdoalah<br>Bersama Kami</p>
-  <div class="rb-cover__hosts"><span class="rb-script">Keluarga</span><b>${hosts}</b></div>
-  ${e0.start ? `<p class="rb-cover__when">${h.esc(when(e0))}</p>` : ''}
+  <p class="rb-hostline">Keluarga ${hosts}</p>
+  ${e0.start ? `<p class="rb-when">${h.esc(when(e0))}${whenNote(e0)}</p>` : ''}
   ${art('rb-art--cover')}
   <div class="rb-cover__guest">
     <small>Kepada Yth.</small>
@@ -87,15 +100,30 @@
 </section>
 
 <main id="main">
+  <!-- kartu undangan utama sesuai panduan layout: Zona A (judul) · B (pembuka & tuan rumah) · C (ilustrasi) · D (acara) · E (penutup & aksi) -->
   <section class="rb-hero" data-shot="hero">
     <div class="rb-frame" aria-hidden="true">${corners()}</div>
-    <div class="rb-hero__text" data-reveal>
+    <header class="rb-zone rb-zone--a" data-reveal>
       <small>Undangan Syukuran</small>
       <h1>Rumah Baru</h1>
       ${flourish}
+    </header>
+    <div class="rb-zone rb-zone--b" data-reveal>
+      <p class="rb-cover__invite">Hadirilah &amp; Berdoalah Bersama Kami</p>
+      <p class="rb-zone__text">Kami mengundang Bapak/Ibu/Saudara/i, Sahabat &amp; Kerabat untuk hadir dalam acara tasyakuran atas kediaman baru kami.</p>
+      <p class="rb-hostline">Keluarga ${hosts}</p>
+      ${e0.start ? `<p class="rb-when">${h.esc(when(e0))}${whenNote(e0)}</p>` : ''}
     </div>
     ${photo ? `<div class="rb-hero__photo" data-reveal>${h.img(photo, 'Rumah baru keluarga ' + hostsText)}</div>` : art('rb-art--hero')}
-    <div class="rb-hero__hosts" data-reveal><span class="rb-script">Keluarga</span><b>${hosts}</b>${e0.start ? `<p>${h.esc(h.date(e0.start))}</p>` : ''}</div>
+    ${place ? `<p class="rb-zone rb-zone--d" data-reveal><b>Kediaman Baru Kami:</b><br>${place}</p>` : ''}
+    <div class="rb-closing" data-reveal>
+      <p>Merupakan suatu kebahagiaan &amp; kehormatan bagi kami apabila Bapak/Ibu dapat hadir.</p>
+      <p class="rb-closing__dua">Jazakumullah Khairan Katsiran.</p>
+    </div>
+    <div class="rb-actions" data-reveal>
+      <a class="rb-action" href="#rb-rsvp">${ENVELOPE}<span>Konfirmasi Kehadiran</span></a>
+      ${e0.maps ? `<a class="rb-action" href="${h.esc(h.mapsUrl(e0))}" target="_blank" rel="noopener">${MAP}<span>Denah Lokasi</span></a>` : ''}
+    </div>
   </section>
 
   ${d.quote ? `
@@ -105,8 +133,8 @@
   </section>` : ''}
 
   <section class="rb-sec rb-sec--frame">
-    ${sectionTitle('couple', 'Tuan Rumah', 'Hadirilah &amp; Berdoalah')}
-    <p class="rb-lead" data-reveal>Kami mengundang Bapak/Ibu/Saudara/i, Sahabat &amp; Kerabat untuk hadir dalam acara tasyakuran atas kediaman baru kami.</p>
+    ${sectionTitle('couple', 'Tuan Rumah', 'Kami yang Berbahagia')}
+    <p class="rb-lead" data-reveal>Dengan penuh rasa syukur, kami memohon doa restu agar kediaman baru ini menjadi tempat yang penuh berkah, ketenangan, dan kebahagiaan.</p>
     ${d.couplephoto && d.couplephoto !== photo ? `<div class="rb-family" data-reveal>${h.img(d.couplephoto, 'Foto keluarga')}</div>` : ''}
     <div class="rb-hosts">${host(g, 'Bapak')}${host(b, 'Ibu')}</div>
   </section>
@@ -139,7 +167,7 @@
     </div>
   </section>` : ''}
 
-  <section class="rb-sec">
+  <section class="rb-sec" id="rb-rsvp">
     ${sectionTitle('rsvp', 'Kehadiran', 'Konfirmasi Kehadiran')}
     <form class="rb-form" data-rsvp data-reveal>
       <label>Nama<input name="nama" maxlength="60" required autocomplete="name"></label>
@@ -174,12 +202,10 @@
 
   <footer class="rb-footer">
     <div class="rb-frame" aria-hidden="true">${corners()}</div>
-    <div class="rb-closing" data-reveal>
-      <p>Merupakan suatu kebahagiaan &amp; kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
-      <p class="rb-closing__dua">Jazakumullah Khairan Katsiran</p>
-    </div>
+    ${art('rb-art--footer')}
+    <p class="rb-footer__thanks">Terima kasih atas doa dan kehadiran Anda.</p>
     <span class="rb-script">Kami yang berbahagia,</span>
-    <h2>Keluarga ${hosts}</h2>
+    <p class="rb-hostline">Keluarga ${hosts}</p>
     ${d.photoCredit ? `<small>Foto: ${h.esc(d.photoCredit)}</small>` : ''}
     ${h.brand ? `<small>Undangan digital oleh ${h.esc(h.brand)}</small>` : ''}
   </footer>
