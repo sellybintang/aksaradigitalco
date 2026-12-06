@@ -214,7 +214,8 @@
     if (document.querySelector('#app > nav')) return null;   // tema sudah punya menu bawah sendiri
     const items = [];
     const heads = slides.map((s, i) => { const hd = s.querySelector('h2, h3'); return i && hd ? hd.textContent : ''; });
-    const shots = slides.map((s, i) => (i ? [s.dataset.shot, ...[...s.querySelectorAll('[data-shot]')].map((x) => x.dataset.shot)].filter(Boolean) : []));
+    // halaman pertama hanya masuk menu bila section-nya sendiri bertanda data-shot (mis. tema tanpa halaman pembuka)
+    const shots = slides.map((s, i) => (i ? [s.dataset.shot, ...[...s.querySelectorAll('[data-shot]')].map((x) => x.dataset.shot)] : [s.dataset.shot]).filter(Boolean));
     const free = (label, i) => !items.some((y) => y.label === label || y.i === i);
     // 1) penanda data-shot, 2) judul halaman, 3) cadangan (mis. jadwal acara yang menyatu dengan hitung mundur)
     slides.forEach((_, i) => { for (const x of DOCK) if (shots[i].includes(x[4]) && free(x[0], i)) { items.push({ label: x[0], icon: x[2], i }); break; } });

@@ -12,6 +12,9 @@
  */
 (function () {
   const ART = '/assets/rumah-baru/joglo.webp';
+  // kluster bunga cat air dari desain (sudah termasuk garis bingkai emas, pas dengan .rb-frame sampul)
+  const FLOWER_TL = '/assets/rumah-baru/bunga-kiri-atas.webp', FLOWER_BR = '/assets/rumah-baru/bunga-kanan-bawah.webp';
+  const PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
   const NOTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3z"/></svg>';
   const ENVELOPE = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
   const MAP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l5-2 6 2 5-2v12l-5 2-6-2-5 2z M9 5v12 M15 7v12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 3.2c1.6 0 2.8 1.2 2.8 2.7 0 2-2.8 4.6-2.8 4.6S9.2 7.9 9.2 5.9c0-1.5 1.2-2.7 2.8-2.7z" fill="currentColor"/></svg>';
@@ -51,7 +54,6 @@
   window.UndanganTheme = {
     render(d, h) {
       const g = d.groom, b = d.bride, e0 = d.events[0] || {};
-      const guest = h.guest || 'Bapak/Ibu/Saudara/i';
       const hosts = [g.nick ? `Bp. ${h.esc(g.nick)}` : '', b.nick ? `Ibu ${h.esc(b.nick)}` : ''].filter(Boolean).join(' <span>&amp;</span> ');
       const hostsText = hosts.replace(/<[^>]+>/g, '').replace('&amp;', '&');
       // judul acara bawaan mesin masih bernuansa pernikahan → ganti ke istilah syukuran
@@ -63,7 +65,6 @@
       const whenNote = (e) => { const n = badda(h.parseDate(e.start)); return n ? `<span class="rb-when__note">(${n})</span>` : ''; };
       const place = h.esc(e0.address || e0.place || '');
       const art = (cls) => `<div class="rb-art ${cls || ''}"><img src="${ART}" alt="Ilustrasi rumah Joglo" decoding="async"></div>`;
-      const photo = d.cover || d.couplephoto;
 
       const host = (p, role) => p.name ? `
         <article class="rb-host" data-reveal>
@@ -89,67 +90,41 @@
       const sectionTitle = (shot, label, text) => `<h2 class="rb-title"${shot ? ` data-shot="${shot}"` : ''}><small>${label}</small>${text}${flourish}</h2>`;
 
       return `
+<!-- sampul = kartu undangan utuh sesuai desain; setelah dibuka langsung ke Doa & Keluarga (tidak diulang) -->
 <section class="rb-cover" id="cover">
-  <div class="rb-frame" aria-hidden="true">${corners()}</div>
-  <div class="rb-cover__head">
-    <small>Undangan Syukuran</small>
-    <h1>Rumah Baru</h1>
-    ${flourish}
-  </div>
-  <p class="rb-cover__invite">Hadirilah &amp; Berdoalah<br>Bersama Kami</p>
+  <div class="rb-frame" aria-hidden="true"></div>
+  <img class="rb-flower rb-flower--tl" src="${FLOWER_TL}" alt="" aria-hidden="true">
+  <img class="rb-flower rb-flower--br" src="${FLOWER_BR}" alt="" aria-hidden="true">
+  <h1 class="rb-c-title">Undangan Syukuran Rumah Baru</h1>
+  <p class="rb-c-sub">Hadirilah &amp; Berdoalah Bersama Kami</p>
+  <p class="rb-c-to">Kepada Yth. Bapak/Ibu/Saudara/i${h.guest ? `,<br>${h.esc(h.guest)}:` : ''}</p>
+  <p class="rb-c-text">Kami mengundang Bapak/Ibu untuk hadir dalam acara tasyakuran atas kediaman baru kami.</p>
   <p class="rb-hostline">Keluarga ${hosts}</p>
   ${e0.start ? `<p class="rb-when">${h.esc(when(e0))}${whenNote(e0)}</p>` : ''}
-  ${art('rb-art--cover')}
-  <div class="rb-cover__guest">
-    <small>Kepada Yth.</small>
-    <b>${h.esc(guest)}</b>
+  ${d.cover ? `<div class="rb-c-photo rb-art--cover">${h.img(d.cover, 'Rumah baru keluarga ' + hostsText)}</div>` : art('rb-art--cover')}
+  ${place ? `<p class="rb-c-place">Kediaman Baru Kami:<br>${place}</p>` : ''}
+  <div class="rb-closing">
+    <p>Merupakan suatu kebahagiaan &amp; kehormatan bagi kami apabila Bapak/Ibu dapat hadir. Jazakumullah Khairan Katsiran.</p>
   </div>
-  <button class="rb-btn rb-btn--solid" data-open>${ENVELOPE}<span>Buka Undangan</span></button>
-  <div class="rb-quick">
-    <button type="button" class="rb-quick__item" data-open data-jump="rb-rsvp">${ENVELOPE}<span>RSVP</span></button>
-    ${e0.maps ? `<a class="rb-quick__item" href="${h.esc(h.mapsUrl(e0))}" target="_blank" rel="noopener">${MAP}<span>Map</span></a>` : ''}
+  <div class="rb-c-actions">
+    <button type="button" class="rb-action" data-open data-jump="rb-rsvp">${ENVELOPE}<span>Konfirmasi<br>Kehadiran</span></button>
+    <button type="button" class="rb-btn rb-btn--solid rb-c-open" data-open>Buka Undangan</button>
+    ${e0.maps ? `<a class="rb-action" href="${h.esc(h.mapsUrl(e0))}" target="_blank" rel="noopener">${PIN}<span>Denah<br>Lokasi</span></a>` : ''}
   </div>
-  <p class="rb-cover__note">Mohon maaf apabila ada kesalahan penulisan nama/gelar</p>
 </section>
 
 <main id="main">
-  <!-- kartu undangan utama sesuai panduan layout: Zona A (judul) · B (pembuka & tuan rumah) · C (ilustrasi) · D (acara) · E (penutup & aksi) -->
-  <section class="rb-hero" data-shot="hero">
-    <div class="rb-frame" aria-hidden="true">${corners()}</div>
-    <header class="rb-zone rb-zone--a" data-reveal>
-      <small>Undangan Syukuran</small>
-      <h1>Rumah Baru</h1>
-      ${flourish}
-    </header>
-    <div class="rb-zone rb-zone--b" data-reveal>
-      <p class="rb-cover__invite">Hadirilah &amp; Berdoalah Bersama Kami</p>
-      <p class="rb-zone__text">Kami mengundang Bapak/Ibu/Saudara/i, Sahabat &amp; Kerabat untuk hadir dalam acara tasyakuran atas kediaman baru kami.</p>
-      <p class="rb-hostline">Keluarga ${hosts}</p>
-      ${e0.start ? `<p class="rb-when">${h.esc(when(e0))}${whenNote(e0)}</p>` : ''}
-    </div>
-    ${photo ? `<div class="rb-hero__photo" data-reveal>${h.img(photo, 'Rumah baru keluarga ' + hostsText)}</div>` : art('rb-art--hero')}
-    ${place ? `<p class="rb-zone rb-zone--d" data-reveal><b>Kediaman Baru Kami:</b><br>${place}</p>` : ''}
-    <div class="rb-closing" data-reveal>
-      <p>Merupakan suatu kebahagiaan &amp; kehormatan bagi kami apabila Bapak/Ibu dapat hadir.</p>
-      <p class="rb-closing__dua">Jazakumullah Khairan Katsiran.</p>
-    </div>
-    <div class="rb-actions" data-reveal>
-      <a class="rb-action" href="#rb-rsvp">${ENVELOPE}<span>Konfirmasi Kehadiran</span></a>
-      ${e0.maps ? `<a class="rb-action" href="${h.esc(h.mapsUrl(e0))}" target="_blank" rel="noopener">${MAP}<span>Denah Lokasi</span></a>` : ''}
-    </div>
-  </section>
-
-  <!-- Doa & Makna Rumah + Keluarga: satu halaman bernuansa ruang tamu malam dengan lentera menyala -->
-  <section class="rb-sec rb-doa">
+  <!-- Doa & Makna Rumah + Keluarga: halaman pertama setelah dibuka, ruang tamu malam dengan lentera menyala -->
+  <section class="rb-sec rb-doa" data-shot="couple">
     <div class="rb-lanterns" aria-hidden="true">${LANTERN}${LANTERN}</div>
     ${d.quote ? `
     <div class="rb-quote" data-reveal>
       <span class="rb-script rb-quote__basmalah">Bismillahirrahmanirrahim</span>
       <p>“${h.esc(d.quote)}”</p>${d.quoteSource ? `<cite>${h.esc(d.quoteSource)}</cite>` : ''}
     </div>` : ''}
-    ${sectionTitle('couple', 'Doa &amp; Keluarga', 'Kami yang Berbahagia')}
+    ${sectionTitle('', 'Doa &amp; Keluarga', 'Kami yang Berbahagia')}
     <p class="rb-lead" data-reveal>Dengan penuh rasa syukur, semoga kediaman baru ini menjadi tempat yang penuh berkah, teduh, dan selalu hangat oleh silaturahmi.</p>
-    ${d.couplephoto && d.couplephoto !== photo ? `<div class="rb-family" data-reveal>${h.img(d.couplephoto, 'Foto keluarga')}</div>` : ''}
+    ${d.couplephoto && d.couplephoto !== d.cover ? `<div class="rb-family" data-reveal>${h.img(d.couplephoto, 'Foto keluarga')}</div>` : ''}
     <div class="rb-hosts">${host(g, 'Bapak')}${host(b, 'Ibu')}</div>
   </section>
 
