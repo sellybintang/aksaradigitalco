@@ -35,9 +35,9 @@
     </div>`;
   };
 
-  const FITUR = ['Nama tamu otomatis di setiap link', 'Hitung mundur hari H', 'RSVP & buku ucapan', 'Amplop digital — salin rekening sekali ketuk', 'Galeri foto & kisah cinta', 'Peta lokasi & simpan ke kalender', 'Musik latar', 'Masa aktif sesuai paket'];
-  const PILL = ['Nama Tamu Otomatis', 'RSVP', 'Amplop Digital', 'Galeri', 'Musik', 'Maps'];
-  const LANGKAH = [
+  const FITUR_DEF = ['Nama tamu otomatis di setiap link', 'Hitung mundur hari H', 'RSVP & buku ucapan', 'Amplop digital — salin rekening sekali ketuk', 'Galeri foto & kisah cinta', 'Peta lokasi & simpan ke kalender', 'Musik latar', 'Masa aktif sesuai paket'];
+  const PILL_DEF = ['Nama Tamu Otomatis', 'RSVP', 'Amplop Digital', 'Galeri', 'Musik', 'Maps'];
+  const LANGKAH_DEF = [
     ['Pilih tema & checkout', 'Pilih tema favorit lalu selesaikan pesanan di Shopee.'],
     ['Kirim data', 'Kirim nama mempelai, jadwal acara, dan foto lewat chat Shopee.'],
     [`Jadi maks. ${KAT.proses}`, `Kami kirimkan link untuk dicek. ${KAT.revisi}.`],
@@ -69,11 +69,18 @@
   const ikonU = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IKON_U[k] || IKON_U.bintang}</svg>`;
 
   /* ---------------- layout per tema ---------------- */
-  const perTema = (meta) => ({
+  // meta.json "katalog" boleh mengganti teks bawaan (bernuansa pernikahan) untuk acara lain, mis. syukuran:
+  // { fitur: [...], pill: [...], label: [...], kirimData: '...', keunggulan: [[ikon, teks]], fasilitas: [[judul, ket]] }
+  const perTema = (meta) => {
+    const K = meta.katalog || {};
+    const FITUR = K.fitur || FITUR_DEF, PILL = K.pill || PILL_DEF;
+    const LANGKAH = LANGKAH_DEF.map((x, i) => (i === 1 && K.kirimData ? [x[0], K.kirimData] : x));
+    const FASILITAS = K.fasilitas || KAT.fasilitas;
+    return {
     utama: () => {
       const cols = [0, 1, 2, 3].map((c) => `<div class="col" style="--y:${[-150, 40, -70, 120][c]}px">${screen(meta, meta.layar.kolase[c * 2], .46)}${screen(meta, meta.layar.kolase[c * 2 + 1], .46)}</div>`).join('');
-      const UNG = KAT.keunggulan || [['jam', 'Aktif ' + KAT.aktif], ['revisi', KAT.revisi], ['kilat', 'Proses Cepat']];
-      const LBL = KAT.label || PILL;
+      const UNG = K.keunggulan || KAT.keunggulan || [['jam', 'Aktif ' + KAT.aktif], ['revisi', KAT.revisi], ['kilat', 'Proses Cepat']];
+      const LBL = K.label || KAT.label || PILL;
       const panjang = meta.nama.length > 11;
       return `
         <div class="bg-grain"></div>
@@ -134,7 +141,7 @@
         <h1>Fasilitas &amp; Bonus</h1>
         <p>Semua sudah termasuk dalam satu harga.</p>
       </header>
-      <div class="fs-grid">${KAT.fasilitas.map(([t, d]) => `<div class="fs-card"><i>${ikon(t)}</i><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></div>`).join('')}</div>
+      <div class="fs-grid">${FASILITAS.map(([t, d]) => `<div class="fs-card"><i>${ikon(t)}</i><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></div>`).join('')}</div>
       <footer class="fs-foot">${brand}</footer>`,
     'cara-order': () => `
       <div class="bg-grain"></div>
@@ -145,11 +152,12 @@
         ${brand}
       </section>
       <div class="co-phone">${screen(meta, 'cover', .92, { phone: true })}<span class="co-badge">Maks.<br><b>${esc(KAT.proses)}</b></span></div>`,
-  });
+    };
+  };
 
   /* ---------------- layout gabungan (bundel) ---------------- */
   const UNG = KAT.keunggulan || [];
-  const LBL = KAT.label || PILL;
+  const LBL = KAT.label || PILL_DEF;
   const ungChips = (cls) => `<ul class="kl-ung ${cls || ''}">${UNG.map(([k, t]) => `<li><i>${ikonU(k)}</i>${esc(t)}</li>`).join('')}</ul>`;
   const koleksi = (metas) => {
     const n = metas.length;

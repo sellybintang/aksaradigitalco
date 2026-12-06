@@ -56,6 +56,7 @@ const PRODUK = {
   'istana/hijau/df': '22-taman-istana',
   'wisteria/ungu/df': '23-lembah-wisteria',
   'wisteria/angsa/df': '24-danau-kembang-api',
+  'rumah/modern/df': '25-rumah-baru',
 };
 
 // keunikan tiap tema (untuk deskripsi)
@@ -73,6 +74,7 @@ const KHAS = {
   '23-lembah-wisteria': ['Nuansa lembah air terjun: krem, hijau botani, plum & mawar', 'Sampul ilustrasi 3D berlapis: air terjun, kanopi wisteria, merpati putih, kunang-kunang & lili yang bergerak', 'Navigasi bawah mengambang (Mempelai, Acara, Kisah, Maps, RSVP) + tombol musik', 'Tombol Tambah ke Kalender (.ics), Google Maps & salin alamat; kisah cinta berbentuk kartu kubah'],
   '24-danau-kembang-api': ['Nuansa taman danau pastel: tosca, mawar & emas', 'Sampul ilustrasi 3D berlapis: danau berangsa & landmark kota, lampu taman, kembang api berkelip, kolibri & mawar', 'Kamera menyapu danau lalu mundur memperlihatkan bingkai bunga saat sampul dibuka', 'Navigasi bawah mengambang, Google Maps & salin alamat, tombol Tambah ke Kalender'],
   '21-prambanan~tanpa-foto': ['Versi TANPA FOTO: cocok untuk mempelai yang tidak ingin memajang foto', 'Foto diganti ilustrasi pasangan berbusana adat Jawa yang bergerak halus', 'Opening segel lilin di gunungan yang terbelah saat dibuka', 'Tetap mewah: hijau zamrud & emas, sampul candi Prambanan 3D berlapis'],
+  '25-rumah-baru': ['Ilustrasi cat air rumah modern minimalis saat golden hour, netral untuk rumah siapa saja', 'Sampul kartu undangan krem-emas dengan bunga cat air & sapaan nama tamu', 'Halaman Doa & Makna Rumah berlatar malam dengan lentera menyala', 'Tanpa amplop digital: sopan untuk tasyakuran, tuan rumah yang menjamu'],
   '09-celestial': ['Langit malam berbintang yang berkelip', 'Peta bintang berbentuk hati, unik untuk setiap pasangan', 'Fase bulan asli pada malam pernikahan Anda', 'Efek melesat ke bintang saat undangan dibuka'],
 };
 
@@ -82,7 +84,58 @@ function readConfig() {
   return box.window.UNDANGAN_CONFIG || {};
 }
 
+// deskripsi untuk acara selain pernikahan (meta.acara), mis. Syukuran Rumah Baru
+function deskripsiAcara(meta, tema, kat) {
+  const judul = 'Undangan Digital Syukuran Rumah Baru Website Tasyakuran Pindahan Rumah Nama Tamu RSVP Musik Maps'.slice(0, 120);
+  const khas = (KHAS[tema] || []).map((k) => `- ${k}`).join('\n');
+  const fas = (meta.katalog && meta.katalog.fasilitas) || kat.fasilitas || [];
+  return `JUDUL PRODUK (${judul.length}/120 karakter)
+${judul}
+
+HARGA
+Samakan dengan produk Undangan Premium 7 Tema.
+
+DESKRIPSI
+UNDANGAN DIGITAL SYUKURAN RUMAH BARU - TEMA ${meta.nama.toUpperCase()}
+Kabarkan rasa syukur atas rumah baru kepada tetangga, kerabat & sahabat cukup dengan satu link. Elegan, hangat, dan setiap tamu disapa dengan namanya sendiri.
+
+KEISTIMEWAAN TEMA
+${khas}
+
+FASILITAS & BONUS (SUDAH TERMASUK)
+${fas.map(([t, d]) => `- ${t}: ${d}`).join('\n')}
+
+FITUR LENGKAP
+- Nama tamu otomatis di setiap link (Kepada Yth. ...)
+- Nama keluarga tuan rumah (Bapak & Ibu)
+- Doa & kutipan ayat (mis. QS. Al-Mu'minun: 29)
+- Hitung mundur menuju hari syukuran
+- Detail acara + keterangan waktu (mis. Ba'da Ashar) + tombol Denah Lokasi (Google Maps)
+- Simpan tanggal ke kalender
+- Ringkasan menu jamuan (opsional)
+- Cerita & galeri rumah (opsional)
+- RSVP konfirmasi kehadiran & titipan doa dari tamu
+- Musik latar (boleh request lagu)
+- Tampilan rapi di semua HP
+
+PROSES & KETENTUAN
+- Pengerjaan maksimal ${kat.proses} setelah data lengkap
+- ${kat.revisi} untuk perubahan data / teks sampai cocok
+- Masa aktif undangan ${kat.aktif}
+
+CARA ORDER
+1. Checkout produk ini
+2. Kirim nama keluarga, jadwal acara, alamat rumah & (opsional) foto rumah lewat chat Shopee
+3. Kami kirimkan link untuk dicek
+4. Undangan siap dibagikan ke tamu
+
+Cocok untuk: syukuran / tasyakuran rumah baru, pindahan rumah, selamatan rumah.
+Catatan: foto rumah boleh tidak dikirim, akan memakai ilustrasi rumah modern seperti pada gambar.
+`;
+}
+
 function deskripsi(meta, tema, kat) {
+  if (meta.acara) return deskripsiAcara(meta, tema, kat);
   const judul = `Undangan Pernikahan Digital Website Tema ${meta.nama} Premium Nama Tamu RSVP Musik Maps Amplop Digital`.slice(0, 120);
   const khas = (KHAS[tema] || []).map((k) => `- ${k}`).join('\n');
   return `JUDUL PRODUK (${judul.length}/120 karakter)

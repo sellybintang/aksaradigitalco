@@ -256,4 +256,4 @@ body[data-theme="25-rumah-baru"] .rb-footer small { color: var(--rb-navy-m); let
 @keyframes rb-spin { to { transform: rotate(360deg); } }
 
 /* ---------- mode foto katalog ---------- */
-.u-shot .rb-cover { position: absolute; }
+.u-shot .rb-cover { position: absolute; bottom: auto; height: 100vh; }

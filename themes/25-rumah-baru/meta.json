@@ -4,14 +4,138 @@
   "demo": "demo-rumah-baru",
   "musik": "/assets/music/rumah-baru.mp3",
   "acara": "Syukuran Rumah Baru",
-  "menu": { "Mempelai": "Beranda", "Ucapan": "Doa Tamu" },
-  "terang": true,
-  "warna": { "bg": "#192f5d", "bg2": "#2a4378", "kertas": "#f7f3e4", "aksen": "#c19a6b", "teks": "#f7f3e4", "teksRedup": "rgba(247,243,228,.72)" },
-  "font": { "judul": "'Cinzel Decorative', 'Playfair Display', serif", "label": "'Montserrat', sans-serif", "url": "https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Great+Vibes&family=Playfair+Display+SC:wght@700&family=Merriweather:ital,wght@0,400;1,400&family=Montserrat:wght@400;500;600&display=swap" },
+  "menu": {
+    "Mempelai": "Beranda",
+    "Ucapan": "Doa Tamu"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#192f5d",
+    "bg2": "#2a4378",
+    "kertas": "#f7f3e4",
+    "aksen": "#c19a6b",
+    "teks": "#f7f3e4",
+    "teksRedup": "rgba(247,243,228,.72)"
+  },
+  "font": {
+    "judul": "'Cinzel Decorative', 'Playfair Display', serif",
+    "label": "'Montserrat', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Great+Vibes&family=Playfair+Display+SC:wght@700&family=Merriweather:ital,wght@0,400;1,400&family=Montserrat:wght@400;500;600&display=swap"
+  },
   "layar": {
     "utama": "cover",
-    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "wishes"],
-    "tampilan": [["cover", "Pembuka"], ["couple", "Tuan Rumah"], ["events", "Acara"], ["story", "Cerita Rumah"]],
-    "fitur": ["events", "cover", "couple"]
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "wishes",
+      "events"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Tuan Rumah"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "story",
+        "Cerita Rumah"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Hitung mundur hari syukuran",
+      "RSVP & titipan doa dari tamu",
+      "Detail acara + Denah Lokasi (Google Maps)",
+      "Ringkasan menu jamuan",
+      "Cerita & galeri rumah (opsional)",
+      "Musik latar",
+      "Tanpa amplop digital, sopan untuk tasyakuran"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "RSVP",
+      "Titipan Doa",
+      "Jamuan",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Titipan Doa",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama keluarga, jadwal acara & alamat rumah baru lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk tetangga, kerabat & sahabat, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama keluarga"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & titipan doa tamu kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan siap kirim, tinggal salin & tempel"
+      ]
+    ]
   }
 }
