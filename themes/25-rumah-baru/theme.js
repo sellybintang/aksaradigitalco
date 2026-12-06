@@ -1,7 +1,7 @@
 /* Tema 25 — Rumah Baru (Syukuran Rumah Baru)
  * Elegan & bertradisi: krem lembut, bingkai emas ganda, ornamen bunga garis emas di sudut,
- * judul kaligrafi emas, teks navy, dan ilustrasi cat air rumah Joglo saat golden hour.
- * Buka undangan: kamera perlahan masuk ke rumah Joglo dengan cahaya senja yang hangat.
+ * judul kaligrafi emas, teks navy, dan ilustrasi cat air rumah modern minimalis saat golden hour.
+ * Buka undangan: kamera perlahan masuk ke rumah dengan cahaya senja yang hangat.
  *
  * Kolom Sheets sama dengan undangan pernikahan, dengan arti:
  *   pria_*   = Bapak (kepala keluarga)        wanita_* = Ibu (boleh kosong)
@@ -11,7 +11,7 @@
  *   cerita   = cerita rumah (tahun|judul|isi)  galeri = foto sudut rumah
  */
 (function () {
-  const ART = '/assets/rumah-baru/joglo.webp';
+  const ART = '/assets/rumah-baru/rumah-modern.svg';   // ilustrasi cat air rumah modern (ganti file ini untuk ilustrasi lain)
   // kluster bunga cat air dari desain (sudah termasuk garis bingkai emas, pas dengan .rb-frame sampul)
   const FLOWER_TL = '/assets/rumah-baru/bunga-kiri-atas.webp', FLOWER_BR = '/assets/rumah-baru/bunga-kanan-bawah.webp';
   const PIN = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="1.4"/><circle cx="12" cy="10" r="2.3" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
@@ -63,8 +63,7 @@
         return `${h.date(e.start)} | Pukul ${h.time(e.start).replace(':', '.')} ${e.tz || 'WIB'}`;
       };
       const whenNote = (e) => { const n = badda(h.parseDate(e.start)); return n ? `<span class="rb-when__note">(${n})</span>` : ''; };
-      const place = h.esc(e0.address || e0.place || '');
-      const art = (cls) => `<div class="rb-art ${cls || ''}"><img src="${ART}" alt="Ilustrasi rumah Joglo" decoding="async"></div>`;
+      const art = (cls) => `<div class="rb-art ${cls || ''}"><img src="${ART}" alt="Ilustrasi rumah baru bergaya modern minimalis" decoding="async"></div>`;
 
       const host = (p, role) => p.name ? `
         <article class="rb-host" data-reveal>
@@ -81,7 +80,7 @@
           <p class="rb-event__time">Pukul ${h.esc(h.time(e.start).replace(':', '.'))}${e.end ? ' – ' + h.esc(h.time(e.end).replace(':', '.')) : ' – selesai'} ${h.esc(e.tz || 'WIB')}</p>
           <div class="rb-event__place"><small>Kediaman Baru Kami</small><b>${h.esc(e.place)}</b>${e.address ? `<span>${h.esc(e.address)}</span>` : ''}</div>
           <div class="rb-event__btns">
-            ${e.maps ? `<a class="rb-btn rb-btn--line" href="${h.esc(h.mapsUrl(e))}" target="_blank" rel="noopener">${MAP}<span>Lihat Peta</span></a>` : ''}
+            ${e.maps ? `<a class="rb-btn rb-btn--line" href="${h.esc(h.mapsUrl(e))}" target="_blank" rel="noopener">${MAP}<span>Denah Lokasi</span></a>` : ''}
             <a class="rb-btn rb-btn--line" href="${h.esc(h.calendarUrl({ ...e, title: title(e) }, d))}" target="_blank" rel="noopener">Simpan Tanggal</a>
           </div>
         </article>`;
@@ -90,22 +89,18 @@
       const sectionTitle = (shot, label, text) => `<h2 class="rb-title"${shot ? ` data-shot="${shot}"` : ''}><small>${label}</small>${text}${flourish}</h2>`;
 
       return `
-<!-- sampul = kartu undangan utuh sesuai desain; setelah dibuka langsung ke Doa & Keluarga (tidak diulang) -->
+<!-- Sampul: sapaan tamu, judul, tuan rumah, waktu, ilustrasi rumah & aksi. Dibuat lega (tanpa blok teks bertumpuk);
+     kalimat undangan, alamat & penutup ada di halaman isi, jadi tidak ada yang diulang setelah dibuka. -->
 <section class="rb-cover" id="cover">
   <div class="rb-frame" aria-hidden="true"></div>
   <img class="rb-flower rb-flower--tl" src="${FLOWER_TL}" alt="" aria-hidden="true">
   <img class="rb-flower rb-flower--br" src="${FLOWER_BR}" alt="" aria-hidden="true">
   <h1 class="rb-c-title">Undangan Syukuran Rumah Baru</h1>
   <p class="rb-c-sub">Hadirilah &amp; Berdoalah Bersama Kami</p>
-  <p class="rb-c-to">Kepada Yth. Bapak/Ibu/Saudara/i${h.guest ? `,<br>${h.esc(h.guest)}:` : ''}</p>
-  <p class="rb-c-text">Kami mengundang Bapak/Ibu untuk hadir dalam acara tasyakuran atas kediaman baru kami.</p>
-  <p class="rb-hostline">Keluarga ${hosts}</p>
+  <div class="rb-c-to"><small>Kepada Yth.</small><b>${h.esc(h.guest || 'Bapak/Ibu/Saudara/i')}</b></div>
+  <div class="rb-c-host"><small>Dari kami sekeluarga</small><p class="rb-hostline">Keluarga ${hosts}</p></div>
   ${e0.start ? `<p class="rb-when">${h.esc(when(e0))}${whenNote(e0)}</p>` : ''}
   ${d.cover ? `<div class="rb-c-photo rb-art--cover">${h.img(d.cover, 'Rumah baru keluarga ' + hostsText)}</div>` : art('rb-art--cover')}
-  ${place ? `<p class="rb-c-place">Kediaman Baru Kami:<br>${place}</p>` : ''}
-  <div class="rb-closing">
-    <p>Merupakan suatu kebahagiaan &amp; kehormatan bagi kami apabila Bapak/Ibu dapat hadir. Jazakumullah Khairan Katsiran.</p>
-  </div>
   <div class="rb-c-actions">
     <button type="button" class="rb-action" data-open data-jump="rb-rsvp">${ENVELOPE}<span>Konfirmasi<br>Kehadiran</span></button>
     <button type="button" class="rb-btn rb-btn--solid rb-c-open" data-open>Buka Undangan</button>
@@ -114,16 +109,22 @@
 </section>
 
 <main id="main">
-  <!-- Doa & Makna Rumah + Keluarga: halaman pertama setelah dibuka, ruang tamu malam dengan lentera menyala -->
+  <!-- 1. Doa & Makna Rumah: ruang tamu malam dengan lentera menyala, kutipan doa dalam bingkai emas -->
   <section class="rb-sec rb-doa" data-shot="couple">
     <div class="rb-lanterns" aria-hidden="true">${LANTERN}${LANTERN}</div>
+    ${sectionTitle('', 'Doa &amp; Makna Rumah', 'Rumah yang Diberkahi')}
     ${d.quote ? `
-    <div class="rb-quote" data-reveal>
+    <figure class="rb-quote" data-reveal>
       <span class="rb-script rb-quote__basmalah">Bismillahirrahmanirrahim</span>
-      <p>“${h.esc(d.quote)}”</p>${d.quoteSource ? `<cite>${h.esc(d.quoteSource)}</cite>` : ''}
-    </div>` : ''}
-    ${sectionTitle('', 'Doa &amp; Keluarga', 'Kami yang Berbahagia')}
+      <blockquote>“${h.esc(d.quote)}”</blockquote>${d.quoteSource ? `<figcaption>${h.esc(d.quoteSource)}</figcaption>` : ''}
+    </figure>` : ''}
     <p class="rb-lead" data-reveal>Dengan penuh rasa syukur, semoga kediaman baru ini menjadi tempat yang penuh berkah, teduh, dan selalu hangat oleh silaturahmi.</p>
+  </section>
+
+  <!-- 2. Keluarga tuan rumah + kalimat undangan -->
+  <section class="rb-sec">
+    ${sectionTitle('', 'Tuan Rumah', 'Keluarga yang Berbahagia')}
+    <p class="rb-lead" data-reveal>Kami mengundang Bapak/Ibu/Saudara/i, sahabat &amp; kerabat untuk hadir dalam acara tasyakuran atas kediaman baru kami.</p>
     ${d.couplephoto && d.couplephoto !== d.cover ? `<div class="rb-family" data-reveal>${h.img(d.couplephoto, 'Foto keluarga')}</div>` : ''}
     <div class="rb-hosts">${host(g, 'Bapak')}${host(b, 'Ibu')}</div>
   </section>
@@ -134,16 +135,16 @@
     <div class="rb-count" data-countdown="${h.esc(e0.start)}" data-reveal>${cell('d', 'Hari')}${cell('h', 'Jam')}${cell('m', 'Menit')}${cell('s', 'Detik')}</div>
   </section>` : ''}
 
-  <section class="rb-sec rb-sec--art">
+  <!-- 3. Acara, lokasi & jamuan -->
+  <section class="rb-sec">
     ${sectionTitle('events', 'Waktu, Tempat &amp; Jamuan', 'Rangkaian Acara')}
     ${d.events.map(event).join('')}
     ${d.dishes.length ? `
     <article class="rb-dishes" data-reveal>
       <small>Jamuan yang Kami Siapkan</small>
-      <ul>${d.dishes.map((x) => `<li>${h.esc(x)}</li>`).join('')}</ul>
+      <p class="rb-dishes__list">${d.dishes.map((x) => `<span>${h.esc(x)}</span>`).join(' <i aria-hidden="true">·</i> ')}</p>
       <p>Mari bersantap bersama dalam suasana hangat kekeluargaan.</p>
     </article>` : ''}
-    ${art('rb-art--events')}
   </section>
 
   ${d.story.length ? `
@@ -189,7 +190,10 @@
   <footer class="rb-footer">
     <div class="rb-frame" aria-hidden="true">${corners()}</div>
     ${art('rb-art--footer')}
-    <p class="rb-footer__thanks">Terima kasih atas doa dan kehadiran Anda.</p>
+    <div class="rb-closing" data-reveal>
+      <p>Merupakan suatu kebahagiaan &amp; kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+      <p class="rb-closing__dua">Jazakumullah Khairan Katsiran.</p>
+    </div>
     <span class="rb-script">Kami yang berbahagia,</span>
     <p class="rb-hostline">Keluarga ${hosts}</p>
     ${d.photoCredit ? `<small>Foto: ${h.esc(d.photoCredit)}</small>` : ''}
@@ -224,7 +228,7 @@
     },
 
     onOpen(root) {
-      // tulisan memudar, lalu kamera perlahan masuk ke rumah Joglo dengan cahaya senja yang hangat
+      // tulisan memudar, lalu kamera perlahan masuk ke rumah dengan cahaya senja yang hangat
       const cover = root.querySelector('#cover');
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) { cover.classList.add('is-gone'); return Promise.resolve(); }
       cover.classList.add('is-opening');
