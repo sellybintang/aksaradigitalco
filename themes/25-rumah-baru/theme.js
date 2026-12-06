@@ -1,8 +1,9 @@
 /* Tema 25 — Rumah Baru (Syukuran Rumah Baru)
- * Hangat & homey: krem, terakota, hijau sage, cokelat kayu. Sampul berupa ilustrasi depan rumah;
- * "Buka Pintu" membuka pintu rumah lalu kamera masuk ke dalam rumah.
+ * Elegan & bertradisi: krem lembut, bingkai emas ganda, ornamen bunga garis emas di sudut,
+ * judul kaligrafi emas, teks navy, dan ilustrasi cat air rumah Joglo saat golden hour.
+ * Buka undangan: kamera perlahan masuk ke rumah Joglo dengan cahaya senja yang hangat.
  *
- * Kolom Sheets yang sama dengan undangan pernikahan, dengan arti:
+ * Kolom Sheets sama dengan undangan pernikahan, dengan arti:
  *   pria_*   = Bapak (kepala keluarga)        wanita_* = Ibu (boleh kosong)
  *   foto_sampul = foto rumah                  foto_berdua = foto keluarga
  *   akad_*   = acara utama (judul bawaan "Syukuran Rumah Baru")
@@ -10,40 +11,37 @@
  *   cerita   = cerita rumah (tahun|judul|isi)  galeri = foto sudut rumah
  */
 (function () {
+  const ART = '/assets/rumah-baru/joglo.webp';
   const NOTE = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3v10.55A4 4 0 1 0 14 17V7h4V3z"/></svg>';
-  const KEY = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M12 12h9M18 12v3M21 12v2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>';
+  const ENVELOPE = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="6" width="17" height="12" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.4"/><path d="M4 7l8 6 8-6" fill="none" stroke="currentColor" stroke-width="1.4"/></svg>';
+  const MAP = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7l5-2 6 2 5-2v12l-5 2-6-2-5 2z M9 5v12 M15 7v12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linejoin="round"/><path d="M12 3.2c1.6 0 2.8 1.2 2.8 2.7 0 2-2.8 4.6-2.8 4.6S9.2 7.9 9.2 5.9c0-1.5 1.2-2.7 2.8-2.7z" fill="currentColor"/></svg>';
   const pad = (n) => String(n).padStart(2, '0');
 
-  // ilustrasi depan rumah (dipakai di sampul, pembuka bila tanpa foto, dan penutup)
-  const house = (cls) => `
-  <svg class="rb-house ${cls || ''}" viewBox="0 0 320 250" aria-hidden="true">
-    <ellipse class="rb-house__shadow" cx="160" cy="238" rx="150" ry="9"/>
-    <rect class="rb-house__chimney" x="214" y="42" width="20" height="40" rx="2"/>
-    <path class="rb-house__roof" d="M40 118 L160 34 L280 118 Z"/>
-    <path class="rb-house__roofline" d="M28 122 L160 28 L292 122" />
-    <rect class="rb-house__wall" x="58" y="114" width="204" height="122" rx="3"/>
-    <g class="rb-house__win"><rect x="78" y="138" width="44" height="40" rx="3"/><path d="M100 138v40M78 158h44"/></g>
-    <g class="rb-house__win"><rect x="198" y="138" width="44" height="40" rx="3"/><path d="M220 138v40M198 158h44"/></g>
-    <circle class="rb-house__round" cx="160" cy="84" r="11"/>
-    <rect class="rb-house__inside" x="138" y="160" width="44" height="76" rx="22" ry="22"/>
-    <rect class="rb-house__door" x="138" y="160" width="44" height="76" rx="3"/>
-    <circle class="rb-house__knob" cx="174" cy="200" r="2.6"/>
-    <rect class="rb-house__step" x="128" y="234" width="64" height="6" rx="2"/>
-    <g class="rb-house__plant"><path d="M44 236c-6-14 2-26 10-30-2 10 2 18 6 30M60 236c2-14 12-22 20-22-6 8-8 14-10 22"/></g>
-    <g class="rb-house__plant"><path d="M262 236c-4-12 4-24 12-26-2 10 0 18 4 26M276 236c4-12 14-18 22-16-8 6-10 10-12 16"/></g>
+  // ornamen bunga garis emas untuk sudut bingkai
+  const corner = (pos) => `
+  <svg class="rb-corner rb-corner--${pos}" viewBox="0 0 120 120" aria-hidden="true">
+    <path d="M6 70C14 40 34 18 66 8" /><path d="M10 104C22 90 30 72 30 52" />
+    <g class="rb-corner__flower" transform="translate(34 34)"><path d="M0-13c5 4 5 9 0 13-5-4-5-9 0-13zM13 0c-4 5-9 5-13 0 4-5 9-5 13 0zM0 13c-5-4-5-9 0-13 5 4 5 9 0 13zM-13 0c4-5 9-5 13 0-4 5-9 5-13 0z"/><circle r="2.6"/></g>
+    <g class="rb-corner__flower rb-corner__flower--s" transform="translate(62 14) scale(.6)"><path d="M0-13c5 4 5 9 0 13-5-4-5-9 0-13zM13 0c-4 5-9 5-13 0 4-5 9-5 13 0zM0 13c-5-4-5-9 0-13 5 4 5 9 0 13zM-13 0c4-5 9-5 13 0-4 5-9 5-13 0z"/><circle r="2.6"/></g>
+    <path class="rb-corner__leaf" d="M18 58c-8-2-12-8-12-14 7 1 11 6 12 14zM46 20c2-8 8-12 14-12-1 7-6 11-14 12zM24 82c-7 2-13-1-16-6 6-2 12 0 16 6z"/>
   </svg>`;
+  const corners = () => ['tl', 'tr', 'bl', 'br'].map(corner).join('');
+  const flourish = '<svg class="rb-flourish" viewBox="0 0 220 18" aria-hidden="true"><path d="M2 9h80M138 9h80"/><path d="M84 9c8-8 16-8 26 0 10 8 18 8 26 0"/><circle cx="110" cy="9" r="2.4"/></svg>';
 
   window.UndanganTheme = {
     render(d, h) {
       const g = d.groom, b = d.bride, e0 = d.events[0] || {};
-      const dt = h.parseDate(e0.start);
-      const stamp = dt ? `${pad(dt.getDate())} · ${pad(dt.getMonth() + 1)} · ${dt.getFullYear()}` : '';
       const guest = h.guest || 'Bapak/Ibu/Saudara/i';
-      const names = [g.nick, b.nick].filter(Boolean).map(h.esc).join(' <span>&amp;</span> ');
-      const family = `Keluarga ${names}`;
+      const hosts = [g.nick ? `Bp. ${h.esc(g.nick)}` : '', b.nick ? `Ibu ${h.esc(b.nick)}` : ''].filter(Boolean).join(' <span>&amp;</span> ');
+      const hostsText = hosts.replace(/<[^>]+>/g, '').replace('&amp;', '&');
       // judul acara bawaan mesin masih bernuansa pernikahan → ganti ke istilah syukuran
       const title = (e) => (e.title === 'Akad Nikah' ? 'Syukuran Rumah Baru' : e.title === 'Resepsi' ? 'Ramah Tamah' : e.title);
-      const cover = d.cover || d.couplephoto;
+      const when = (e) => {
+        const dt = h.parseDate(e.start); if (!dt) return '';
+        return `${h.date(e.start)} | Pukul ${h.time(e.start).replace(':', '.')} ${e.tz || 'WIB'}`;
+      };
+      const art = (cls) => `<div class="rb-art ${cls || ''}"><img src="${ART}" alt="Ilustrasi rumah Joglo" decoding="async"></div>`;
+      const photo = d.cover || d.couplephoto;
 
       const host = (p, role) => p.name ? `
         <article class="rb-host" data-reveal>
@@ -55,59 +53,61 @@
 
       const event = (e) => `
         <article class="rb-event" data-reveal>
-          <span class="rb-event__icon">${KEY}</span>
           <h3>${h.esc(title(e))}</h3>
           <p class="rb-event__date">${h.esc(h.date(e.start))}</p>
-          <p class="rb-event__time">Pukul ${h.esc(h.time(e.start))}${e.end ? ' – ' + h.esc(h.time(e.end)) : ' – selesai'} ${h.esc(e.tz || 'WIB')}</p>
-          <p class="rb-event__place"><b>${h.esc(e.place)}</b>${e.address ? `<br>${h.esc(e.address)}` : ''}</p>
+          <p class="rb-event__time">Pukul ${h.esc(h.time(e.start).replace(':', '.'))}${e.end ? ' – ' + h.esc(h.time(e.end).replace(':', '.')) : ' – selesai'} ${h.esc(e.tz || 'WIB')}</p>
+          <div class="rb-event__place"><small>Kediaman Baru Kami</small><b>${h.esc(e.place)}</b>${e.address ? `<span>${h.esc(e.address)}</span>` : ''}</div>
           <div class="rb-event__btns">
-            ${e.maps ? `<a class="rb-btn rb-btn--line" href="${h.esc(h.mapsUrl(e))}" target="_blank" rel="noopener">Lihat Peta</a>` : ''}
+            ${e.maps ? `<a class="rb-btn rb-btn--line" href="${h.esc(h.mapsUrl(e))}" target="_blank" rel="noopener">${MAP}<span>Lihat Peta</span></a>` : ''}
             <a class="rb-btn rb-btn--line" href="${h.esc(h.calendarUrl({ ...e, title: title(e) }, d))}" target="_blank" rel="noopener">Simpan Tanggal</a>
           </div>
         </article>`;
 
       const cell = (k, label) => `<div><span data-cd="${k}">00</span><small>${label}</small></div>`;
-      const sectionTitle = (shot, label, text) => `<h2 class="rb-title"${shot ? ` data-shot="${shot}"` : ''}><small>${label}</small>${text}</h2>`;
+      const sectionTitle = (shot, label, text) => `<h2 class="rb-title"${shot ? ` data-shot="${shot}"` : ''}><small>${label}</small>${text}${flourish}</h2>`;
 
       return `
 <section class="rb-cover" id="cover">
-  <div class="rb-cover__sky" aria-hidden="true"><i class="rb-sun"></i><i class="rb-cloud rb-cloud--1"></i><i class="rb-cloud rb-cloud--2"></i></div>
-  <div class="rb-cover__text">
+  <div class="rb-frame" aria-hidden="true">${corners()}</div>
+  <div class="rb-cover__head">
     <small>Undangan Syukuran</small>
-    <h1>Rumah <em>Baru</em></h1>
-    <p class="rb-cover__family">${family}</p>
-    ${stamp ? `<p class="rb-cover__date">${h.esc(stamp)}</p>` : ''}
+    <h1>Rumah Baru</h1>
+    ${flourish}
   </div>
-  <div class="rb-cover__house">${house('rb-house--cover')}</div>
+  <p class="rb-cover__invite">Hadirilah &amp; Berdoalah<br>Bersama Kami</p>
+  <div class="rb-cover__hosts"><span class="rb-script">Keluarga</span><b>${hosts}</b></div>
+  ${e0.start ? `<p class="rb-cover__when">${h.esc(when(e0))}</p>` : ''}
+  ${art('rb-art--cover')}
   <div class="rb-cover__guest">
     <small>Kepada Yth.</small>
     <b>${h.esc(guest)}</b>
   </div>
-  <button class="rb-btn rb-btn--solid" data-open>${KEY}<span>Buka Pintu</span></button>
+  <button class="rb-btn rb-btn--solid" data-open>${ENVELOPE}<span>Buka Undangan</span></button>
   <p class="rb-cover__note">Mohon maaf apabila ada kesalahan penulisan nama/gelar</p>
 </section>
 
 <main id="main">
   <section class="rb-hero" data-shot="hero">
-    <div class="rb-hero__frame" data-reveal>${cover ? h.img(cover, 'Rumah baru ' + family.replace(/<[^>]+>/g, '')) : house('rb-house--hero')}</div>
+    <div class="rb-frame" aria-hidden="true">${corners()}</div>
     <div class="rb-hero__text" data-reveal>
-      <small>Alhamdulillah</small>
-      <h1>Rumah Baru Kami</h1>
-      <p class="rb-hero__family">${family}</p>
-      ${e0.start ? `<p class="rb-hero__date">${h.esc(h.date(e0.start))}</p>` : ''}
+      <small>Undangan Syukuran</small>
+      <h1>Rumah Baru</h1>
+      ${flourish}
     </div>
+    ${photo ? `<div class="rb-hero__photo" data-reveal>${h.img(photo, 'Rumah baru keluarga ' + hostsText)}</div>` : art('rb-art--hero')}
+    <div class="rb-hero__hosts" data-reveal><span class="rb-script">Keluarga</span><b>${hosts}</b>${e0.start ? `<p>${h.esc(h.date(e0.start))}</p>` : ''}</div>
   </section>
 
   ${d.quote ? `
   <section class="rb-quote" data-reveal>
-    <span class="rb-quote__mark" aria-hidden="true">“</span>
-    <p>${h.esc(d.quote)}</p>${d.quoteSource ? `<cite>${h.esc(d.quoteSource)}</cite>` : ''}
+    <span class="rb-script rb-quote__basmalah">Bismillahirrahmanirrahim</span>
+    <p>“${h.esc(d.quote)}”</p>${d.quoteSource ? `<cite>${h.esc(d.quoteSource)}</cite>` : ''}
   </section>` : ''}
 
-  <section class="rb-sec rb-sec--paper">
-    ${sectionTitle('couple', 'Tuan Rumah', 'Dengan Penuh Syukur')}
-    <p class="rb-lead" data-reveal>Dengan penuh rasa syukur, kami mengundang Bapak/Ibu/Saudara/i untuk hadir dan turut mendoakan rumah baru kami.</p>
-    ${d.couplephoto && d.couplephoto !== cover ? `<div class="rb-family" data-reveal>${h.img(d.couplephoto, 'Foto keluarga')}</div>` : ''}
+  <section class="rb-sec rb-sec--frame">
+    ${sectionTitle('couple', 'Tuan Rumah', 'Hadirilah &amp; Berdoalah')}
+    <p class="rb-lead" data-reveal>Kami mengundang Bapak/Ibu/Saudara/i, Sahabat &amp; Kerabat untuk hadir dalam acara tasyakuran atas kediaman baru kami.</p>
+    ${d.couplephoto && d.couplephoto !== photo ? `<div class="rb-family" data-reveal>${h.img(d.couplephoto, 'Foto keluarga')}</div>` : ''}
     <div class="rb-hosts">${host(g, 'Bapak')}${host(b, 'Ibu')}</div>
   </section>
 
@@ -117,9 +117,10 @@
     <div class="rb-count" data-countdown="${h.esc(e0.start)}" data-reveal>${cell('d', 'Hari')}${cell('h', 'Jam')}${cell('m', 'Menit')}${cell('s', 'Detik')}</div>
   </section>` : ''}
 
-  <section class="rb-sec rb-sec--paper">
+  <section class="rb-sec rb-sec--art">
     ${sectionTitle('events', 'Waktu &amp; Tempat', 'Rangkaian Acara')}
     ${d.events.map(event).join('')}
+    ${art('rb-art--events')}
   </section>
 
   ${d.story.length ? `
@@ -131,7 +132,7 @@
   </section>` : ''}
 
   ${d.gallery.length ? `
-  <section class="rb-sec rb-sec--paper">
+  <section class="rb-sec rb-sec--frame">
     ${sectionTitle('gallery', 'Galeri', 'Sudut Rumah Kami')}
     <div class="rb-gallery">${d.gallery.map((u, i) => `
       <button class="rb-shot rb-shot--${i % 5}" data-reveal data-zoom="${h.esc(u)}" aria-label="Perbesar foto ${i + 1}">${h.img(u, 'Foto ' + (i + 1))}</button>`).join('')}
@@ -148,14 +149,14 @@
         <label><input type="radio" name="hadir" value="Masih Ragu"><span>Ragu</span></label>
       </fieldset>
       <label>Jumlah Tamu<select name="jumlah"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option></select></label>
-      <label>Doa &amp; Ucapan<textarea name="ucapan" rows="3" maxlength="500" placeholder="Tulis doa untuk rumah baru kami"></textarea></label>
-      <button type="submit" class="rb-btn rb-btn--solid">Kirim</button>
+      <label>Doa &amp; Ucapan<textarea name="ucapan" rows="3" maxlength="500" placeholder="Tulis doa untuk kediaman baru kami"></textarea></label>
+      <button type="submit" class="rb-btn rb-btn--solid">${ENVELOPE}<span>Kirim</span></button>
       <p class="rb-form__done" data-rsvp-done hidden>Terima kasih atas konfirmasi dan doanya.</p>
     </form>
   </section>
 
   ${d.gifts.length || d.giftAddress ? `
-  <section class="rb-sec rb-sec--paper">
+  <section class="rb-sec rb-sec--frame">
     ${sectionTitle('gift', 'Tanda Kasih', 'Amplop Digital')}
     <p class="rb-lead">Kehadiran dan doa Anda adalah hadiah terindah. Bila ingin memberi tanda kasih, dapat melalui:</p>
     ${d.gifts.map((x) => `
@@ -172,9 +173,13 @@
   </section>
 
   <footer class="rb-footer">
-    ${house('rb-house--footer')}
-    <p>Terima kasih atas doa dan kehadiran Anda.</p>
-    <h2>${family}</h2>
+    <div class="rb-frame" aria-hidden="true">${corners()}</div>
+    <div class="rb-closing" data-reveal>
+      <p>Merupakan suatu kebahagiaan &amp; kehormatan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu.</p>
+      <p class="rb-closing__dua">Jazakumullah Khairan Katsiran</p>
+    </div>
+    <span class="rb-script">Kami yang berbahagia,</span>
+    <h2>Keluarga ${hosts}</h2>
     ${d.photoCredit ? `<small>Foto: ${h.esc(d.photoCredit)}</small>` : ''}
     ${h.brand ? `<small>Undangan digital oleh ${h.esc(h.brand)}</small>` : ''}
   </footer>
@@ -197,14 +202,14 @@
     },
 
     onOpen(root) {
-      // pintu rumah terbuka (cahaya hangat dari dalam), lalu kamera masuk melewati pintu
+      // tulisan memudar, lalu kamera perlahan masuk ke rumah Joglo dengan cahaya senja yang hangat
       const cover = root.querySelector('#cover');
       if (matchMedia('(prefers-reduced-motion: reduce)').matches) { cover.classList.add('is-gone'); return Promise.resolve(); }
       cover.classList.add('is-opening');
       return new Promise((ok) => {
-        setTimeout(() => cover.classList.add('is-entering'), 900);
-        // mode slide: mesin yang memudarkan sampul (tetap di posisi masuk pintu); mode gulir: tema yang menyembunyikan
-        setTimeout(() => { if (!document.body.classList.contains('u-slide')) cover.classList.add('is-gone'); ok(); }, 1750);
+        setTimeout(() => cover.classList.add('is-entering'), 500);
+        // mode slide: mesin yang memudarkan sampul (tetap di posisi masuk rumah); mode gulir: tema yang menyembunyikan
+        setTimeout(() => { if (!document.body.classList.contains('u-slide')) cover.classList.add('is-gone'); ok(); }, 1600);
       });
     },
   };
