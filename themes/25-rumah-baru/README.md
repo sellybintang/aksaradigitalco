@@ -14,7 +14,8 @@ judul kaligrafi emas, teks navy, dan ilustrasi cat air rumah **Joglo** saat gold
 | Tuan rumah | "Kami mengundang Bapak/Ibu/Saudara/i, Sahabat & Kerabat…", kartu Bapak & Ibu |
 | Hitung mundur | Kotak navy berangka emas |
 | Acara | Kartu berbingkai emas, "Kediaman Baru Kami", tombol peta & kalender, ilustrasi Joglo di bawah |
-| Cerita rumah · Galeri · RSVP · Hadiah · Ucapan | Gaya emas–navy yang sama (cerita & galeri opsional) |
+| Cerita rumah · Galeri · RSVP · Ucapan | Gaya emas–navy yang sama (cerita & galeri opsional) |
+| *(tanpa Amplop Digital)* | Sengaja tidak ada bagian hadiah/rekening: di syukuran, tuan rumah yang menjamu tamu. Kolom `rekening` & `alamat_kado` diabaikan |
 | Penutup | Kotak "Merupakan suatu kebahagiaan & kehormatan…", "Jazakumullah Khairan Katsiran", nama keluarga |
 
 ## Arti kolom Sheets untuk tema ini

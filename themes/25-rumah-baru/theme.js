@@ -183,17 +183,8 @@
     </form>
   </section>
 
-  ${d.gifts.length || d.giftAddress ? `
-  <section class="rb-sec rb-sec--frame">
-    ${sectionTitle('gift', 'Tanda Kasih', 'Amplop Digital')}
-    <p class="rb-lead">Kehadiran dan doa Anda adalah hadiah terindah. Bila ingin memberi tanda kasih, dapat melalui:</p>
-    ${d.gifts.map((x) => `
-      <article class="rb-gift" data-reveal>
-        <div><small>${h.esc(x.bank)}</small><b>${h.esc(x.number)}</b><span>a.n. ${h.esc(x.name)}</span></div>
-        <button class="rb-btn rb-btn--line" data-copy="${h.esc(x.number)}">Salin</button>
-      </article>`).join('')}
-    ${d.giftAddress ? `<article class="rb-gift" data-reveal><div><small>Kirim Kado</small><span>${h.esc(d.giftAddress)}</span></div><button class="rb-btn rb-btn--line" data-copy="${h.esc(d.giftAddress)}">Salin</button></article>` : ''}
-  </section>` : ''}
+  <!-- Tanpa bagian Amplop Digital / hadiah: di syukuran, tuan rumah yang menjamu tamu.
+       Kolom rekening & alamat_kado sengaja diabaikan di tema ini. -->
 
   <section class="rb-sec">
     ${sectionTitle('wishes', 'Doa &amp; Harapan', 'Doa &amp; Ucapan')}
