@@ -57,6 +57,7 @@ const PRODUK = {
   'wisteria/ungu/df': '23-lembah-wisteria',
   'wisteria/angsa/df': '24-danau-kembang-api',
   'rumah/modern/df': '25-rumah-baru',
+  'rumah/hangat/df': '26-rumah-hangat',
 };
 
 // keunikan tiap tema (untuk deskripsi)
@@ -75,6 +76,7 @@ const KHAS = {
   '24-danau-kembang-api': ['Nuansa taman danau pastel: tosca, mawar & emas', 'Sampul ilustrasi 3D berlapis: danau berangsa & landmark kota, lampu taman, kembang api berkelip, kolibri & mawar', 'Kamera menyapu danau lalu mundur memperlihatkan bingkai bunga saat sampul dibuka', 'Navigasi bawah mengambang, Google Maps & salin alamat, tombol Tambah ke Kalender'],
   '21-prambanan~tanpa-foto': ['Versi TANPA FOTO: cocok untuk mempelai yang tidak ingin memajang foto', 'Foto diganti ilustrasi pasangan berbusana adat Jawa yang bergerak halus', 'Opening segel lilin di gunungan yang terbelah saat dibuka', 'Tetap mewah: hijau zamrud & emas, sampul candi Prambanan 3D berlapis'],
   '25-rumah-baru': ['Ilustrasi cat air rumah modern minimalis saat golden hour, netral untuk rumah siapa saja', 'Sampul kartu undangan krem-emas dengan bunga cat air & sapaan nama tamu', 'Halaman Doa & Makna Rumah berlatar malam dengan lentera menyala', 'Tanpa amplop digital: sopan untuk tasyakuran, tuan rumah yang menjamu'],
+  '26-rumah-hangat': ['Sampul pintu lengkung hijau sage berpapan "Selamat Datang", nama tamu tertulis di keset', 'Animasi buka pintu: daun pintu berayun & cahaya hangat dari dalam rumah', 'Kartu acara berbentuk rumah, daftar jamuan & hitung mundur', 'Gaya modern & segar (sage, terakota, pasir), tanpa amplop digital'],
   '09-celestial': ['Langit malam berbintang yang berkelip', 'Peta bintang berbentuk hati, unik untuk setiap pasangan', 'Fase bulan asli pada malam pernikahan Anda', 'Efek melesat ke bintang saat undangan dibuka'],
 };
 
@@ -86,7 +88,8 @@ function readConfig() {
 
 // deskripsi untuk acara selain pernikahan (meta.acara), mis. Syukuran Rumah Baru
 function deskripsiAcara(meta, tema, kat) {
-  const judul = 'Undangan Digital Syukuran Rumah Baru Website Tasyakuran Pindahan Rumah Nama Tamu RSVP Musik Maps'.slice(0, 120);
+  const K = meta.katalog || {};
+  const judul = (K.judul || 'Undangan Digital Syukuran Rumah Baru Website Tasyakuran Pindahan Rumah Nama Tamu RSVP Musik Maps').slice(0, 120);
   const khas = (KHAS[tema] || []).map((k) => `- ${k}`).join('\n');
   const fas = (meta.katalog && meta.katalog.fasilitas) || kat.fasilitas || [];
   return `JUDUL PRODUK (${judul.length}/120 karakter)
@@ -97,7 +100,7 @@ Samakan dengan produk Undangan Premium 7 Tema.
 
 DESKRIPSI
 UNDANGAN DIGITAL SYUKURAN RUMAH BARU - TEMA ${meta.nama.toUpperCase()}
-Kabarkan rasa syukur atas rumah baru kepada tetangga, kerabat & sahabat cukup dengan satu link. Elegan, hangat, dan setiap tamu disapa dengan namanya sendiri.
+Kabarkan rasa syukur atas rumah baru kepada tetangga, kerabat & sahabat cukup dengan satu link. ${K.pembuka || 'Elegan, hangat, dan setiap tamu disapa dengan namanya sendiri.'}
 
 KEISTIMEWAAN TEMA
 ${khas}
@@ -110,7 +113,7 @@ FITUR LENGKAP
 - Nama keluarga tuan rumah (Bapak & Ibu)
 - Doa & kutipan ayat (mis. QS. Al-Mu'minun: 29)
 - Hitung mundur menuju hari syukuran
-- Detail acara + keterangan waktu (mis. Ba'da Ashar) + tombol Denah Lokasi (Google Maps)
+- Detail acara${K.badda === false ? '' : " + keterangan waktu (mis. Ba'da Ashar)"} + tombol Denah Lokasi (Google Maps)
 - Simpan tanggal ke kalender
 - Ringkasan menu jamuan (opsional)
 - Cerita & galeri rumah (opsional)
@@ -130,7 +133,7 @@ CARA ORDER
 4. Undangan siap dibagikan ke tamu
 
 Cocok untuk: syukuran / tasyakuran rumah baru, pindahan rumah, selamatan rumah.
-Catatan: foto rumah boleh tidak dikirim, akan memakai ilustrasi rumah modern seperti pada gambar.
+Catatan: ${K.catatan || 'foto rumah boleh tidak dikirim, akan memakai ilustrasi rumah modern seperti pada gambar.'}
 `;
 }
 

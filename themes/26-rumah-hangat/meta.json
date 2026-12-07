@@ -62,7 +62,7 @@
     "fitur": [
       "Nama tamu otomatis di setiap link",
       "Hitung mundur hari syukuran",
-      "RSVP & titipan doa dari tamu",
+      "RSVP & doa dari tamu",
       "Detail acara + Denah Lokasi (Google Maps)",
       "Ringkasan menu jamuan",
       "Cerita & galeri rumah (opsional)",
@@ -136,6 +136,10 @@
         "Template Pesan WA",
         "Teks undangan siap kirim, tinggal salin & tempel"
       ]
-    ]
+    ],
+    "judul": "Undangan Digital Tasyakuran Rumah Baru Modern Open House Syukuran Pindahan Website Nama Tamu RSVP Maps",
+    "pembuka": "Modern, segar & ramah: tamu disambut pintu lengkung yang terbuka, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto rumah boleh tidak dikirim, undangan tetap cantik dengan ilustrasi pintu & rumah seperti pada gambar."
   }
 }
