@@ -100,9 +100,10 @@
       return `
 <!-- Sampul: malam berbintang, untaian lampu, rumah masih gelap; tamu menyalakan lampu untuk masuk -->
 <section class="cr-cover" id="cover">
-  <div class="cr-sky" aria-hidden="true">${STARS}<span class="cr-moon"></span></div>
+  <div class="cr-sky" aria-hidden="true">${STARS}</div>
   ${GARLAND}
   <div class="cr-c-text">
+    <span class="cr-moon" aria-hidden="true"></span>
     <small>Undangan Tasyakuran Rumah Baru</small>
     <h1>Cahaya <em>Rumah</em> Kami</h1>
     <p class="cr-c-host">Keluarga ${hosts}</p>

@@ -38,7 +38,7 @@ body[data-theme="27-cahaya-rumah"] small { font: 500 .64rem var(--cr-sans); lett
 .cr-sky { position: absolute; inset: 0; pointer-events: none; }
 .cr-sky i { position: absolute; border-radius: 50%; background: #fff; opacity: .7; animation: cr-twinkle 3.2s ease-in-out infinite; }
 @keyframes cr-twinkle { 50% { opacity: .15; } }
-.cr-moon { position: absolute; top: 15%; right: 12%; width: calc(var(--u) * 9); height: calc(var(--u) * 9); border-radius: 50%; box-shadow: calc(var(--u) * -2.2) calc(var(--u) * 1.2) 0 0 var(--cr-amber-l); transform: rotate(-20deg); filter: drop-shadow(0 0 10px rgba(255, 226, 163, .45)); }
+.cr-moon { position: absolute; top: calc(var(--u) * -11); right: calc(var(--u) * 2); width: calc(var(--u) * 9); height: calc(var(--u) * 9); border-radius: 50%; box-shadow: calc(var(--u) * -2.2) calc(var(--u) * 1.2) 0 0 var(--cr-amber-l); transform: rotate(-20deg); filter: drop-shadow(0 0 10px rgba(255, 226, 163, .45)); }
 /* untaian lampu taman */
 .cr-garland { position: absolute; top: 0; left: 0; width: 100%; height: calc(var(--u) * 16); z-index: 1; overflow: visible; }
 .cr-garland__wire { fill: none; stroke: rgba(251, 241, 223, .35); stroke-width: 1.2; }
