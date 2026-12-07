@@ -1,0 +1,224 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@400;500;600&display=swap');
+
+/* ===== Tema 27 — Cahaya Rumah (Syukuran Rumah Baru) — malam biru, lampu taman & jendela yang menyala ===== */
+:root {
+  --cr-night: #131c33;
+  --cr-night-2: #1c2846;
+  --cr-night-3: #26355a;
+  --cr-amber: #f4b860;
+  --cr-amber-l: #ffe2a3;
+  --cr-cream: #fbf1df;
+  --cr-cream-d: rgba(251, 241, 223, .72);
+  --cr-rose: #e39a82;
+  --cr-line: rgba(244, 184, 96, .3);
+  --cr-serif: 'Cormorant Garamond', Georgia, serif;
+  --cr-sans: 'Jost', system-ui, sans-serif;
+}
+
+body[data-theme="27-cahaya-rumah"] { font-family: var(--cr-sans); color: var(--cr-cream); background: #0c1224; }
+body[data-theme="27-cahaya-rumah"] #app { max-width: 480px; margin: 0 auto; min-height: 100vh; position: relative; overflow-x: hidden;
+  background: linear-gradient(180deg, var(--cr-night), var(--cr-night-2)); box-shadow: 0 0 60px rgba(0, 0, 0, .4); }
+body[data-theme="27-cahaya-rumah"] small { font: 500 .64rem var(--cr-sans); letter-spacing: .28em; text-transform: uppercase; color: var(--cr-amber); }
+
+/* ---------- tombol ---------- */
+.cr-btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 12px 26px; border: 0; border-radius: 999px; cursor: pointer;
+  font: 600 .78rem var(--cr-sans); letter-spacing: .1em; text-transform: uppercase; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.cr-btn svg { width: 19px; height: 19px; fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
+.cr-btn--glow { background: var(--cr-amber); color: var(--cr-night); box-shadow: 0 0 0 4px rgba(244, 184, 96, .18), 0 0 28px rgba(244, 184, 96, .45); }
+.cr-btn--glow:hover { transform: translateY(-1px); box-shadow: 0 0 0 6px rgba(244, 184, 96, .22), 0 0 40px rgba(244, 184, 96, .6); }
+.cr-btn--line { min-height: 44px; padding: 9px 16px; background: transparent; color: var(--cr-amber-l); border: 1.3px solid var(--cr-line); font-size: .68rem; letter-spacing: .06em; }
+.cr-btn--line:hover { background: var(--cr-amber); color: var(--cr-night); border-color: var(--cr-amber); }
+
+/* ---------- sampul ---------- */
+.cr-cover { --u: min(1vw, 4.8px); position: fixed; inset: 0; z-index: 20; max-width: 480px; margin: 0 auto; overflow: hidden; text-align: center;
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: min(calc(var(--u) * 3.2), 2vh); padding: 9vh calc(var(--u) * 8) 4vh;
+  background: radial-gradient(90% 50% at 50% 100%, #2a3a63, transparent 70%), linear-gradient(180deg, #0c1326, var(--cr-night) 55%, #1b2747); transition: opacity .6s ease, visibility .6s; }
+.cr-cover.is-gone { opacity: 0; visibility: hidden; pointer-events: none; }
+.cr-cover > :not(.cr-sky):not(.cr-garland) { position: relative; z-index: 2; margin: 0; flex-shrink: 0; }
+.cr-sky { position: absolute; inset: 0; pointer-events: none; }
+.cr-sky i { position: absolute; border-radius: 50%; background: #fff; opacity: .7; animation: cr-twinkle 3.2s ease-in-out infinite; }
+@keyframes cr-twinkle { 50% { opacity: .15; } }
+.cr-moon { position: absolute; top: 15%; right: 12%; width: calc(var(--u) * 9); height: calc(var(--u) * 9); border-radius: 50%; box-shadow: calc(var(--u) * -2.2) calc(var(--u) * 1.2) 0 0 var(--cr-amber-l); transform: rotate(-20deg); filter: drop-shadow(0 0 10px rgba(255, 226, 163, .45)); }
+/* untaian lampu taman */
+.cr-garland { position: absolute; top: 0; left: 0; width: 100%; height: calc(var(--u) * 16); z-index: 1; overflow: visible; }
+.cr-garland__wire { fill: none; stroke: rgba(251, 241, 223, .35); stroke-width: 1.2; }
+.cr-bulb path { stroke: rgba(251, 241, 223, .35); stroke-width: 1.2; }
+.cr-bulb circle { fill: #4a4f66; transition: fill .35s, filter .35s; transition-delay: calc(var(--i) * 70ms); }
+/* lampu taman berkedip pelan bahkan sebelum dibuka, supaya sampul terasa hidup */
+.cr-bulb:nth-child(3n) circle { fill: #c7974f; filter: drop-shadow(0 0 4px rgba(244, 184, 96, .7)); animation: cr-blink 2.6s ease-in-out infinite; }
+@keyframes cr-blink { 50% { fill: #6b6150; filter: none; } }
+.cr-cover.is-lit .cr-bulb circle { fill: var(--cr-amber-l); filter: drop-shadow(0 0 6px var(--cr-amber)) drop-shadow(0 0 14px rgba(244, 184, 96, .7)); animation: none; }
+
+.cr-c-text { display: grid; gap: calc(var(--u) * 1.6); }
+.cr-c-text small { font-size: max(9.5px, calc(var(--u) * 2.5)) !important; }
+.cr-c-text h1 { margin: 0; font: 500 min(calc(var(--u) * 11.5), 6.6vh)/1 var(--cr-serif); color: var(--cr-cream); }
+.cr-c-text h1 em { color: var(--cr-amber); }
+.cr-c-host { margin: 0; font: italic 500 max(16px, calc(var(--u) * 5.4))/1.2 var(--cr-serif); color: var(--cr-cream-d); }
+
+/* rumah */
+.cr-house { display: block; width: min(calc(var(--u) * 80), 34vh * 1.52); height: auto; overflow: visible; }
+.cr-house__glow { fill: var(--cr-amber); opacity: 0; filter: blur(22px); transition: opacity .9s .5s; }
+.cr-house__wall { fill: #2d3c63; stroke: #50628f; stroke-width: 1.2; }
+.cr-house__roof { fill: none; stroke: #6274a3; stroke-width: 6; stroke-linecap: round; stroke-linejoin: round; }
+.cr-house__chimney { fill: #2c3a5e; }
+.cr-house__tree { fill: none; stroke: #2c3a5e; stroke-width: 4; stroke-linecap: round; }
+.cr-house__leaf { fill: #243458; }
+.cr-house__mullion { fill: none; stroke: #3a4a72; stroke-width: 1.6; }
+.cr-house__ground { stroke: #3a4a72; stroke-width: 1.6; }
+.cr-house__path { fill: #2a3757; transition: fill .6s .9s; }
+.cr-house__knob { fill: #c7974f; }
+.cr-win, .cr-door { fill: #192239; transition: fill .4s, filter .4s; transition-delay: calc(.35s + var(--w) * .22s); }
+.cr-lamp { fill: #3d4560; transition: fill .4s, filter .4s; transition-delay: calc(.35s + var(--w) * .22s); }
+.is-lit .cr-win { fill: var(--win, #ffd98a); filter: drop-shadow(0 0 8px rgba(244, 184, 96, .8)); }
+.is-lit .cr-door { fill: #f0a95a; filter: drop-shadow(0 0 6px rgba(244, 184, 96, .7)); }
+.is-lit .cr-lamp { fill: var(--cr-amber-l); filter: drop-shadow(0 0 6px var(--cr-amber)); }
+.is-lit .cr-house__glow { opacity: .28; }
+.is-lit .cr-house__path { fill: #6e5a3e; }
+/* satu jendela sudah menyala di sampul: rumah terasa berpenghuni */
+.cr-cover:not(.is-lit) .cr-win[style*="--w:2"] { fill: #8d6a3c; filter: drop-shadow(0 0 4px rgba(244, 184, 96, .5)); }
+
+.cr-c-to { display: grid; gap: calc(var(--u) * 1.2); padding: calc(var(--u) * 2.6) calc(var(--u) * 7); border: 1px solid var(--cr-line); border-radius: 14px; background: rgba(251, 241, 223, .05); }
+.cr-c-to small { font-size: max(9px, calc(var(--u) * 2.3)) !important; color: var(--cr-cream-d) !important; }
+.cr-c-to b { font: 600 max(18px, calc(var(--u) * 6))/1.15 var(--cr-serif); color: var(--cr-amber-l); overflow-wrap: anywhere; }
+.cr-c-date { font: 500 max(12px, calc(var(--u) * 3.1)) var(--cr-sans); letter-spacing: .06em; color: var(--cr-cream-d); }
+.cr-cover .cr-btn--glow { padding: calc(var(--u) * 3.2) calc(var(--u) * 7); animation: cr-pulse 2.4s ease-in-out infinite; }
+@keyframes cr-pulse { 50% { box-shadow: 0 0 0 8px rgba(244, 184, 96, .1), 0 0 36px rgba(244, 184, 96, .6); } }
+
+/* muncul berurutan */
+.cr-cover > :not(.cr-sky) { animation: cr-up .9s ease both; }
+.cr-cover > .cr-garland { animation-name: cr-fade; }
+.cr-cover > :nth-child(3) { animation-delay: .1s; } .cr-cover > :nth-child(4) { animation-delay: .25s; }
+.cr-cover > :nth-child(5) { animation-delay: .4s; } .cr-cover > :nth-child(6) { animation-delay: .5s; }
+.cr-cover > .cr-btn--glow { animation: cr-up .9s .6s ease both, cr-pulse 2.4s 1.5s ease-in-out infinite; }
+@keyframes cr-up { from { opacity: 0; transform: translateY(12px); } }
+@keyframes cr-fade { from { opacity: 0; } }
+
+/* nyalakan lampu: teks memudar, lampu & jendela menyala, rumah mendekat, cahaya hangat memenuhi layar */
+.cr-cover.is-lit .cr-c-to, .cr-cover.is-lit .cr-c-date, .cr-cover.is-lit > .cr-btn { opacity: 0; transform: translateY(8px); transition: opacity .4s, transform .4s; animation: none; }
+.cr-cover.is-lit .cr-house { animation: none; transition: transform 1.2s cubic-bezier(.6, 0, .3, 1); }
+.cr-cover.is-entering .cr-house { transform: scale(4.2) translateY(-4%); }
+.cr-cover.is-entering .cr-c-text { opacity: 0; transition: opacity .4s; animation: none; }
+.cr-cover::after { content: ''; position: absolute; inset: 0; z-index: 5; background: radial-gradient(circle at 50% 60%, #fff1cc, var(--cr-amber) 45%, var(--cr-night) 100%); opacity: 0; pointer-events: none; transition: opacity .6s .45s; }
+.cr-cover.is-entering::after { opacity: 1; }
+
+/* ---------- bagian isi ---------- */
+.cr-sec { position: relative; padding: 62px 28px; text-align: center; }
+.cr-head { display: grid; justify-items: center; gap: 8px; margin: 0 0 30px; }
+.cr-head h2 { margin: 0; max-width: 15ch; font: 500 2.1rem/1.1 var(--cr-serif); color: var(--cr-cream); }
+.cr-head__dots { display: flex; gap: 7px; margin-top: 4px; }
+.cr-head__dots i { width: 6px; height: 6px; border-radius: 50%; background: var(--cr-amber); box-shadow: 0 0 8px var(--cr-amber); }
+.cr-head__dots i:nth-child(2) { background: var(--cr-amber-l); }
+.cr-lead { margin: 0 auto 28px; max-width: 34ch; font: 400 1rem/1.8 var(--cr-sans); color: var(--cr-cream-d); }
+
+.cr-welcome { background: radial-gradient(70% 40% at 50% 0, rgba(244, 184, 96, .14), transparent 70%); }
+.cr-photo { width: min(86%, 340px); margin: 0 auto 24px; overflow: hidden; border-radius: 16px; border: 1px solid var(--cr-line); box-shadow: 0 0 30px rgba(244, 184, 96, .18); aspect-ratio: 4 / 3; }
+.cr-photo--round { width: 180px; aspect-ratio: 1; border-radius: 50%; }
+.cr-photo img, .cr-photo .u-ph { width: 100%; height: 100%; object-fit: cover; display: block; }
+.cr-hosts { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; max-width: 380px; margin: 0 auto; }
+.cr-host { display: grid; justify-items: center; align-content: center; gap: 4px; padding: 20px 12px; border-radius: 18px; background: rgba(251, 241, 223, .06); border: 1px solid var(--cr-line); }
+.cr-host:only-child { grid-column: span 2; }
+.cr-host__photo { width: 76px; height: 76px; margin-bottom: 6px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 2px var(--cr-amber), 0 0 18px rgba(244, 184, 96, .4); }
+.cr-host__photo img, .cr-host__photo .u-ph { width: 100%; height: 100%; object-fit: cover; }
+.cr-host h3 { margin: 0; font: 600 1.35rem/1.15 var(--cr-serif); color: var(--cr-cream); }
+.cr-host a { font-size: .76rem; color: var(--cr-amber); text-decoration: none; }
+
+.cr-pray { overflow: hidden; background: linear-gradient(180deg, #0e1529, var(--cr-night)); }
+.cr-pray__moon { display: block; width: 54px; height: 54px; margin: 0 auto 22px; border-radius: 50%; box-shadow: -12px 6px 0 0 var(--cr-amber-l); transform: rotate(-20deg) translateX(8px); filter: drop-shadow(0 0 14px rgba(255, 226, 163, .5)); }
+.cr-quote { max-width: 340px; margin: 0 auto; padding: 0 6px; }
+.cr-quote blockquote { margin: 0; font: italic 500 1.32rem/1.6 var(--cr-serif); color: var(--cr-cream); }
+.cr-quote figcaption { margin-top: 18px; font: 500 .64rem var(--cr-sans); letter-spacing: .28em; text-transform: uppercase; color: var(--cr-amber); }
+
+/* acara: kalender kecil + detail */
+.cr-event { display: grid; grid-template-columns: 86px 1fr; gap: 16px; max-width: 380px; margin: 0 auto 16px; padding: 18px; text-align: left; border-radius: 18px; background: rgba(251, 241, 223, .06); border: 1px solid var(--cr-line); }
+.cr-event__cal { align-self: start; display: grid; justify-items: center; align-content: start; gap: 2px; padding: 10px 4px 12px; border-radius: 14px; background: var(--cr-cream); color: var(--cr-night); text-align: center; box-shadow: 0 0 22px rgba(244, 184, 96, .25); }
+.cr-event__cal small { color: #b4643f !important; letter-spacing: .12em !important; font-size: .58rem !important; }
+.cr-event__cal b { font: 600 2.4rem/1 var(--cr-serif); }
+.cr-event__cal span { font: 500 .66rem/1.3 var(--cr-sans); letter-spacing: .04em; }
+.cr-event h3 { margin: 0 0 6px; font: 600 1.4rem/1.15 var(--cr-serif); color: var(--cr-amber-l); }
+.cr-event__time { margin: 0 0 8px; font-size: .86rem; color: var(--cr-cream); }
+.cr-event__place { display: grid; gap: 2px; margin: 0; font-size: .84rem; line-height: 1.5; color: var(--cr-cream-d); }
+.cr-event__place b { color: var(--cr-cream); font-weight: 500; }
+.cr-event__btns { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 12px; }
+.cr-event__btns .cr-btn--line { padding: 8px 12px; }
+.cr-count { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; max-width: 340px; margin: 22px auto 0; }
+.cr-count div { display: grid; gap: 2px; aspect-ratio: 1; align-content: center; border-radius: 50%; background: radial-gradient(circle at 50% 40%, rgba(255, 226, 163, .22), rgba(244, 184, 96, .06)); border: 1px solid var(--cr-line); }
+.cr-count span { font: 600 1.7rem/1 var(--cr-serif); color: var(--cr-amber-l); }
+.cr-count small { font-size: .5rem !important; letter-spacing: .16em !important; color: var(--cr-cream-d) !important; }
+.u-tick { animation: cr-tick .4s ease; }
+@keyframes cr-tick { from { opacity: .4; transform: translateY(-3px); } }
+
+/* jamuan: daftar bertitik lampu */
+.cr-menu { background: radial-gradient(60% 40% at 50% 100%, rgba(227, 154, 130, .12), transparent 70%); }
+.cr-dishes { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; max-width: 360px; margin: 0 auto 20px; padding: 0; list-style: none; }
+.cr-dishes li { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--cr-line); background: rgba(251, 241, 223, .05); font: 500 1.08rem var(--cr-serif); color: var(--cr-cream); }
+.cr-note { margin: 0 auto; max-width: 30ch; font: italic 500 1.05rem/1.6 var(--cr-serif); color: var(--cr-cream-d); }
+
+/* cerita: garis lampu */
+.cr-story { list-style: none; max-width: 340px; margin: 0 auto; padding: 0 0 0 26px; text-align: left; border-left: 1px dashed var(--cr-line); }
+.cr-story li { position: relative; padding: 0 0 24px 6px; }
+.cr-story li::before { content: ''; position: absolute; left: -33px; top: 3px; width: 12px; height: 12px; border-radius: 50%; background: var(--cr-amber); box-shadow: 0 0 10px var(--cr-amber); }
+.cr-story h3 { margin: 4px 0; font: 600 1.25rem var(--cr-serif); color: var(--cr-cream); }
+.cr-story p { margin: 0; font-size: .9rem; line-height: 1.7; color: var(--cr-cream-d); }
+
+.cr-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; max-width: 380px; margin: 0 auto; }
+.cr-shot { padding: 0; border: 0; border-radius: 14px; overflow: hidden; aspect-ratio: 1; background: var(--cr-night-3); cursor: zoom-in; box-shadow: 0 0 0 1px var(--cr-line); }
+.cr-shot:first-child { grid-column: span 2; aspect-ratio: 16 / 10; }
+.cr-shot img, .cr-shot .u-ph { width: 100%; height: 100%; object-fit: cover; transition: transform .5s; }
+.cr-shot:hover img { transform: scale(1.04); }
+
+/* rsvp */
+.cr-form { display: grid; gap: 16px; max-width: 360px; margin: 0 auto; text-align: left; }
+.cr-form label, .cr-form legend { display: grid; gap: 6px; font: 500 .74rem var(--cr-sans); letter-spacing: .06em; color: var(--cr-cream-d); }
+.cr-form input:not([type="radio"]), .cr-form select, .cr-form textarea { font: 400 1rem var(--cr-sans); color: var(--cr-cream); padding: 12px 14px; border: 1px solid var(--cr-line); border-radius: 12px; background: rgba(251, 241, 223, .06); outline: none; }
+.cr-form select option { color: #222; }
+.cr-form input::placeholder, .cr-form textarea::placeholder { color: rgba(251, 241, 223, .45); }
+.cr-form input:focus, .cr-form select:focus, .cr-form textarea:focus { border-color: var(--cr-amber); }
+.cr-choice { display: flex; gap: 8px; margin: 0; padding: 0; border: 0; }
+.cr-choice legend { margin-bottom: 6px; }
+.cr-choice label { flex: 1; display: block; }
+.cr-choice input { position: absolute; opacity: 0; }
+.cr-choice span { display: block; padding: 11px 4px; white-space: nowrap; text-align: center; border-radius: 999px; border: 1px solid var(--cr-line); font-size: .84rem; color: var(--cr-cream); cursor: pointer; }
+.cr-choice input:checked + span { background: var(--cr-amber); border-color: var(--cr-amber); color: var(--cr-night); font-weight: 600; }
+.cr-choice input:focus-visible + span { outline: 2px solid var(--cr-amber-l); outline-offset: 2px; }
+.cr-form button { justify-self: center; margin-top: 4px; }
+.cr-form__done { margin: 0; text-align: center; font: italic 500 1.05rem var(--cr-serif); color: var(--cr-amber-l); }
+
+.cr-wishes { display: grid; gap: 12px; max-width: 360px; margin: 0 auto; max-height: 460px; overflow-y: auto; text-align: left; }
+.cr-wish { padding: 14px 16px; border-radius: 14px; background: rgba(251, 241, 223, .06); border-left: 2px solid var(--cr-amber); }
+.cr-wish header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+.cr-wish b { font: 600 1.08rem var(--cr-serif); color: var(--cr-cream); }
+.cr-wish header span { font-size: .6rem; padding: 3px 9px; border-radius: 999px; background: rgba(244, 184, 96, .16); color: var(--cr-amber-l); font-weight: 500; letter-spacing: .04em; }
+.cr-wish p { margin: 0; font-size: .9rem; line-height: 1.65; color: var(--cr-cream-d); }
+
+/* penutup: rumah yang sudah menyala */
+.cr-footer { display: grid; justify-items: center; gap: 14px; padding: 46px 30px 90px; text-align: center; background: radial-gradient(70% 40% at 50% 30%, rgba(244, 184, 96, .14), transparent 70%); }
+.cr-footer__house { width: min(100%, 320px); }
+.cr-footer__house .cr-house { width: 100%; }
+.cr-footer__house .cr-win, .cr-footer__house .cr-door, .cr-footer__house .cr-lamp { transition: none; }
+.cr-closing { margin: 0; max-width: 32ch; font: italic 500 1.15rem/1.6 var(--cr-serif); color: var(--cr-cream); }
+.cr-footer__host { margin: 0; text-wrap: balance; font: italic 600 1.7rem/1.2 var(--cr-serif); color: var(--cr-amber-l); }
+body[data-theme="27-cahaya-rumah"] .cr-fine { color: var(--cr-cream-d); letter-spacing: .12em; font-size: .56rem; }
+
+.cr-lightbox { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 20px; background: rgba(8, 12, 24, .94); }
+.cr-lightbox[hidden] { display: none; }
+.cr-lightbox img { max-width: 100%; max-height: 86vh; border-radius: 8px; }
+.cr-lightbox__close { position: absolute; top: 14px; right: 18px; border: 0; background: none; color: #fff; font-size: 2rem; }
+
+.cr-music { position: fixed; right: max(16px, calc(50vw - 224px)); bottom: 20px; z-index: 40; width: 46px; height: 46px; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--cr-amber); color: var(--cr-night); box-shadow: 0 0 22px rgba(244, 184, 96, .5); opacity: 0; pointer-events: none; transition: opacity .4s; }
+.cr-music svg { width: 20px; height: 20px; }
+.u-opened .cr-music { opacity: 1; pointer-events: auto; }
+.cr-music.is-playing svg { animation: cr-spin 3s linear infinite; }
+@keyframes cr-spin { to { transform: rotate(360deg); } }
+
+/* ---------- mode slide ---------- */
+body[data-theme="27-cahaya-rumah"] .u-slidenav__btn { display: none !important; }
+body.u-slide.u-opened[data-theme="27-cahaya-rumah"] .u-dock { transform: translate(-50%, 0); opacity: 1; pointer-events: auto; }
+body.u-slide[data-theme="27-cahaya-rumah"] .cr-sec { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding: 60px 26px 130px; }
+body.u-slide[data-theme="27-cahaya-rumah"] .cr-footer { min-height: 100svh; align-content: center; padding-bottom: 130px; }
+body[data-theme="27-cahaya-rumah"] .u-dock { gap: 4px; padding: 6px; border-radius: 22px; box-shadow: 0 0 0 1px var(--cr-line), 0 10px 30px rgba(0, 0, 0, .4); }
+body[data-theme="27-cahaya-rumah"] .u-dock button { min-width: 58px; min-height: 50px; padding: 8px 8px 6px; gap: 4px; }
+body[data-theme="27-cahaya-rumah"] .u-dock svg { width: 20px; height: 20px; }
+body[data-theme="27-cahaya-rumah"] .u-dock span { font-size: .58rem; }
+
+/* ---------- mode foto katalog ---------- */
+.u-shot .cr-cover { position: absolute; bottom: auto; height: 100vh; }

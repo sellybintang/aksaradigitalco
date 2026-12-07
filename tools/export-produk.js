@@ -58,6 +58,7 @@ const PRODUK = {
   'wisteria/angsa/df': '24-danau-kembang-api',
   'rumah/modern/df': '25-rumah-baru',
   'rumah/hangat/df': '26-rumah-hangat',
+  'rumah/malam/df': '27-cahaya-rumah',
 };
 
 // keunikan tiap tema (untuk deskripsi)
@@ -77,6 +78,7 @@ const KHAS = {
   '21-prambanan~tanpa-foto': ['Versi TANPA FOTO: cocok untuk mempelai yang tidak ingin memajang foto', 'Foto diganti ilustrasi pasangan berbusana adat Jawa yang bergerak halus', 'Opening segel lilin di gunungan yang terbelah saat dibuka', 'Tetap mewah: hijau zamrud & emas, sampul candi Prambanan 3D berlapis'],
   '25-rumah-baru': ['Ilustrasi cat air rumah modern minimalis saat golden hour, netral untuk rumah siapa saja', 'Sampul kartu undangan krem-emas dengan bunga cat air & sapaan nama tamu', 'Halaman Doa & Makna Rumah berlatar malam dengan lentera menyala', 'Tanpa amplop digital: sopan untuk tasyakuran, tuan rumah yang menjamu'],
   '26-rumah-hangat': ['Sampul pintu lengkung hijau sage berpapan "Selamat Datang", nama tamu tertulis di keset', 'Animasi buka pintu: daun pintu berayun & cahaya hangat dari dalam rumah', 'Kartu acara berbentuk rumah, daftar jamuan & hitung mundur', 'Gaya modern & segar (sage, terakota, pasir), tanpa amplop digital'],
+  '27-cahaya-rumah': ['Nuansa malam biru berbintang dengan bulan sabit & untaian lampu taman', 'Tombol "Nyalakan Lampu": jendela rumah menyala satu per satu saat undangan dibuka', 'Kartu acara berkalender, hitung mundur berbentuk bola lampu & jamuan malam', "Cocok untuk syukuran ba'da Isya / malam hari, tanpa amplop digital"],
   '09-celestial': ['Langit malam berbintang yang berkelip', 'Peta bintang berbentuk hati, unik untuk setiap pasangan', 'Fase bulan asli pada malam pernikahan Anda', 'Efek melesat ke bintang saat undangan dibuka'],
 };
 

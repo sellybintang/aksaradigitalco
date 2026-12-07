@@ -27,6 +27,7 @@ window.UNDANGAN_CONFIG = {
     AD012: '24-danau-kembang-api',
     AD013: '25-rumah-baru',          // Syukuran Rumah Baru (bukan pernikahan)
     AD014: '26-rumah-hangat',        // Syukuran Rumah Baru, versi modern sage & terakota
+    AD015: '27-cahaya-rumah',        // Syukuran Rumah Baru, nuansa malam & lampu
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)

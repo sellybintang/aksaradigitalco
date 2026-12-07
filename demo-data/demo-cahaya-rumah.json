@@ -1,0 +1,42 @@
+{
+  "slug": "demo-cahaya-rumah",
+  "template": "27-cahaya-rumah",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "pria_nama": "Rizal Hakim",
+  "pria_panggilan": "Rizal",
+  "wanita_nama": "Laila Putri",
+  "wanita_panggilan": "Laila",
+  "akad_judul": "Tasyakuran & Doa Bersama",
+  "akad_mulai": "2027-03-06 19:30",
+  "akad_selesai": "2027-03-06 20:30",
+  "akad_tempat": "Kediaman Keluarga Bp. Rizal",
+  "akad_alamat": "Jl. Flamboyan No. 5, Perumahan Taman Cemara, Yogyakarta",
+  "kutipan": "Ya Tuhanku, tempatkanlah aku pada tempat yang diberkahi, dan Engkau adalah sebaik-baik Pemberi tempat.",
+  "kutipan_sumber": "QS. Al-Mu'minun: 29",
+  "cerita": "2021|Mimpi Kecil|Di kontrakan sempit, kami menggambar denah rumah impian di balik kalender bekas.\n2024|Rumah Mulai Berdiri|Setiap malam kami mampir, melihat dinding yang tumbuh sedikit demi sedikit.\n2027|Lampu Pertama|Malam ini lampu rumah kami menyala untuk pertama kalinya. Alhamdulillah.",
+  "jamuan": "Nasi Kebuli|Gulai Kambing|Ayam Bakar|Acar & Sambal|Martabak Manis|Wedang Jahe",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Pak Haji Slamet",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah, semoga rumahnya selalu terang oleh ibadah dan silaturahmi."
+    },
+    {
+      "nama": "Mbak Dewi & Mas Arif",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat menempati rumah baru! Semoga betah dan selalu penuh tawa."
+    },
+    {
+      "nama": "Teman Kantor Rizal",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Ikut bahagia, semoga rumahnya jadi tempat pulang yang paling nyaman."
+    }
+  ],
+  "resepsi_judul": "Makan Malam Bersama",
+  "resepsi_mulai": "2027-03-06 20:30",
+  "resepsi_selesai": "2027-03-06 22:00",
+  "resepsi_tempat": "Kediaman Keluarga Bp. Rizal",
+  "resepsi_alamat": "Jl. Flamboyan No. 5, Perumahan Taman Cemara, Yogyakarta"
+}
