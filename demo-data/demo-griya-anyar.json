@@ -1,0 +1,42 @@
+{
+  "slug": "demo-griya-anyar",
+  "template": "29-griya-anyar",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "pria_nama": "Hendro Wibowo",
+  "pria_panggilan": "Hendro",
+  "wanita_nama": "Ratna Sari",
+  "wanita_panggilan": "Ratna",
+  "akad_judul": "Selamatan & Pengajian",
+  "akad_mulai": "2027-05-08 16:00",
+  "akad_selesai": "2027-05-08 17:30",
+  "akad_tempat": "Kediaman Keluarga Bp. Hendro",
+  "akad_alamat": "Jl. Sawo Kecik No. 21, Laweyan, Surakarta",
+  "kutipan": "Ya Tuhanku, tempatkanlah aku pada tempat yang diberkahi, dan Engkau adalah sebaik-baik Pemberi tempat.",
+  "kutipan_sumber": "QS. Al-Mu'minun: 29",
+  "cerita": "2019|Ngontrak di Kampung|Rumah kecil di gang sempit, tempat anak-anak kami belajar berjalan.\n2024|Membangun Pelan-pelan|Bata demi bata, kami bangun dengan sabar dan doa orang tua.\n2027|Griya Anyar|Alhamdulillah, rumah ini siap kami tempati dan kami syukuri bersama.",
+  "jamuan": "Tumpeng Nasi Kuning|Ingkung Ayam|Urap Sayur|Sambal Goreng Ati|Jajan Pasar|Wedang Uwuh",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Pak RT Sutarno",
+      "kehadiran": "Hadir",
+      "ucapan": "Sugeng ngenggeni griya anyar, mugi tansah pinaringan berkah lan katentreman."
+    },
+    {
+      "nama": "Bude Sri & Keluarga",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah, semoga rumahnya membawa rezeki dan kebahagiaan untuk sekeluarga."
+    },
+    {
+      "nama": "Rekan Kerja Ratna",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat ya Bu Ratna, semoga betah dan rumahnya selalu ramai silaturahmi."
+    }
+  ],
+  "resepsi_judul": "Kenduri & Ramah Tamah",
+  "resepsi_mulai": "2027-05-08 18:45",
+  "resepsi_selesai": "2027-05-08 21:00",
+  "resepsi_tempat": "Kediaman Keluarga Bp. Hendro",
+  "resepsi_alamat": "Jl. Sawo Kecik No. 21, Laweyan, Surakarta"
+}

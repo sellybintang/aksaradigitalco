@@ -1,0 +1,218 @@
+@import url('https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;500;600;700&display=swap');
+
+/* ===== Tema 29 — Griya Anyar (Syukuran Rumah Baru) — batik kawung sogan & emas, kertas krem, rumah joglo ===== */
+:root {
+  --ga-sogan: #5b3820;
+  --ga-sogan-d: #3f2615;
+  --ga-brown: #4a2e1c;
+  --ga-gold: #c0904a;
+  --ga-gold-l: #e2c48a;
+  --ga-cream: #f6efe2;
+  --ga-paper: #fdf8ee;
+  --ga-green: #4f6b45;
+  --ga-ink: #3b2a1e;
+  --ga-ink-2: #6e5a4a;
+  --ga-line: rgba(192, 144, 74, .45);
+  --ga-serif: 'Marcellus', Georgia, serif;
+  --ga-sans: 'Mulish', system-ui, sans-serif;
+  /* motif kawung: empat bulatan lonjong mengelilingi satu titik */
+  --ga-kawung-gold: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cg fill='%23c0904a' fill-opacity='.2' stroke='%23e2c48a' stroke-opacity='.55' stroke-width='1.1'%3E%3Cellipse cx='11' cy='11' rx='9.6' ry='5' transform='rotate(45 11 11)'/%3E%3Cellipse cx='33' cy='11' rx='9.6' ry='5' transform='rotate(-45 33 11)'/%3E%3Cellipse cx='11' cy='33' rx='9.6' ry='5' transform='rotate(-45 11 33)'/%3E%3Cellipse cx='33' cy='33' rx='9.6' ry='5' transform='rotate(45 33 33)'/%3E%3C/g%3E%3Cg fill='%23e2c48a' fill-opacity='.7'%3E%3Ccircle cx='22' cy='22' r='1.8'/%3E%3Ccircle cx='0' cy='0' r='1.8'/%3E%3Ccircle cx='44' cy='0' r='1.8'/%3E%3Ccircle cx='0' cy='44' r='1.8'/%3E%3Ccircle cx='44' cy='44' r='1.8'/%3E%3C/g%3E%3C/svg%3E");
+  --ga-kawung-soft: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44' viewBox='0 0 44 44'%3E%3Cg fill='none' stroke='%23c0904a' stroke-opacity='.16' stroke-width='1'%3E%3Cellipse cx='11' cy='11' rx='9.6' ry='5' transform='rotate(45 11 11)'/%3E%3Cellipse cx='33' cy='11' rx='9.6' ry='5' transform='rotate(-45 33 11)'/%3E%3Cellipse cx='11' cy='33' rx='9.6' ry='5' transform='rotate(-45 11 33)'/%3E%3Cellipse cx='33' cy='33' rx='9.6' ry='5' transform='rotate(45 33 33)'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+body[data-theme="29-griya-anyar"] { font-family: var(--ga-sans); color: var(--ga-ink); background: #e9dcc6; }
+body[data-theme="29-griya-anyar"] #app { max-width: 480px; margin: 0 auto; min-height: 100vh; position: relative; overflow-x: hidden;
+  background: var(--ga-kawung-soft), var(--ga-cream); background-size: 44px 44px, auto; box-shadow: 0 0 50px rgba(60, 35, 15, .18); }
+body[data-theme="29-griya-anyar"] small { font: 700 .62rem var(--ga-sans); letter-spacing: .26em; text-transform: uppercase; color: var(--ga-gold); }
+
+/* hiasan garis emas */
+.ga-orn { display: block; width: 150px; height: 12px; margin: 2px auto 0; overflow: visible; }
+.ga-orn path { fill: none; stroke: var(--ga-gold); stroke-width: 1.4; }
+.ga-orn circle { fill: var(--ga-gold); }
+
+/* ---------- tombol ---------- */
+.ga-btn { display: inline-flex; align-items: center; justify-content: center; gap: 9px; min-height: 46px; padding: 12px 26px; border: 0; border-radius: 6px; cursor: pointer;
+  font: 700 .76rem var(--ga-sans); letter-spacing: .12em; text-transform: uppercase; text-decoration: none; transition: transform .25s, box-shadow .25s, background .25s, color .25s; }
+.ga-btn svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.ga-btn--solid { background: var(--ga-sogan); color: var(--ga-gold-l); box-shadow: inset 0 0 0 1px var(--ga-gold), inset 0 0 0 4px var(--ga-sogan), inset 0 0 0 5px rgba(226, 196, 138, .5), 0 8px 18px rgba(60, 35, 15, .25); }
+.ga-btn--solid:hover { transform: translateY(-1px); background: var(--ga-sogan-d); }
+.ga-btn--line { min-height: 40px; padding: 8px 10px; gap: 6px; background: transparent; color: var(--ga-sogan); border: 1.3px solid var(--ga-gold); font-size: .58rem; letter-spacing: .05em; white-space: nowrap; }
+.ga-btn--line svg { width: 15px; height: 15px; }
+.ga-btn--line:hover { background: var(--ga-sogan); color: var(--ga-gold-l); }
+
+/* ---------- sampul ---------- */
+.ga-cover { --u: min(1vw, 4.8px); position: fixed; inset: 0; z-index: 20; max-width: 480px; margin: 0 auto; overflow: hidden; text-align: center;
+  display: grid; place-items: center; padding: 3.5vh calc(var(--u) * 6); transition: opacity .5s ease, visibility .5s; }
+.ga-cover.is-gone { opacity: 0; visibility: hidden; pointer-events: none; }
+.ga-gate { position: absolute; top: 0; bottom: 0; width: 50.5%; z-index: 0; background: var(--ga-kawung-gold), linear-gradient(180deg, var(--ga-sogan), var(--ga-sogan-d)); background-size: 44px 44px, auto;
+  transition: transform 1s cubic-bezier(.6, 0, .25, 1) .22s; }
+.ga-gate--l { left: 0; background-position: right top, 0 0; box-shadow: inset -2px 0 0 var(--ga-gold), inset -7px 0 0 var(--ga-sogan-d), inset -8px 0 0 rgba(226, 196, 138, .5); }
+.ga-gate--r { right: 0; background-position: left top, 0 0; box-shadow: inset 2px 0 0 var(--ga-gold), inset 7px 0 0 var(--ga-sogan-d), inset 8px 0 0 rgba(226, 196, 138, .5); }
+
+.ga-card { position: relative; z-index: 2; width: 100%; max-width: 400px; display: flex; flex-direction: column; align-items: center; gap: min(calc(var(--u) * 2.4), 1.5vh);
+  padding: calc(var(--u) * 7) calc(var(--u) * 6) calc(var(--u) * 6); border-radius: 4px; background: var(--ga-paper);
+  box-shadow: inset 0 0 0 1.5px var(--ga-gold), inset 0 0 0 6px var(--ga-paper), inset 0 0 0 7px var(--ga-line), 0 18px 40px rgba(0, 0, 0, .35);
+  transition: opacity .45s, transform .45s; }
+.ga-card > * { margin: 0; flex-shrink: 0; }
+.ga-card > small { font-size: max(9.5px, calc(var(--u) * 2.4)) !important; }
+.ga-card h1 { margin: 0; font: 400 min(calc(var(--u) * 12), 6.4vh)/1 var(--ga-serif); color: var(--ga-sogan); letter-spacing: .02em; }
+.ga-card h1 em { font-style: normal; color: var(--ga-gold); }
+.ga-c-host { font: 600 max(13px, calc(var(--u) * 3.5))/1.3 var(--ga-sans); color: var(--ga-ink-2); }
+.ga-c-to { display: grid; gap: calc(var(--u) * 1); width: 100%; padding: calc(var(--u) * 2.6) calc(var(--u) * 4); border-top: 1px solid var(--ga-line); border-bottom: 1px solid var(--ga-line); }
+.ga-c-to small { font-size: max(9px, calc(var(--u) * 2.2)) !important; color: var(--ga-ink-2) !important; }
+.ga-c-to b { font: 400 max(18px, calc(var(--u) * 5.8))/1.15 var(--ga-serif); color: var(--ga-sogan); overflow-wrap: anywhere; }
+.ga-c-date { font: 600 max(12px, calc(var(--u) * 3)) var(--ga-sans); letter-spacing: .03em; color: var(--ga-ink-2); }
+.ga-card .ga-btn--solid { padding: calc(var(--u) * 3.2) calc(var(--u) * 6.5); }
+
+/* rumah joglo */
+.ga-joglo { display: block; width: min(100%, calc(var(--u) * 66), 26vh * 1.5); height: auto; overflow: visible; }
+.ga-joglo__roof1 { fill: var(--ga-brown); }
+.ga-joglo__roof2 { fill: #6a4027; }
+.ga-joglo__tile { fill: none; stroke: rgba(226, 196, 138, .28); stroke-width: 1.2; }
+.ga-joglo__ridge { stroke: var(--ga-sogan-d); stroke-width: 6; stroke-linecap: round; }
+.ga-joglo__gold { fill: var(--ga-gold); }
+.ga-joglo__wall { fill: #a0683c; }
+.ga-joglo__carve { fill: none; stroke: var(--ga-gold-l); stroke-width: 1.2; opacity: .8; }
+.ga-joglo__win { fill: #f3d9a0; }
+.ga-joglo__door { fill: #6a4027; stroke: var(--ga-gold); stroke-width: 1.5; }
+.ga-joglo__saka { fill: #7a4b2b; }
+.ga-joglo__base { fill: #c9b796; }
+.ga-joglo__tree { fill: var(--ga-green); opacity: .85; }
+.ga-joglo__trunk { stroke: #6a5238; stroke-width: 4; stroke-linecap: round; }
+
+/* muncul berurutan */
+.ga-card { animation: ga-up .9s ease both; }
+.ga-card .ga-joglo { animation: ga-up .9s .2s ease both; }
+@keyframes ga-up { from { opacity: 0; transform: translateY(14px); } }
+
+/* buka undangan: kartu memudar, panel batik bergeser membuka */
+.ga-cover.is-opening .ga-card { opacity: 0; transform: scale(.94); animation: none; }
+.ga-cover.is-opening .ga-gate--l { transform: translateX(-101%); }
+.ga-cover.is-opening .ga-gate--r { transform: translateX(101%); }
+
+/* ---------- bagian isi ---------- */
+.ga-sec { position: relative; padding: 62px 26px; text-align: center; }
+.ga-head { display: grid; justify-items: center; gap: 8px; margin: 0 0 28px; }
+.ga-head h2 { margin: 0; max-width: 16ch; font: 400 2rem/1.15 var(--ga-serif); color: var(--ga-sogan); text-wrap: balance; }
+.ga-lead { margin: 0 auto 28px; max-width: 34ch; font: 400 .97rem/1.85 var(--ga-sans); color: var(--ga-ink-2); }
+
+.ga-photo { width: min(86%, 340px); margin: 0 auto 24px; padding: 6px; border: 1.5px solid var(--ga-gold); background: var(--ga-paper); aspect-ratio: 4 / 3; }
+.ga-photo--round { width: 180px; aspect-ratio: 1; border-radius: 50%; }
+.ga-photo img, .ga-photo .u-ph { width: 100%; height: 100%; object-fit: cover; display: block; border-radius: inherit; }
+.ga-hosts { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; max-width: 360px; margin: 0 auto; }
+.ga-host { display: grid; justify-items: center; align-content: start; gap: 6px; padding: 22px 10px 20px; background: var(--ga-paper);
+  box-shadow: inset 0 0 0 1.2px var(--ga-gold), inset 0 0 0 5px var(--ga-paper), inset 0 0 0 6px var(--ga-line); }
+.ga-host:only-child { grid-column: span 2; max-width: 220px; justify-self: center; width: 100%; }
+.ga-host__photo { width: 72px; height: 72px; margin-bottom: 6px; border-radius: 50%; overflow: hidden; box-shadow: 0 0 0 2px var(--ga-gold); }
+.ga-host__photo img, .ga-host__photo .u-ph { width: 100%; height: 100%; object-fit: cover; }
+/* inisial dalam belah ketupat */
+.ga-host__ini { display: grid; place-items: center; width: 54px; height: 54px; margin: 8px 0 12px; transform: rotate(45deg); background: var(--ga-sogan); box-shadow: 0 0 0 3px var(--ga-paper), 0 0 0 4.5px var(--ga-gold); }
+.ga-host__ini span { transform: rotate(-45deg); font: 400 1.7rem/1 var(--ga-serif); color: var(--ga-gold-l); }
+.ga-host h3 { margin: 0; font: 400 1.18rem/1.25 var(--ga-serif); color: var(--ga-ink); }
+.ga-host a { font-size: .74rem; color: var(--ga-gold); text-decoration: none; }
+
+/* doa: blok sogan bermotif kawung */
+.ga-pray { background: var(--ga-kawung-gold), linear-gradient(180deg, var(--ga-sogan), var(--ga-sogan-d)); background-size: 44px 44px, auto; }
+.ga-pray .ga-head h2 { color: var(--ga-paper); }
+.ga-pray small { color: var(--ga-gold-l) !important; }
+.ga-quote { max-width: 330px; margin: 0 auto; padding: 30px 24px; background: rgba(63, 38, 21, .88); box-shadow: inset 0 0 0 1.2px var(--ga-gold), inset 0 0 0 6px rgba(63, 38, 21, .88), inset 0 0 0 7px rgba(226, 196, 138, .4); }
+.ga-quote blockquote { margin: 0; font: 400 1.15rem/1.7 var(--ga-serif); color: var(--ga-paper); }
+.ga-quote figcaption { margin-top: 16px; font: 700 .62rem var(--ga-sans); letter-spacing: .24em; text-transform: uppercase; color: var(--ga-gold-l); }
+
+/* acara: pita tanggal sogan + isi */
+.ga-event { max-width: 380px; margin: 0 auto 14px; text-align: left; background: var(--ga-paper); box-shadow: 0 0 0 1.2px var(--ga-gold), 0 8px 18px rgba(60, 35, 15, .08); }
+.ga-event__band { display: flex; align-items: center; gap: 12px; padding: 10px 16px; background: var(--ga-kawung-gold), var(--ga-sogan); background-size: 44px 44px, auto; color: var(--ga-paper); }
+.ga-event__band b { font: 400 2.1rem/1 var(--ga-serif); color: var(--ga-gold-l); }
+.ga-event__band span { font: 700 .62rem/1.45 var(--ga-sans); letter-spacing: .12em; text-transform: uppercase; }
+.ga-event__body { padding: 14px 16px 16px; }
+.ga-event h3 { margin: 0 0 4px; font: 400 1.22rem/1.2 var(--ga-serif); color: var(--ga-sogan); }
+.ga-event__time { margin: 0 0 6px; font-size: .84rem; font-weight: 700; color: var(--ga-ink); }
+.ga-event__time span { margin-left: 6px; padding: 2px 8px; border-radius: 999px; background: rgba(192, 144, 74, .18); color: var(--ga-sogan); font-size: .7rem; font-weight: 700; white-space: nowrap; }
+.ga-event__place { display: grid; gap: 2px; margin: 0; font-size: .8rem; line-height: 1.5; color: var(--ga-ink-2); }
+.ga-event__place b { color: var(--ga-ink); font-weight: 700; }
+.ga-event__btns { display: flex; gap: 8px; margin-top: 10px; }
+/* hitung mundur: belah ketupat */
+.ga-count { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; max-width: 320px; margin: 28px auto 8px; }
+.ga-count div { display: grid; place-items: center; align-content: center; aspect-ratio: 1; position: relative; }
+.ga-count div::before { content: ''; position: absolute; inset: 12%; transform: rotate(45deg); background: var(--ga-sogan); box-shadow: 0 0 0 2px var(--ga-cream), 0 0 0 3.2px var(--ga-gold); z-index: -1; }
+.ga-count { isolation: isolate; }
+.ga-count span { font: 400 1.35rem/1 var(--ga-serif); color: var(--ga-gold-l); }
+.ga-count small { font-size: .46rem !important; letter-spacing: .12em !important; color: var(--ga-paper) !important; }
+.u-tick { animation: ga-tick .4s ease; }
+@keyframes ga-tick { from { opacity: .4; } }
+
+/* jamuan: tampah (nampan anyaman bambu) */
+.ga-tampah { display: grid; place-items: center; width: min(86vw, 300px); aspect-ratio: 1; margin: 0 auto 18px; border-radius: 50%;
+  background: radial-gradient(circle, var(--ga-paper) 0 63%, transparent 63.5%), repeating-conic-gradient(#c9a36b 0 6deg, #b08a52 6deg 12deg);
+  box-shadow: 0 0 0 4px #a07a44, 0 12px 26px rgba(60, 35, 15, .18); }
+.ga-dishes { margin: 0; padding: 0; list-style: none; max-width: 62%; }
+.ga-dishes li { font: 400 1rem/1.75 var(--ga-serif); color: var(--ga-ink); }
+.ga-dishes li + li::before { content: ''; display: block; width: 26px; height: 1px; margin: 0 auto; background: var(--ga-line); }
+.ga-note { margin: 0 auto; max-width: 30ch; font: 500 .9rem/1.6 var(--ga-sans); color: var(--ga-ink-2); }
+
+/* cerita: penanda belah ketupat */
+.ga-story { list-style: none; max-width: 340px; margin: 0 auto; padding: 0 0 0 26px; text-align: left; border-left: 1.5px solid var(--ga-line); }
+.ga-story li { position: relative; padding: 0 0 24px 8px; }
+.ga-story li::before { content: ''; position: absolute; left: -33px; top: 3px; width: 12px; height: 12px; transform: rotate(45deg); background: var(--ga-sogan); box-shadow: 0 0 0 2px var(--ga-cream), 0 0 0 3px var(--ga-gold); }
+.ga-story h3 { margin: 4px 0; font: 400 1.18rem var(--ga-serif); color: var(--ga-sogan); }
+.ga-story p { margin: 0; font-size: .88rem; line-height: 1.7; color: var(--ga-ink-2); }
+
+.ga-gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; max-width: 380px; margin: 0 auto; }
+.ga-shot { padding: 4px; border: 1.2px solid var(--ga-gold); aspect-ratio: 1; background: var(--ga-paper); cursor: zoom-in; }
+.ga-shot:first-child { grid-column: span 2; aspect-ratio: 16 / 10; }
+.ga-shot img, .ga-shot .u-ph { width: 100%; height: 100%; object-fit: cover; }
+
+/* rsvp */
+.ga-form { display: grid; gap: 16px; max-width: 360px; margin: 0 auto; padding: 24px 20px; text-align: left; background: var(--ga-paper);
+  box-shadow: inset 0 0 0 1.2px var(--ga-gold), inset 0 0 0 5px var(--ga-paper), inset 0 0 0 6px var(--ga-line), 0 10px 22px rgba(60, 35, 15, .08); }
+.ga-form label, .ga-form legend { display: grid; gap: 6px; font: 700 .72rem var(--ga-sans); letter-spacing: .05em; color: var(--ga-ink-2); }
+.ga-form input:not([type="radio"]), .ga-form select, .ga-form textarea { font: 400 1rem var(--ga-sans); color: var(--ga-ink); padding: 12px 14px; border: 1.2px solid var(--ga-line); border-radius: 4px; background: var(--ga-cream); outline: none; }
+.ga-form input:focus, .ga-form select:focus, .ga-form textarea:focus { border-color: var(--ga-sogan); }
+.ga-choice { display: flex; gap: 8px; margin: 0; padding: 0; border: 0; }
+.ga-choice legend { margin-bottom: 6px; }
+.ga-choice label { flex: 1; display: block; }
+.ga-choice input { position: absolute; opacity: 0; }
+.ga-choice span { display: block; padding: 11px 4px; white-space: nowrap; text-align: center; border-radius: 4px; border: 1.2px solid var(--ga-line); font-size: .82rem; font-weight: 700; color: var(--ga-ink-2); cursor: pointer; }
+.ga-choice input:checked + span { background: var(--ga-sogan); border-color: var(--ga-sogan); color: var(--ga-gold-l); }
+.ga-choice input:focus-visible + span { outline: 2px solid var(--ga-gold); outline-offset: 2px; }
+.ga-form button { justify-self: center; margin-top: 4px; }
+.ga-form__done { margin: 0; text-align: center; font: 400 1rem var(--ga-serif); color: var(--ga-sogan); }
+
+.ga-wishes { display: grid; gap: 12px; max-width: 360px; margin: 0 auto; max-height: 460px; overflow-y: auto; text-align: left; }
+.ga-wish { padding: 14px 16px; background: var(--ga-paper); border: 1px solid var(--ga-line); border-left: 3px solid var(--ga-sogan); }
+.ga-wish header { display: flex; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 4px; }
+.ga-wish b { font: 400 1.02rem var(--ga-serif); color: var(--ga-sogan); }
+.ga-wish header span { font-size: .6rem; padding: 3px 9px; border-radius: 999px; background: rgba(192, 144, 74, .18); color: var(--ga-sogan); font-weight: 700; }
+.ga-wish p { margin: 0; font-size: .88rem; line-height: 1.65; color: var(--ga-ink-2); }
+
+/* penutup */
+.ga-footer { display: grid; justify-items: center; gap: 12px; padding: 48px 28px 96px; text-align: center; background: linear-gradient(180deg, transparent, rgba(192, 144, 74, .14)); }
+.ga-footer .ga-joglo { width: min(100%, 300px); margin-bottom: 8px; }
+.ga-closing { margin: 0; max-width: 32ch; font: 400 1.05rem/1.7 var(--ga-serif); color: var(--ga-ink); }
+.ga-footer__host { margin: 0; text-wrap: balance; font: 400 1.55rem/1.25 var(--ga-serif); color: var(--ga-sogan); }
+body[data-theme="29-griya-anyar"] .ga-fine { color: var(--ga-ink-2); letter-spacing: .12em; font-size: .56rem; }
+
+.ga-lightbox { position: fixed; inset: 0; z-index: 70; display: grid; place-items: center; padding: 20px; background: rgba(35, 22, 12, .94); }
+.ga-lightbox[hidden] { display: none; }
+.ga-lightbox img { max-width: 100%; max-height: 86vh; }
+.ga-lightbox__close { position: absolute; top: 14px; right: 18px; border: 0; background: none; color: #fff; font-size: 2rem; }
+
+.ga-music { position: fixed; right: max(16px, calc(50vw - 224px)); bottom: 20px; z-index: 40; width: 46px; height: 46px; border: 0; border-radius: 50%; display: grid; place-items: center; background: var(--ga-sogan); color: var(--ga-gold-l); box-shadow: inset 0 0 0 1.5px var(--ga-gold), 0 8px 18px rgba(60, 35, 15, .3); opacity: 0; pointer-events: none; transition: opacity .4s; }
+.ga-music svg { width: 20px; height: 20px; }
+.u-opened .ga-music { opacity: 1; pointer-events: auto; }
+.ga-music.is-playing svg { animation: ga-spin 3s linear infinite; }
+@keyframes ga-spin { to { transform: rotate(360deg); } }
+
+/* ---------- mode slide ---------- */
+body[data-theme="29-griya-anyar"] .u-slidenav__btn { display: none !important; }
+body.u-slide.u-opened[data-theme="29-griya-anyar"] .u-dock { transform: translate(-50%, 0); opacity: 1; pointer-events: auto; }
+body.u-slide[data-theme="29-griya-anyar"] .ga-sec { min-height: 100svh; display: flex; flex-direction: column; justify-content: center; padding: 56px 24px 130px; }
+body.u-slide[data-theme="29-griya-anyar"] .ga-footer { min-height: 100svh; align-content: center; padding-bottom: 130px; }
+body.u-slide[data-theme="29-griya-anyar"] .ga-events .ga-head { margin-bottom: 18px; }
+body[data-theme="29-griya-anyar"] .u-dock { gap: 4px; padding: 6px; border-radius: 14px; box-shadow: 0 0 0 1.2px var(--ga-line), 0 10px 26px rgba(60, 35, 15, .2); }
+body[data-theme="29-griya-anyar"] .u-dock button { min-width: 58px; min-height: 50px; padding: 8px 8px 6px; gap: 4px; }
+body[data-theme="29-griya-anyar"] .u-dock svg { width: 20px; height: 20px; }
+body[data-theme="29-griya-anyar"] .u-dock span { font-size: .58rem; }
+
+/* ---------- mode foto katalog ---------- */
+.u-shot .ga-cover { position: absolute; bottom: auto; height: 100vh; }

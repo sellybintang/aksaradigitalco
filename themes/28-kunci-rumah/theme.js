@@ -42,6 +42,17 @@
   // kunci lepas untuk penutup & hiasan
   const KEY_ART = (cls) => `<svg class="${cls}" viewBox="-10 -44 186 92" aria-hidden="true"><g>${KEY}</g></svg>`;
 
+  // keterangan waktu salat (perkiraan umum), mis. 16.00 → "Ba'da Ashar"
+  const badda = (dt) => {
+    if (!dt) return "";
+    const m = dt.getHours() * 60 + dt.getMinutes();
+    if (m >= 750 && m < 900) return "Ba'da Dzuhur";
+    if (m >= 930 && m < 1050) return "Ba'da Ashar";
+    if (m >= 1110 && m < 1170) return "Ba'da Maghrib";
+    if (m >= 1170 && m < 1260) return "Ba'da Isya";
+    return "";
+  };
+
   window.UndanganTheme = {
     render(d, h) {
       const g = d.groom, b = d.bride, e0 = d.events[0] || {};
@@ -64,7 +75,7 @@
           <div class="kr-event__date" aria-hidden="true"><small>${h.esc(h.date(e.start).split(',')[0])}</small><b>${dt ? dt.getDate() : ''}</b><span>${h.esc(h.date(e.start).replace(/^[^,]+,\s*\d+\s*/, ''))}</span></div>
           <div class="kr-event__body">
             <h3>${h.esc(title(e))}</h3>
-            <p class="kr-event__time">Pukul ${h.esc(t(e.start))}${e.end ? '–' + h.esc(t(e.end)) : ' – selesai'} ${h.esc(e.tz || 'WIB')}</p>
+            <p class="kr-event__time">Pukul ${h.esc(t(e.start))}${e.end ? '–' + h.esc(t(e.end)) : ' – selesai'} ${h.esc(e.tz || 'WIB')}${badda(dt) ? ` <span class="kr-event__note">(${badda(dt)})</span>` : ''}</p>
             <p class="kr-event__place"><b>${h.esc(e.place)}</b>${e.address ? `<span>${h.esc(e.address)}</span>` : ''}</p>
             <div class="kr-event__btns">
               ${e.maps ? `<a class="kr-btn kr-btn--line" href="${h.esc(h.mapsUrl(e))}" target="_blank" rel="noopener">${I.pin}<span>Denah Lokasi</span></a>` : ''}

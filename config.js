@@ -27,6 +27,7 @@ window.UNDANGAN_CONFIG = {
     AD012: '24-danau-kembang-api',
     AD013: '25-rumah-baru',          // Syukuran Rumah Baru (bukan pernikahan)
     AD014: '26-rumah-hangat',        // Syukuran Rumah Baru, versi modern sage & terakota
+    AD017: '29-griya-anyar',         // Syukuran Rumah Baru, nuansa Jawa joglo & batik
     AD016: '28-kunci-rumah',         // Syukuran Rumah Baru, ceria retro & kunci
     AD015: '27-cahaya-rumah',        // Syukuran Rumah Baru, nuansa malam & lampu
   },

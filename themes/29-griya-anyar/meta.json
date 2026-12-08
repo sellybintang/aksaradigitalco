@@ -1,0 +1,144 @@
+{
+  "nama": "Griya Anyar",
+  "tagline": "Undangan syukuran rumah baru nuansa Jawa: rumah joglo & batik kawung",
+  "demo": "demo-griya-anyar",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Syukuran Rumah Baru",
+  "menu": {
+    "Mempelai": "Beranda",
+    "Ucapan": "Doa Tamu"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#f6efe2",
+    "bg2": "#ead9b8",
+    "kertas": "#fdf8ee",
+    "aksen": "#c0904a",
+    "teks": "#3b2a1e",
+    "teksRedup": "#6e5a4a"
+  },
+  "font": {
+    "judul": "'Marcellus', Georgia, serif",
+    "label": "'Mulish', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Marcellus&family=Mulish:wght@400;500;600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "wishes",
+      "events"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Sambutan"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "story",
+        "Cerita Rumah"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Hitung mundur hari syukuran",
+      "RSVP & doa dari tamu",
+      "Detail acara + Denah Lokasi (Google Maps)",
+      "Menu kenduri / jamuan",
+      "Cerita & galeri rumah (opsional)",
+      "Musik latar",
+      "Tanpa amplop digital, sopan untuk tasyakuran"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "RSVP",
+      "Titipan Doa",
+      "Jamuan",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Titipan Doa",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama keluarga, jadwal acara & alamat rumah baru lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk tetangga, kerabat & sahabat, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama keluarga"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & titipan doa tamu kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Syukuran Rumah Baru Jawa Selamatan Kenduri Tasyakuran Joglo Batik Website Nama Tamu RSVP",
+    "pembuka": "Anggun bernuansa Jawa: rumah joglo, batik kawung sogan & emas, panel batik yang membuka seperti gerbang, dan setiap tamu disapa dengan namanya sendiri.",
+    "catatan": "foto rumah boleh tidak dikirim, undangan tetap cantik dengan ilustrasi rumah joglo seperti pada gambar. Keterangan waktu (mis. Ba'da Ashar) muncul otomatis sesuai jam acara."
+  }
+}

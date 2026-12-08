@@ -244,3 +244,5 @@ body[data-theme="28-kunci-rumah"] .u-dock span { font-size: .58rem; }
 body.u-slide[data-theme="28-kunci-rumah"] .kr-events .kr-head { margin-bottom: 18px; }
 body.u-slide[data-theme="28-kunci-rumah"] .kr-events .kr-event { margin-bottom: 12px; }
 body.u-slide[data-theme="28-kunci-rumah"] .kr-count { margin-top: 14px; }
+
+.kr-event__note { font-weight: 500; color: var(--kr-ink-2); }
