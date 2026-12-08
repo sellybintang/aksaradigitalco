@@ -1,0 +1,42 @@
+{
+  "slug": "demo-cetak-biru",
+  "template": "30-cetak-biru",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "pria_nama": "Dimas Prasetyo",
+  "pria_panggilan": "Dimas",
+  "wanita_nama": "Laras Ayuningtyas",
+  "wanita_panggilan": "Laras",
+  "akad_judul": "Syukuran & Doa Bersama",
+  "akad_mulai": "2027-06-12 15:45",
+  "akad_selesai": "2027-06-12 17:00",
+  "akad_tempat": "Rumah Keluarga Dimas & Laras",
+  "akad_alamat": "Perumahan Taman Cempaka Blok C2 No. 8, Pamulang, Tangerang Selatan",
+  "kutipan": "Ya Tuhanku, tempatkanlah aku pada tempat yang diberkahi, dan Engkau adalah sebaik-baik Pemberi tempat.",
+  "kutipan_sumber": "QS. Al-Mu'minun: 29",
+  "cerita": "2021|Mulai Menabung|Celengan kecil di kamar kos, ditulisi \"untuk rumah kita\".\n2025|Gambar Denah Pertama|Kami mencoret-coret denah impian di meja makan, lengkap dengan sudut baca.\n2026|Peletakan Batu Pertama|Dengan doa orang tua, pondasi rumah mulai dibangun.\n2027|Rumah Impian Jadi|Alhamdulillah, rumah ini siap kami tempati dan kami syukuri bersama.",
+  "jamuan": "Nasi Liwet|Ayam Bakar Madu|Sop Buntut|Aneka Sate|Puding Mangga|Es Teler",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Om Hari & Tante Wulan",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat menempati rumah baru! Semoga jadi rumah yang penuh tawa, doa dan berkah."
+    },
+    {
+      "nama": "Teman Kantor Dimas",
+      "kehadiran": "Hadir",
+      "ucapan": "Dari denah jadi rumah beneran, keren! Barakallah Dimas & Laras."
+    },
+    {
+      "nama": "Nadia (sahabat Laras)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Semoga betah dan rumahnya selalu hangat. Nanti aku mampir main ya!"
+    }
+  ],
+  "resepsi_judul": "Ramah Tamah & Makan Malam",
+  "resepsi_mulai": "2027-06-12 19:30",
+  "resepsi_selesai": "2027-06-12 21:30",
+  "resepsi_tempat": "Rumah Keluarga Dimas & Laras",
+  "resepsi_alamat": "Perumahan Taman Cempaka Blok C2 No. 8, Pamulang, Tangerang Selatan"
+}

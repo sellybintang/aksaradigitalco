@@ -1,0 +1,144 @@
+{
+  "nama": "Cetak Biru",
+  "tagline": "Undangan syukuran rumah baru bergaya gambar arsitek: dari denah jadi rumah",
+  "demo": "demo-cetak-biru",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Syukuran Rumah Baru",
+  "menu": {
+    "Mempelai": "Beranda",
+    "Ucapan": "Doa Tamu"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#f4f7fb",
+    "bg2": "#c9d8ea",
+    "kertas": "#ffffff",
+    "aksen": "#1f4f8a",
+    "teks": "#1b2d47",
+    "teksRedup": "#4c5f7c"
+  },
+  "font": {
+    "judul": "'Josefin Sans', 'Trebuchet MS', sans-serif",
+    "label": "'DM Sans', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Josefin+Sans:wght@400;600;700&family=Architects+Daughter&family=DM+Sans:wght@400;500;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "wishes",
+      "events"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Sambutan"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "story",
+        "Tahap Pembangunan"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Hitung mundur hari syukuran",
+      "RSVP & doa dari tamu",
+      "Detail acara + Denah Lokasi (Google Maps)",
+      "Daftar hidangan jamuan",
+      "Cerita \"tahap pembangunan\" & galeri rumah (opsional)",
+      "Musik latar",
+      "Tanpa amplop digital, sopan untuk tasyakuran"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "RSVP",
+      "Titipan Doa",
+      "Jamuan",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Titipan Doa",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama keluarga, jadwal acara & alamat rumah baru lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk tetangga, kerabat & sahabat, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama keluarga"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & titipan doa tamu kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Syukuran Rumah Baru Modern Unik Denah Arsitek Tasyakuran Pindahan Website Nama Tamu RSVP",
+    "pembuka": "Unik bergaya gambar arsitek: di sampul rumah tergambar sendiri garis demi garis di atas kertas cetak biru, lalu berubah menjadi rumah berwarna saat undangan dibuka. Setiap tamu disapa dengan namanya sendiri.",
+    "catatan": "foto rumah boleh tidak dikirim, undangan tetap cantik dengan gambar rumah seperti pada gambar. Keterangan waktu (mis. Ba'da Ashar) muncul otomatis sesuai jam acara."
+  }
+}

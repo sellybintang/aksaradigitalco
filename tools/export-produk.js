@@ -61,6 +61,7 @@ const PRODUK = {
   'rumah/malam/df': '27-cahaya-rumah',
   'rumah/kunci/df': '28-kunci-rumah',
   'rumah/jawa/df': '29-griya-anyar',
+  'rumah/biru/df': '30-cetak-biru',
 };
 
 // keunikan tiap tema (untuk deskripsi)
@@ -83,6 +84,7 @@ const KHAS = {
   '27-cahaya-rumah': ['Nuansa malam biru berbintang dengan bulan sabit & untaian lampu taman', 'Tombol "Nyalakan Lampu": jendela rumah menyala satu per satu saat undangan dibuka', 'Kartu acara berkalender, hitung mundur berbentuk bola lampu & jamuan malam', "Cocok untuk syukuran ba'da Isya / malam hari, tanpa amplop digital"],
   '28-kunci-rumah': ['Gaya retro ceria: krem bertabur titik terrazzo, koral, hijau toska & kuning mustard', 'Tombol "Putar Kunci": kunci berkepala rumah berputar, lalu undangan terbuka dari lubang kunci', 'Nama tamu, tuan rumah & kartu acara bergaya gantungan kunci', 'Cocok untuk syukuran pagi/siang & pengajian, tanpa amplop digital'],
   '29-griya-anyar': ['Nuansa Jawa: batik kawung cokelat sogan & emas dengan ilustrasi rumah joglo', 'Tombol "Buka Undangan": dua panel batik bergeser membuka seperti gerbang kayu', "Keterangan waktu otomatis (mis. Ba'da Ashar), hitung mundur belah ketupat & menu kenduri dalam tampah", 'Cocok untuk selamatan, kenduri & pengajian rumah baru, tanpa amplop digital'],
+  '30-cetak-biru': ['Gaya gambar arsitek: kertas cetak biru bergaris kisi dengan aksen kuning pensil', 'Rumah tergambar sendiri garis demi garis, lalu berwarna saat tombol "Buka Denah" ditekan', "Nama tamu di kotak keterangan gambar, keterangan waktu otomatis (mis. Ba'da Ashar) & cerita tahap pembangunan", 'Cocok untuk syukuran rumah baru keluarga muda yang suka gaya modern & unik, tanpa amplop digital'],
   '09-celestial': ['Langit malam berbintang yang berkelip', 'Peta bintang berbentuk hati, unik untuk setiap pasangan', 'Fase bulan asli pada malam pernikahan Anda', 'Efek melesat ke bintang saat undangan dibuka'],
 };
 
