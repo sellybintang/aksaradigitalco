@@ -36,6 +36,19 @@ window.UNDANGAN_CONFIG = {
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
   katalog: {
     // tema yang masuk foto gabungan (produk bundel) — urutan = urutan tampil
+    // produk gabungan per jenis acara (1 produk Shopee, variasi = tema/SKU): node tools/render-mockups.js bundel syukuran
+    // basis = tema yang teks katalog & warnanya dipakai untuk gambar Nama Tamu / Fitur / Cara Order / Fasilitas
+    bundel: {
+      syukuran: {
+        nama: 'Syukuran Rumah Baru',
+        themes: ['25-rumah-baru', '26-rumah-hangat', '27-cahaya-rumah', '28-kunci-rumah', '29-griya-anyar', '30-cetak-biru'],
+        basis: '25-rumah-baru',
+        tamu: ['29-griya-anyar', '28-kunci-rumah'],      // ponsel di gambar Nama Tamu (belakang, depan)
+        fitur: [['27-cahaya-rumah', 'events'], ['30-cetak-biru', 'cover'], ['26-rumah-hangat', 'couple']],
+        order: '30-cetak-biru',
+        slug: 'syukuran-keluarga',                        // contoh link di gambar Nama Tamu
+      },
+    },
     koleksi: ['01-boarding-pass', '03-analog-story', '08-cinema-premiere', '13-japandi', '15-cafe-menu', '18-arabesque', '09-celestial'],
     proses: '1×24 jam',   // lama pengerjaan maksimal, tampil di gambar "Cara Order"
     revisi: 'Bebas revisi',

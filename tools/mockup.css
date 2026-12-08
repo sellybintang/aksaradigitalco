@@ -249,3 +249,17 @@ small { display: block; font-family: var(--f-label); font-size: 17px; letter-spa
   box-shadow: 0 0 10px 2px rgba(243,222,160,.7); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); }
 .ts-f0 { left: 560px; top: 42px; } .ts-f1 { left: 668px; top: 18px; } .ts-f2 { left: 772px; top: 50px; }
 .ts-veil2::after { content: ''; position: absolute; inset: 0; background: radial-gradient(22% 42% at 86% 74%, rgba(10,18,42,.85), transparent 100%), linear-gradient(180deg, transparent 72%, rgba(10,18,42,.55)); }
+
+/* ---------- bundel & foto variasi ---------- */
+.kl-name em, .kl-fan-names em { font-style: normal; color: var(--kl-gold); }
+.kl-name em { display: block; margin-top: 4px; font-size: .92em; letter-spacing: .14em; }
+.vr-head { position: absolute; left: 0; right: 0; top: 52px; text-align: center; z-index: 3; }
+.vr-head small { font-family: var(--f-label); font-size: 18px; letter-spacing: .26em; text-transform: uppercase; color: var(--aksen); }
+.vr-head h1 { margin: 10px 0 14px; font-family: var(--f-judul); font-size: 92px; line-height: 1; }
+.vr-sku { display: inline-block; padding: 9px 26px; border-radius: 999px; background: var(--aksen); color: var(--bg); font: 700 24px 'Inter', var(--f-label), sans-serif; letter-spacing: .12em; }
+.vr-row { position: absolute; left: 0; right: 0; top: 300px; display: flex; justify-content: center; align-items: flex-end; gap: 0; }
+.vr-row .ph { box-shadow: 0 30px 60px rgba(0,0,0,.35); }
+.vr-l { transform: translateX(40px) rotate(-6deg); z-index: 1; margin-bottom: 30px; }
+.vr-r { transform: translateX(-40px) rotate(6deg); z-index: 1; margin-bottom: 30px; }
+.vr-m { z-index: 2; }
+.vr-foot { position: absolute; left: 80px; right: 80px; bottom: 42px; text-align: center; font: 500 22px/1.4 var(--f-label); color: var(--teksRedup); }

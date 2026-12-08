@@ -41,6 +41,18 @@ if (!arg) { temaJobs(semua); koleksiJobs(); }
 else if (arg === 'koleksi') koleksiJobs();
 else if (arg === 'toko') jobs.push({ dir: '_toko', file: 'sampul-toko-1200x518.png', url: 'layout=toko-sampul', w: 1200, h: 518 });
 else if (arg === 'pilihan') { temaJobs(pilihan); koleksiJobs(); }
+else if (arg === 'bundel') {
+  // node tools/render-mockups.js bundel syukuran → output/katalog/_bundel-syukuran/1..6.png + varian/<SKU>-<tema>.png
+  const nama = process.argv[3] || 'syukuran';
+  const B = (((cfgBox.window.UNDANGAN_CONFIG || {}).katalog || {}).bundel || {})[nama];
+  if (!B) { console.error('Bundel tidak ada di config.js: ' + nama); process.exit(1); }
+  const dir = '_bundel-' + nama;
+  ['koleksi-kipas', 'koleksi-grid', 'nama-tamu', 'fitur', 'cara-order', 'fasilitas'].forEach((l, i) =>
+    jobs.push({ dir, file: `${i + 1}-${l.replace('koleksi-', '')}.png`, url: `bundel=${nama}&layout=${l}` }));
+  const sku = (cfgBox.window.UNDANGAN_CONFIG || {}).sku || {};
+  B.themes.forEach((t) => { const k = (Object.entries(sku).find(([, v]) => v === t) || [''])[0];
+    jobs.push({ dir: dir + '/varian', file: `${k ? k + '-' : ''}${t}.png`, url: `theme=${t}&layout=varian` }); });
+}
 else temaJobs([arg]);
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

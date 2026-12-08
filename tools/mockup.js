@@ -3,7 +3,10 @@
  *  - Per tema   : ?theme=<tema>&layout=utama|nama-tamu|fitur|tampilan|cara-order
  *                 (warna & font dari themes/<tema>/meta.json)
  *  - Gabungan   : ?layout=koleksi-kipas|koleksi-grid|koleksi-deret
- *                 (tema diambil dari config.js → katalog.koleksi) */
+ *                 (tema diambil dari config.js → katalog.koleksi)
+ *  - Bundel     : ?bundel=syukuran&layout=koleksi-kipas|koleksi-grid|nama-tamu|fitur|cara-order|fasilitas
+ *                 (config.js → katalog.bundel; satu produk Shopee berisi beberapa tema/SKU)
+ *  - Variasi    : ?theme=<tema>&layout=varian (foto variasi Shopee: nama tema + kode SKU) */
 (async function () {
   const qs = new URLSearchParams(location.search);
   const layout = qs.get('layout') || 'utama';
@@ -12,6 +15,8 @@
   const stage = document.getElementById('stage');
   const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
   const loadFont = (url) => { const l = document.createElement('link'); l.rel = 'stylesheet'; l.href = url; document.head.appendChild(l); };
+  const BUN = qs.get('bundel') ? ((KAT.bundel || {})[qs.get('bundel')] || null) : null;
+  const skuOf = (id) => (Object.entries(CFG.sku || {}).find(([, v]) => v === id) || [''])[0];
   const brand = CFG.brand ? `<span class="brand">${esc(CFG.brand)}</span>` : '';
   const domain = CFG.domain || 'tokoanda.com';
   // varian tema: "19-nusantara~tanpa-foto" → meta.json ditimpa meta.tanpa-foto.json (demo/nama berbeda)
@@ -71,10 +76,11 @@
   /* ---------------- layout per tema ---------------- */
   // meta.json "katalog" boleh mengganti teks bawaan (bernuansa pernikahan) untuk acara lain, mis. syukuran:
   // { fitur: [...], pill: [...], label: [...], kirimData: '...', keunggulan: [[ikon, teks]], fasilitas: [[judul, ket]] }
-  const perTema = (meta) => {
+  const perTema = (meta, pick = () => meta) => {
     const K = meta.katalog || {};
     const FITUR = K.fitur || FITUR_DEF, PILL = K.pill || PILL_DEF;
-    const LANGKAH = LANGKAH_DEF.map((x, i) => (i === 1 && K.kirimData ? [x[0], K.kirimData] : x));
+    const kode = BUN ? BUN.themes.map(skuOf).filter(Boolean) : [];
+    const LANGKAH = LANGKAH_DEF.map((x, i) => (i === 1 && K.kirimData ? [x[0], K.kirimData] : i === 0 && kode.length ? [x[0], `Pilih variasi tema (kode ${kode[0]}–${kode[kode.length - 1]}) lalu selesaikan pesanan di Shopee.`] : x));
     const FASILITAS = K.fasilitas || KAT.fasilitas;
     return {
     utama: () => {
@@ -104,9 +110,9 @@
         ${brand}
       </section>
       <div class="trio">
-        ${screen(meta, meta.layar.fitur[0], .58, { phone: true, cls: 'p1' })}
-        ${screen(meta, meta.layar.fitur[1], .58, { phone: true, cls: 'p2' })}
-        ${screen(meta, meta.layar.fitur[2], .58, { phone: true, cls: 'p3' })}
+        ${screen(pick('fitur0'), pick.shot ? pick.shot(0) : meta.layar.fitur[0], .58, { phone: true, cls: 'p1' })}
+        ${screen(pick('fitur1'), pick.shot ? pick.shot(1) : meta.layar.fitur[1], .58, { phone: true, cls: 'p2' })}
+        ${screen(pick('fitur2'), pick.shot ? pick.shot(2) : meta.layar.fitur[2], .58, { phone: true, cls: 'p3' })}
       </div>`,
     'nama-tamu': () => `
       <div class="bg-grain"></div>
@@ -116,8 +122,8 @@
         <p>Satu undangan, setiap tamu mendapat link dengan namanya sendiri.</p>
       </header>
       <div class="nt-pair">
-        <figure class="nt-back">${screen(meta, 'cover', .56, { phone: true, guest: 'Keluarga Bpk. Ahmad' })}<figcaption>${esc(domain)}/${esc(meta.slugContoh || 'raka-nadia')}?to=<b>Keluarga+Bpk.+Ahmad</b></figcaption></figure>
-        <figure class="nt-front">${screen(meta, 'cover', .66, { phone: true, guest: 'Budi Santoso' })}<figcaption>${esc(domain)}/${esc(meta.slugContoh || 'raka-nadia')}?to=<b>Budi+Santoso</b></figcaption></figure>
+        <figure class="nt-back">${screen(pick('tamu0'), 'cover', .56, { phone: true, guest: 'Keluarga Bpk. Ahmad' })}<figcaption>${esc(domain)}/${esc(meta.slugContoh || 'raka-nadia')}?to=<b>Keluarga+Bpk.+Ahmad</b></figcaption></figure>
+        <figure class="nt-front">${screen(pick('tamu1'), 'cover', .66, { phone: true, guest: 'Budi Santoso' })}<figcaption>${esc(domain)}/${esc(meta.slugContoh || 'raka-nadia')}?to=<b>Budi+Santoso</b></figcaption></figure>
       </div>
       <footer class="nt-foot">Tinggal salin &amp; kirim lewat WhatsApp ${brand ? '· ' + brand : ''}</footer>`,
     tampilan: () => {
@@ -143,6 +149,22 @@
       </header>
       <div class="fs-grid">${FASILITAS.map(([t, d]) => `<div class="fs-card"><i>${ikon(t)}</i><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></div>`).join('')}</div>
       <footer class="fs-foot">${brand}</footer>`,
+    varian: () => {
+      const side = (meta.layar.tampilan || [])[1] ? meta.layar.tampilan[1][0] : 'couple';
+      return `
+      <div class="bg-grain"></div>
+      <header class="vr-head">
+        <small>Undangan Digital ${esc(meta.acara || '')}</small>
+        <h1>${esc(meta.nama)}</h1>
+        ${skuOf(meta.id) ? `<span class="vr-sku">Kode ${esc(skuOf(meta.id))}</span>` : ''}
+      </header>
+      <div class="vr-row">
+        ${screen(meta, side, .5, { phone: true, cls: 'vr-l' })}
+        ${screen(meta, 'cover', .66, { phone: true, cls: 'vr-m' })}
+        ${screen(meta, 'events', .5, { phone: true, cls: 'vr-r' })}
+      </div>
+      <footer class="vr-foot">${esc(meta.tagline)}</footer>`;
+    },
     'cara-order': () => `
       <div class="bg-grain"></div>
       <section class="co-list">
@@ -151,41 +173,44 @@
         <ol>${LANGKAH.map(([t, d], i) => `<li><b>${i + 1}</b><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></li>`).join('')}</ol>
         ${brand}
       </section>
-      <div class="co-phone">${screen(meta, 'cover', .92, { phone: true })}<span class="co-badge">Maks.<br><b>${esc(KAT.proses)}</b></span></div>`,
+      <div class="co-phone">${screen(pick('order'), 'cover', .92, { phone: true })}<span class="co-badge">Maks.<br><b>${esc(KAT.proses)}</b></span></div>`,
     };
   };
 
   /* ---------------- layout gabungan (bundel) ---------------- */
-  const UNG = KAT.keunggulan || [];
-  const LBL = KAT.label || PILL_DEF;
-  const ungChips = (cls) => `<ul class="kl-ung ${cls || ''}">${UNG.map(([k, t]) => `<li><i>${ikonU(k)}</i>${esc(t)}</li>`).join('')}</ul>`;
-  const koleksi = (metas) => {
+  const UNG0 = KAT.keunggulan || [];
+  const LBL0 = KAT.label || PILL_DEF;
+  const koleksi = (metas, basis) => {
     const n = metas.length;
-    const judul = `${n} Tema Premium`;
-    const label = (m) => `<span class="kl-name">${esc(m.nama)}</span>`;
+    const judul = BUN ? `${n} Pilihan Tema` : `${n} Tema Premium`;
+    const label = (m) => `<span class="kl-name">${esc(m.nama)}${BUN && skuOf(m.id) ? `<em>${esc(skuOf(m.id))}</em>` : ''}</span>`;
+    const UNG = BUN && basis ? (basis.katalog.keunggulan || UNG0) : UNG0;
+    const LBL = BUN && basis ? (basis.katalog.label || LBL0) : LBL0;
+    const ungChips = (cls) => `<ul class="kl-ung ${cls || ''}">${UNG.map(([k, t]) => `<li><i>${ikonU(k)}</i>${esc(t)}</li>`).join('')}</ul>`;
+    const kecil = BUN ? `Undangan Digital · ${esc(BUN.nama)}` : 'Undangan Digital · Website';
     return {
       'koleksi-kipas': () => {
         const mid = (n - 1) / 2;
         return `
         <div class="bg-grain"></div>
         <header class="kl-head">
-          <small>Undangan Digital · Website</small>
+          <small>${kecil}</small>
           <h1>${judul}</h1>
-          <p>Pilih satu tema, nama tamu otomatis di setiap link.</p>
+          <p>${BUN ? 'Satu harga, pilih satu tema. Nama tamu otomatis di setiap link.' : 'Pilih satu tema, nama tamu otomatis di setiap link.'}</p>
           ${ungChips()}
         </header>
         <div class="kl-fan">${metas.map((m, i) => {
           const a = (i - mid) * 7, z = 10 - Math.round(Math.abs(i - mid) * 2);
           return `<figure style="--a:${a}deg;z-index:${z}">${screen(m, 'cover', .48, { phone: true })}${label(m)}</figure>`;
         }).join('')}</div>
-        <div class="kl-fan-names">${metas.map((m) => `<span>${esc(m.nama)}</span>`).join('')}</div>
+        <div class="kl-fan-names">${metas.map((m) => `<span>${esc(m.nama)}${BUN && skuOf(m.id) ? ` <em>${esc(skuOf(m.id))}</em>` : ''}</span>`).join('')}</div>
         <footer class="kl-bar"><div class="pills">${LBL.map((p) => `<span>${esc(p)}</span>`).join('')}</div>${brand}</footer>`;
       },
       'koleksi-grid': () => `
         <div class="bg-grain"></div>
         <header class="kl-grid-head">
-          <div><small>Undangan Digital · Website</small><h1>Pilih Tema<br>Favoritmu</h1></div>
-          <div class="kl-seal"><b>${n}</b><span>Tema<br>Premium</span></div>
+          <div><small>${kecil}</small><h1>Pilih Tema<br>Favoritmu</h1></div>
+          <div class="kl-seal"><b>${n}</b><span>Tema<br>${BUN ? 'Pilihan' : 'Premium'}</span></div>
         </header>
         <div class="kl-grid">${metas.map((m, i) => `
           <figure class="${i >= 4 ? 'kl-r2' : ''}">${screen(m, 'cover', .3, { phone: true })}${label(m)}</figure>`).join('')}
@@ -233,22 +258,34 @@
   /* ---------------- jalankan ---------------- */
   let html;
   if (layout.startsWith('koleksi') || layout === 'toko-sampul') {
-    const list = (qs.get('themes') ? qs.get('themes').split(',') : KAT.koleksi).map((t) => t.replace(/[^a-z0-9-]/gi, ''));
+    const list = (qs.get('themes') ? qs.get('themes').split(',') : BUN ? BUN.themes : KAT.koleksi).map((t) => t.replace(/[^a-z0-9-]/gi, ''));
     const metas = await Promise.all(list.map(getMeta));
+    const basis = BUN ? await getMeta(BUN.basis) : null;
     loadFont('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Inter:wght@400;500;600&display=swap');
     stage.className = 'l-' + layout + (layout === 'koleksi-grid' ? '' : ' is-koleksi-light');
     if (layout === 'toko-sampul') { document.body.style.width = '1200px'; document.body.style.height = '518px'; }
-    const L = koleksi(metas);
+    const L = koleksi(metas, basis);
     html = (L[layout] || L['koleksi-kipas'])();
   } else {
-    const meta = await getMeta((qs.get('theme') || '01-boarding-pass').replace(/[^a-z0-9~-]/gi, ''));
+    const meta = await getMeta((BUN ? BUN.basis : qs.get('theme') || '01-boarding-pass').replace(/[^a-z0-9~-]/gi, ''));
+    let pick;
+    if (BUN) {
+      // gambar gabungan: judul kecil = nama bundel, ponsel memakai tema yang berbeda-beda
+      meta.nama = BUN.nama;
+      if (BUN.slug) meta.slugContoh = BUN.slug;
+      const ids = { tamu0: BUN.tamu[0], tamu1: BUN.tamu[1], fitur0: BUN.fitur[0][0], fitur1: BUN.fitur[1][0], fitur2: BUN.fitur[2][0], order: BUN.order };
+      const cache = {};
+      for (const id of new Set(Object.values(ids))) cache[id] = await getMeta(id);
+      pick = (k) => cache[ids[k]] || meta;
+      pick.shot = (i) => BUN.fitur[i][1];
+    }
     const st = stage.style;
     Object.entries(meta.warna).forEach(([k, v]) => st.setProperty('--' + k, v));
     st.setProperty('--f-judul', meta.font.judul);
     st.setProperty('--f-label', meta.font.label);
     loadFont(meta.font.url);
     stage.className = 'l-' + layout + (meta.terang ? ' is-light' : '');
-    const L = perTema(meta);
+    const L = perTema(meta, pick);
     html = (L[layout] || L.utama)();
   }
   stage.innerHTML = html;
