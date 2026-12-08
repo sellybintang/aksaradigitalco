@@ -46,6 +46,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['29-griya-anyar', '28-kunci-rumah'],      // ponsel di gambar Nama Tamu (belakang, depan)
         fitur: [['27-cahaya-rumah', 'events'], ['30-cetak-biru', 'cover'], ['26-rumah-hangat', 'couple']],
         order: '30-cetak-biru',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
         slug: 'syukuran-keluarga',                        // contoh link di gambar Nama Tamu
       },
     },

@@ -263,3 +263,8 @@ small { display: block; font-family: var(--f-label); font-size: 17px; letter-spa
 .vr-r { transform: translateX(-40px) rotate(6deg); z-index: 1; margin-bottom: 30px; }
 .vr-m { z-index: 2; }
 .vr-foot { position: absolute; left: 80px; right: 80px; bottom: 42px; text-align: center; font: 500 22px/1.4 var(--f-label); color: var(--teksRedup); }
+.kl-head--bundel small { font-size: 30px; letter-spacing: .3em; }
+.kl-head--bundel h1 { font-size: 86px; margin: 12px 0 12px; }
+.kl-head--bundel .kl-ung { gap: 8px; padding: 0 30px; }
+.kl-head--bundel .kl-ung li { font-size: 16.5px; padding: 6px 14px 6px 6px; gap: 8px; }
+.kl-head--bundel .kl-ung i { width: 30px; height: 30px; }

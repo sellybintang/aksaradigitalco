@@ -68,6 +68,7 @@
     revisi: '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M14 6l4 4"/>',
     bintang: '<path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/>',
     kilat: '<path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/>',
+    maps: '<path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
     tamu: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.5-5.5 6.5-5.5s5.7 2 6.5 5.5"/>',
     musik: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
   };
@@ -184,7 +185,7 @@
     const n = metas.length;
     const judul = BUN ? `${n} Pilihan Tema` : `${n} Tema Premium`;
     const label = (m) => `<span class="kl-name">${esc(m.nama)}${BUN && skuOf(m.id) ? `<em>${esc(skuOf(m.id))}</em>` : ''}</span>`;
-    const UNG = BUN && basis ? (basis.katalog.keunggulan || UNG0) : UNG0;
+    const UNG = BUN ? (BUN.keunggulan || (basis && basis.katalog.keunggulan) || UNG0) : UNG0;
     const LBL = BUN && basis ? (basis.katalog.label || LBL0) : LBL0;
     const ungChips = (cls) => `<ul class="kl-ung ${cls || ''}">${UNG.map(([k, t]) => `<li><i>${ikonU(k)}</i>${esc(t)}</li>`).join('')}</ul>`;
     const kecil = BUN ? `Undangan Digital · ${esc(BUN.nama)}` : 'Undangan Digital · Website';
@@ -193,9 +194,9 @@
         const mid = (n - 1) / 2;
         return `
         <div class="bg-grain"></div>
-        <header class="kl-head">
-          <small>${kecil}</small>
-          <h1>${judul}</h1>
+        <header class="kl-head${BUN ? ' kl-head--bundel' : ''}">
+          <small>${BUN ? 'Undangan Digital' : kecil}</small>
+          <h1>${BUN ? esc(BUN.nama) : judul}</h1>
           <p>${BUN ? 'Satu harga, pilih satu tema. Nama tamu otomatis di setiap link.' : 'Pilih satu tema, nama tamu otomatis di setiap link.'}</p>
           ${ungChips()}
         </header>
