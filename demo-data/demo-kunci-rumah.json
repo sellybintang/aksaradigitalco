@@ -1,0 +1,42 @@
+{
+  "slug": "demo-kunci-rumah",
+  "template": "28-kunci-rumah",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "pria_nama": "Fajar Nugroho",
+  "pria_panggilan": "Fajar",
+  "wanita_nama": "Sinta Maharani",
+  "wanita_panggilan": "Sinta",
+  "akad_judul": "Syukuran & Pengajian",
+  "akad_mulai": "2027-04-17 09:00",
+  "akad_selesai": "2027-04-17 11:00",
+  "akad_tempat": "Kediaman Keluarga Bp. Fajar",
+  "akad_alamat": "Jl. Kenanga Raya No. 12, Perumahan Graha Asri, Semarang",
+  "kutipan": "Ya Tuhanku, tempatkanlah aku pada tempat yang diberkahi, dan Engkau adalah sebaik-baik Pemberi tempat.",
+  "kutipan_sumber": "QS. Al-Mu'minun: 29",
+  "cerita": "2020|Kunci Kontrakan|Rumah pertama kami hanya satu kamar, tapi selalu ramai tawa.\n2025|Akad Rumah|Dengan bismillah, kami menandatangani akad rumah impian.\n2027|Kunci Baru|Hari ini kunci rumah baru resmi kami pegang. Alhamdulillah.",
+  "jamuan": "Nasi Liwet|Ayam Goreng Lengkuas|Sayur Lodeh|Tahu Bacem|Es Buah|Kue Lapis",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Bu RT Wati",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat datang di lingkungan kami, semoga betah dan rumahnya penuh berkah."
+    },
+    {
+      "nama": "Om Bambang & Keluarga",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah! Semoga rumah baru jadi tempat pulang yang paling hangat."
+    },
+    {
+      "nama": "Teman Kuliah Sinta",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Ikut senang banget, semoga rezekinya terus mengalir."
+    }
+  ],
+  "resepsi_judul": "Ramah Tamah & Makan Siang",
+  "resepsi_mulai": "2027-04-17 11:00",
+  "resepsi_selesai": "2027-04-17 13:30",
+  "resepsi_tempat": "Kediaman Keluarga Bp. Fajar",
+  "resepsi_alamat": "Jl. Kenanga Raya No. 12, Perumahan Graha Asri, Semarang"
+}
