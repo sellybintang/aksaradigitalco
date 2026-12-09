@@ -5,225 +5,349 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Teman Parenting Islami — Asisten AI untuk Ayah &amp; Bunda (0–12 Tahun)</title>
 <meta name="description" content="Asisten penyusun prompt AI untuk orang tua Muslim: panduan mendidik anak usia 0–12 tahun sesuai tahap tumbuh kembang dan nilai Islam.">
+<meta name="theme-color" content="#0F3D3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#1f2a44; --navy2:#2c3a5c; --gold:#c9a96e; --gold2:#e6d3ac;
-    --sage:#5f7f6a; --sage2:#e7efe9;
-    --bg:#f8f5ef; --card:#fff; --ink:#1d2433; --muted:#6b7385; --line:#e7e1d4;
-    --ok:#2f7d5b; --warn:#a8641b; --r:14px;
+    --em:#0F3D3E; --em2:#165B56; --em3:#0B2E2F; --emSoft:#EBF4F0;
+    --gold:#C69749; --goldLight:#F3E8D2; --goldHi:#E8C680;
+    --bg:#FAF7F2; --card:#FFFDF9; --ink:#1E292B; --muted:#5C6B6E; --line:#E7E2D8;
+    --ok:#1F6F55; --warn:#9A5B12; --r:18px;
+    --shadow:0 12px 32px -8px rgba(15,61,62,.08),0 4px 12px -4px rgba(198,151,73,.06);
+    --serif:"Playfair Display",Georgia,serif; --sans:"Plus Jakarta Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
   }
   *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
   html,body{margin:0}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  body{font-family:var(--sans);background:var(--bg);color:var(--ink);line-height:1.55;-webkit-font-smoothing:antialiased}
   button,input,select,textarea{font:inherit;color:inherit}
   [hidden]{display:none!important}
-  header{background:var(--navy);color:#fff;padding:22px 20px 26px;position:relative;overflow:hidden}
-  header::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;box-shadow:inset -38px 18px 0 0 rgba(201,169,110,.22)}
-  .wrap{max-width:1180px;margin:0 auto;position:relative}
-  .brand{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
-  h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(26px,4vw,36px);margin:10px 0 4px}
-  header p{margin:0;color:#cfd5e3;max-width:640px}
-  .bismillah{font-family:Georgia,serif;color:var(--gold);font-size:20px;margin-top:2px}
-  main{padding:20px}
-  .step{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:22px 0 10px}
-  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
-  .panel h2{font-family:Georgia,serif;font-size:20px;margin:0 0 2px;font-weight:600}
-  .panel .sub{color:var(--muted);font-size:14px;margin:0 0 14px}
-  /* profil */
-  .kid{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
-  .avatar{width:54px;height:54px;border-radius:50%;background:var(--sage2);color:var(--sage);display:grid;place-items:center;font-family:Georgia,serif;font-size:24px;font-weight:600;flex:none}
-  .kid-info{flex:1;min-width:180px}
-  .kid-info strong{font-size:18px;display:block}
+  ::selection{background:var(--emSoft);color:var(--em)}
+
+  /* ===== Header ===== */
+  header{position:relative;overflow:hidden;background:linear-gradient(135deg,var(--em3),var(--em) 55%,var(--em2));color:#fff;padding:44px 20px 92px;text-align:center}
+  header .pattern{position:absolute;inset:0;width:100%;height:100%;opacity:.07;pointer-events:none}
+  header .glow{position:absolute;border-radius:50%;filter:blur(60px);pointer-events:none}
+  header .glow.a{top:-90px;right:-20px;width:320px;height:320px;background:rgba(198,151,73,.18)}
+  header .glow.b{bottom:-40px;left:-80px;width:280px;height:280px;background:rgba(235,244,240,.10)}
+  .hwrap{position:relative;max-width:760px;margin:0 auto}
+  .pill-brand{display:inline-flex;align-items:center;gap:8px;padding:6px 16px;border-radius:999px;background:rgba(198,151,73,.2);border:1px solid rgba(198,151,73,.5);color:var(--goldLight);font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;margin-bottom:18px}
+  .pill-brand svg{width:13px;height:13px;color:var(--gold)}
+  h1{font-family:var(--serif);font-weight:700;font-size:clamp(30px,6vw,48px);line-height:1.15;margin:0 0 14px;letter-spacing:-.01em}
+  header p{margin:0 auto 22px;max-width:620px;color:rgba(235,244,240,.9);font-size:15px}
+  .pill-privacy{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:999px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.15);font-size:13px;color:var(--emSoft);backdrop-filter:blur(4px)}
+  .pill-privacy svg{width:16px;height:16px;color:var(--gold);flex:none}
+  header .arch{position:absolute;left:0;right:0;bottom:-1px;width:100%;height:48px;display:block}
+
+  /* ===== Stepper ===== */
+  .stepper{position:relative;z-index:5;max-width:760px;margin:-46px auto 30px;padding:0 16px}
+  .stepper nav{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;background:rgba(255,253,249,.96);backdrop-filter:blur(8px);border:1px solid rgba(198,151,73,.25);border-radius:18px;box-shadow:var(--shadow);padding:10px}
+  .stepper a{display:flex;align-items:center;justify-content:center;gap:10px;padding:10px 12px;border-radius:12px;color:var(--muted);font-size:14px;font-weight:600;text-decoration:none;transition:.2s;white-space:nowrap;overflow:hidden}
+  .stepper a span:last-child{overflow:hidden;text-overflow:ellipsis}
+  .stepper a b{width:24px;height:24px;flex:none;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--emSoft);color:var(--em);border:1px solid rgba(15,61,62,.15)}
+  .stepper a:hover{background:rgba(235,244,240,.7);color:var(--em)}
+  .stepper a.on{background:var(--em);color:#fff}
+  .stepper a.on b{background:var(--gold);color:var(--em);border-color:var(--gold)}
+  .stepper a i{font-style:normal}
+  @media (max-width:560px){.stepper nav{gap:6px;padding:8px}.stepper a{font-size:12.5px;gap:6px;padding:9px 4px}.stepper a i{display:none}}
+
+  /* ===== Layout & kartu ===== */
+  main{max-width:1060px;margin:0 auto;padding:0 16px 70px}
+  .stepper[hidden]+main #unlocked{padding-top:14px}
+  .sec{scroll-margin-top:20px;margin-bottom:38px}
+  .eyebrow{font-size:12px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);margin:0 4px 12px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+  .card{background:var(--card);border:1px solid rgba(231,226,216,.9);border-top:4px solid var(--gold);border-radius:var(--r);box-shadow:var(--shadow);padding:26px}
+  .card.em{border-top-color:var(--em)}
+  @media (max-width:560px){.card{padding:20px}}
+  .card h2{font-family:var(--serif);font-size:clamp(22px,3.4vw,28px);font-weight:700;color:var(--em);margin:0 0 6px;line-height:1.25}
+  .card .sub{color:var(--muted);font-size:14px;margin:0 0 20px}
+  .divider{border-top:1px solid #F0ECE3;margin:22px 0 0;padding-top:20px}
+
+  /* ===== Form ===== */
+  .field{margin-bottom:16px}
+  .field label,.field .lbl{display:flex;align-items:center;justify-content:space-between;gap:8px;font-size:14px;font-weight:600;margin-bottom:8px}
+  .field label i,.field .lbl i{color:#C2410C;font-style:normal}
+  .field .lbl small,.field label small{font-weight:400;color:var(--muted)}
+  .field input,.field select,.field textarea{width:100%;padding:12px 14px;border:1px solid #E2DDD3;border-radius:12px;background:#fff;font-size:14px;transition:.2s}
+  .field select{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%235C6B6E' stroke-width='2'%3E%3Cpath d='M19 9l-7 7-7-7'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 12px center;background-size:16px;padding-right:38px;cursor:pointer}
+  .field textarea{min-height:92px;resize:vertical}
+  .field input::placeholder,.field textarea::placeholder{color:#A8A29E}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:none;border-color:var(--gold);box-shadow:0 0 0 3px rgba(198,151,73,.22)}
+  .hint{font-size:12px;color:var(--muted);margin-top:6px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:4px 18px}
+  @media (max-width:600px){.grid2{grid-template-columns:1fr}}
+  .age-pill{display:inline-flex;align-items:center;padding:2px 10px;border-radius:999px;background:var(--emSoft);color:var(--em);font-size:12px;font-weight:600;border:1px solid rgba(15,61,62,.15)}
+
+  /* chip pilihan (karakter, keluarga, pendekatan) */
+  .chips{display:flex;flex-wrap:wrap;gap:9px}
+  .chips label,.chip{display:inline-flex;align-items:center;gap:7px;padding:8px 14px;border-radius:999px;border:1px solid #E2DDD3;background:#fff;font-size:13px;font-weight:500;cursor:pointer;transition:all .2s cubic-bezier(.25,.8,.25,1);margin:0;user-select:none}
+  .chips label:hover,.chip:hover{border-color:rgba(198,151,73,.7)}
+  .chips input{position:absolute;opacity:0;pointer-events:none}
+  .chips label:has(input:checked),.chip[aria-pressed="true"]{background:var(--em);color:var(--card);border-color:var(--gold);box-shadow:0 4px 12px rgba(15,61,62,.18)}
+  .chips label:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
+  .chip.square{border-radius:12px;font-weight:600}
+  .count{font-size:12px;font-weight:500;color:var(--em2);letter-spacing:0;text-transform:none}
+
+  /* ===== Profil ringkas ===== */
+  .kid{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .avatar{width:58px;height:58px;border-radius:50%;background:linear-gradient(135deg,var(--em),var(--em2));color:var(--goldLight);display:grid;place-items:center;font-family:var(--serif);font-size:26px;font-weight:700;flex:none;box-shadow:0 0 0 3px var(--goldLight)}
+  .kid-info{flex:1;min-width:190px}
+  .kid-info strong{font-family:var(--serif);font-size:22px;color:var(--em);display:block;line-height:1.2}
   .kid-info span{color:var(--muted);font-size:14px}
-  .badge{display:inline-block;background:var(--sage2);color:var(--sage);font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;margin-top:4px}
+  .badge{display:inline-block;background:var(--emSoft);color:var(--em);font-weight:700;font-size:12px;padding:4px 12px;border-radius:999px;margin-top:6px;border:1px solid rgba(15,61,62,.12)}
   .kid-actions{display:flex;gap:8px;flex-wrap:wrap}
-  .field{margin-bottom:12px}
-  .field label,.field .lbl{display:block;font-size:13px;font-weight:600;margin-bottom:5px}
-  .field label i,.field .lbl i{color:#b2433b;font-style:normal}
-  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fdfcf9}
-  .field textarea{min-height:84px;resize:vertical}
-  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold2);border-color:var(--gold)}
-  .hint{font-size:12px;color:var(--muted);margin-top:4px}
-  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-  @media (max-width:560px){.grid2{grid-template-columns:1fr}}
-  .tags{display:flex;flex-wrap:wrap;gap:6px}
-  .tags label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;background:#fff;font-weight:500;margin:0}
-  .tags input{display:none}
-  .tags label:has(input:checked){background:var(--sage);border-color:var(--sage);color:#fff}
-  /* tahap & topik */
-  .stages{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
-  .stage{flex:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 14px;cursor:pointer;text-align:left;transition:.15s}
-  .stage b{display:block;font-size:14px}
+
+  /* ===== Tahap & topik ===== */
+  .stages{display:flex;gap:10px;overflow-x:auto;padding:2px 2px 8px;scrollbar-width:thin}
+  .stage{flex:none;border:1px solid #E2DDD3;background:#fff;border-radius:14px;padding:11px 16px;cursor:pointer;text-align:left;transition:.2s}
+  .stage b{display:block;font-size:14px;font-weight:700}
   .stage small{color:var(--muted);font-size:12px}
-  .stage:hover{border-color:var(--gold)}
-  .stage[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
-  .stage[aria-pressed="true"] small{color:#cfd5e3}
-  .stage .now{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:2px}
-  .stage-note{background:var(--sage2);border-radius:var(--r);padding:12px 14px;margin:12px 0;font-size:14px;color:#33493b}
-  .stage-note b{color:#22372a}
-  .tasks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
-  .task{text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:13px 14px;cursor:pointer;transition:.15s;display:flex;gap:10px}
-  .task:hover{border-color:var(--gold);transform:translateY(-1px)}
-  .task[aria-pressed="true"]{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
-  .task .ic{font-size:22px;line-height:1}
-  .task strong{display:block;font-size:15px;margin-bottom:3px}
-  .task span{font-size:13px;color:var(--muted)}
-  .work{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
-  @media (max-width:880px){.work{grid-template-columns:1fr}}
-  details.opt{border-top:1px dashed var(--line);margin-top:6px;padding-top:12px}
-  details.opt summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--navy2);margin-bottom:10px}
-  .check{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:8px 0}
-  .check input{margin-top:4px}
-  .out{position:sticky;top:14px}
-  .status{font-size:13px;padding:8px 12px;border-radius:10px;margin-bottom:10px}
-  .status.warn{background:#fbf1e3;color:var(--warn)}
-  .status.ok{background:#e8f4ee;color:var(--ok)}
-  pre{white-space:pre-wrap;word-wrap:break-word;background:#fbfaf6;border:1px solid var(--line);border-radius:10px;padding:14px;margin:0;font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-size:13px;max-height:58vh;overflow:auto}
-  .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
-  .btn{border:1px solid var(--navy);background:var(--navy);color:#fff;border-radius:10px;padding:10px 14px;cursor:pointer;font-weight:600;font-size:14px}
-  .btn.ghost{background:#fff;color:var(--navy)}
-  .btn.sm{padding:7px 12px;font-size:13px}
-  .btn:hover{opacity:.9}
-  .meta{font-size:12px;color:var(--muted);margin-top:8px}
-  .tips{margin-top:14px;font-size:13px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
-  .tips b{color:var(--ink)}
-  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.2s;pointer-events:none;z-index:9}
-  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
-  .lock{max-width:480px;margin:6px auto 0}
-  .lock input{font-family:ui-monospace,Consolas,monospace;font-size:20px;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+  .stage:hover{border-color:rgba(198,151,73,.7)}
+  .stage[aria-pressed="true"]{background:var(--em);border-color:var(--gold);color:#fff;box-shadow:0 6px 16px -6px rgba(15,61,62,.35)}
+  .stage[aria-pressed="true"] small{color:rgba(235,244,240,.85)}
+  .stage .now{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--gold);color:var(--em);border-radius:999px;padding:1px 8px;margin-left:6px;vertical-align:2px}
+  .stage-note{background:var(--emSoft);border-left:4px solid var(--gold);border-radius:12px;padding:13px 16px;margin:14px 0 18px;font-size:14px;color:#2B4A44}
+  .stage-note b{color:var(--em)}
+  .tasks{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:12px}
+  .task{position:relative;text-align:left;background:#fff;border:1px solid #E2DDD3;border-radius:16px;padding:15px 40px 15px 15px;cursor:pointer;transition:all .22s cubic-bezier(.25,.8,.25,1);display:flex;gap:13px;align-items:flex-start}
+  .task:hover{border-color:rgba(15,61,62,.4)}
+  .task .ic{width:42px;height:42px;flex:none;border-radius:12px;background:var(--emSoft);display:grid;place-items:center;font-size:21px;transition:.2s}
+  .task strong{display:block;font-size:15px;color:var(--em);margin-bottom:2px}
+  .task span.d{font-size:13px;color:var(--muted);line-height:1.45}
+  .task .tick{position:absolute;top:13px;right:13px;width:20px;height:20px;border-radius:50%;background:var(--em);color:var(--goldLight);display:grid;place-items:center;opacity:0;transform:scale(.75);transition:.2s}
+  .task .tick svg{width:12px;height:12px}
+  .task[aria-pressed="true"]{background:var(--emSoft);border-color:var(--em);box-shadow:0 10px 24px -8px rgba(15,61,62,.18),0 0 0 1px var(--gold);transform:translateY(-2px)}
+  .task[aria-pressed="true"] .ic{background:var(--em)}
+  .task[aria-pressed="true"] .tick{opacity:1;transform:scale(1)}
+
+  /* ===== Kerja ===== */
+  .work{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:start}
+  @media (max-width:900px){.work{grid-template-columns:1fr}}
+  details.opt{border-top:1px solid #F0ECE3;margin-top:8px;padding-top:16px}
+  details.opt summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--em2);margin-bottom:12px}
+  .check{display:flex;gap:9px;align-items:flex-start;font-size:14px;margin:9px 0}
+  .check input{margin-top:4px;accent-color:var(--em)}
+  .out{position:sticky;top:16px}
+  .status{font-size:13px;font-weight:500;padding:9px 14px;border-radius:12px;margin-bottom:12px}
+  .status.warn{background:#FBF1E3;color:var(--warn)}
+  .status.ok{background:var(--emSoft);color:var(--ok)}
+  .promptbox{border-radius:16px;background:#F6F1E7;border:1px solid rgba(198,151,73,.35);padding:16px}
+  pre{white-space:pre-wrap;word-wrap:break-word;margin:0;font-family:var(--sans);font-size:13.5px;line-height:1.65;max-height:56vh;overflow:auto;padding-right:6px}
+  pre::-webkit-scrollbar{width:6px}
+  pre::-webkit-scrollbar-track{background:#EFE9DD;border-radius:999px}
+  pre::-webkit-scrollbar-thumb{background:var(--gold);border-radius:999px}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px;align-items:center}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:1px solid var(--em);background:var(--em);color:#fff;border-radius:12px;padding:11px 16px;cursor:pointer;font-weight:600;font-size:14px;transition:.2s}
+  .btn:hover{background:var(--em3)}
+  .btn:active{transform:scale(.98)}
+  .btn.ghost{background:#fff;color:var(--em);border-color:#E2DDD3}
+  .btn.ghost:hover{background:var(--emSoft);border-color:rgba(15,61,62,.3)}
+  .btn.sm{padding:8px 13px;font-size:13px;border-radius:10px}
+  .btn.primary{background:linear-gradient(90deg,var(--em),var(--em2));border-color:rgba(198,151,73,.6);box-shadow:0 8px 24px -6px rgba(198,151,73,.35);padding:13px 22px;font-size:15px}
+  .btn.primary svg{width:18px;height:18px;color:var(--goldLight)}
+  .open-in{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .open-in small{font-size:12px;color:var(--muted)}
+  .meta{font-size:12px;color:var(--muted);margin-top:10px}
+  .tips{margin-top:16px;font-size:13px;color:var(--muted);background:#fff;border:1px dashed rgba(198,151,73,.5);border-radius:14px;padding:13px 15px}
+  .tips b{color:var(--em)}
+
+  /* ===== Toast ===== */
+  .toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,16px);display:flex;align-items:center;gap:9px;background:var(--em);color:#fff;padding:12px 20px;border-radius:999px;font-size:14px;font-weight:600;border:1px solid rgba(198,151,73,.6);box-shadow:0 12px 30px rgba(0,0,0,.18);opacity:0;transition:.28s;pointer-events:none;z-index:20;max-width:calc(100% - 32px)}
+  .toast svg{width:16px;height:16px;color:var(--goldLight);flex:none}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* ===== Kode akses ===== */
+  .lock{max-width:480px;margin:0 auto}
+  .lock .lock-ic{width:52px;height:52px;border-radius:16px;background:var(--emSoft);color:var(--em);display:grid;place-items:center;margin-bottom:14px}
+  .lock .lock-ic svg{width:26px;height:26px}
+  .lock input{font-family:ui-monospace,Consolas,monospace;font-size:20px;letter-spacing:.1em;text-transform:uppercase;text-align:center;padding:14px}
   .lock .btn{width:100%}
-  .lock .help{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
-  .access{text-align:center;font-size:12px;color:var(--muted);margin-top:18px}
-  .access button{background:none;border:0;color:var(--navy2);text-decoration:underline;cursor:pointer;font-size:12px;padding:0}
-  footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 20px 34px;max-width:720px;margin:0 auto}
+  .lock .help{font-size:13px;color:var(--muted);margin:14px 0 0;text-align:center}
+  .loading{max-width:480px;margin:0 auto;text-align:center}
+  .access{text-align:center;font-size:12px;color:var(--muted);margin-top:8px}
+  .access button{background:none;border:0;color:var(--em2);text-decoration:underline;text-decoration-style:dotted;text-underline-offset:3px;cursor:pointer;font-size:12px;padding:0}
+
+  footer{border-top:1px solid rgba(198,151,73,.2);background:rgba(255,253,249,.7);text-align:center;padding:28px 20px 34px}
+  footer .f-brand{display:inline-flex;align-items:center;gap:8px;font-family:var(--serif);font-weight:700;color:var(--em);font-size:16px;margin-bottom:6px}
+  footer .f-brand svg{width:15px;height:15px;color:var(--gold)}
+  footer p{margin:0 auto;max-width:640px;font-size:12px;color:var(--muted)}
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap">
-    <div class="brand">Aksara Digital</div>
+  <svg class="pattern" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <defs>
+      <pattern id="islamic-star" width="80" height="80" patternUnits="userSpaceOnUse">
+        <g fill="none" stroke="#F3E8D2" stroke-width="1">
+          <polygon points="40,6 49,25 69,25 54,39 60,59 40,47 20,59 26,39 11,25 31,25"/>
+          <circle cx="40" cy="40" r="10"/>
+          <path d="M0,40 L11,25 M80,40 L69,25 M40,0 L40,6 M40,80 L40,68"/>
+          <rect width="80" height="80" stroke-opacity=".35"/>
+        </g>
+      </pattern>
+    </defs>
+    <rect width="100%" height="100%" fill="url(#islamic-star)"/>
+  </svg>
+  <div class="glow a"></div><div class="glow b"></div>
+  <div class="hwrap">
+    <div class="pill-brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>Aksara Digital</div>
     <h1>Teman Parenting Islami</h1>
     <p>Asisten parenting Islami untuk Ayah &amp; Bunda. Isi profil si kecil sekali saja, pilih tantangan yang sedang dihadapi, lalu salin prompt yang sudah disesuaikan dengan usia dan karakter ananda ke ChatGPT, Gemini, atau Claude.</p>
+    <div class="pill-privacy"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>Privasi terjaga · Data anak tersimpan di perangkat Anda</div>
   </div>
+  <svg class="arch" viewBox="0 0 1440 74" preserveAspectRatio="none" aria-hidden="true"><path d="M0,32 C360,82 1080,82 1440,32 L1440,74 L0,74 Z" fill="#FAF7F2"/></svg>
 </header>
 
-<main class="wrap">
+<div class="stepper" id="stepper" hidden>
+  <nav aria-label="Langkah penggunaan">
+    <a href="#step1" data-step="step1" class="on"><b>1</b><span>Profil<i> Ananda</i></span></a>
+    <a href="#step2" data-step="step2"><b>2</b><span><i>Pilih </i>Tantangan</span></a>
+    <a href="#step3" data-step="step3"><b>3</b><span><i>Salin </i>Prompt</span></a>
+  </nav>
+</div>
+
+<main>
   <!-- KODE AKSES -->
-  <section class="panel lock" id="lock" hidden>
+  <section class="card lock" id="lock" hidden style="margin-top:-40px;position:relative;z-index:5">
+    <div class="lock-ic"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z"/></svg></div>
     <h2>Masukkan kode akses</h2>
     <p class="sub">Kode akses dikirim admin Aksara Digital setelah pesanan dibayar. Satu kode berlaku untuk maksimal 2 HP.</p>
     <form id="lockForm" autocomplete="off">
       <div class="field"><label for="kode">Kode akses</label>
         <input id="kode" placeholder="TPI-XXXX-XXXX" maxlength="13" autocapitalize="characters" spellcheck="false" required></div>
       <div class="status warn" id="lockMsg" hidden></div>
-      <button class="btn" type="submit" id="lockBtn">Buka aplikasi</button>
+      <button class="btn primary" type="submit" id="lockBtn">Buka aplikasi</button>
     </form>
     <p class="help">Belum punya kode atau ada kendala? Hubungi admin toko tempat kakak membeli.</p>
   </section>
-  <div class="status ok" id="loading" hidden style="max-width:480px;margin:6px auto 0;text-align:center">Memeriksa kode akses…</div>
+  <div class="card loading" id="loading" hidden style="margin-top:-40px;position:relative;z-index:5"><div class="status ok" style="margin:0">Memeriksa kode akses…</div></div>
 
   <div id="unlocked" hidden>
-  <!-- PROFIL -->
-  <div class="step">1 · Profil ananda</div>
+  <!-- 1. PROFIL -->
+  <section class="sec" id="step1">
+    <div class="eyebrow">1 · Profil ananda</div>
 
-  <section class="panel" id="kidCard" hidden>
-    <div class="kid">
-      <div class="avatar" id="kAv"></div>
-      <div class="kid-info">
-        <strong id="kName"></strong>
-        <span id="kAge"></span><br>
-        <span class="badge" id="kStage"></span>
-      </div>
-      <div class="kid-actions">
-        <select id="kSwitch" class="btn ghost sm" aria-label="Ganti anak"></select>
-        <button class="btn ghost sm" id="kEdit" type="button">Ubah profil</button>
-        <button class="btn ghost sm" id="kAdd" type="button">+ Tambah anak</button>
+    <div class="card" id="kidCard" hidden>
+      <div class="kid">
+        <div class="avatar" id="kAv"></div>
+        <div class="kid-info">
+          <strong id="kName"></strong>
+          <span id="kAge"></span><br>
+          <span class="badge" id="kStage"></span>
+        </div>
+        <div class="kid-actions">
+          <select id="kSwitch" class="btn ghost sm" aria-label="Ganti anak"></select>
+          <button class="btn ghost sm" id="kEdit" type="button">Ubah profil</button>
+          <button class="btn ghost sm" id="kAdd" type="button">+ Tambah anak</button>
+        </div>
       </div>
     </div>
-  </section>
 
-  <section class="panel" id="kidForm" hidden>
-    <h2 id="pfTitle">Kenalan dulu dengan ananda</h2>
-    <p class="sub">Data ini dipakai untuk menyesuaikan setiap prompt dan hanya tersimpan di perangkat Ayah/Bunda.</p>
-    <form id="pf" autocomplete="off">
-      <div class="grid2">
-        <div class="field"><label for="p_nama">Nama panggilan anak <i>*</i></label><input id="p_nama" required placeholder="mis. Hafidz"></div>
-        <div class="field"><label for="p_lahir">Tanggal lahir <i>*</i></label><input id="p_lahir" type="date" required></div>
-        <div class="field"><label for="p_jk">Jenis kelamin <i>*</i></label>
-          <select id="p_jk" required><option value="">— pilih —</option><option value="laki-laki">Laki-laki</option><option value="perempuan">Perempuan</option></select></div>
-        <div class="field"><label for="p_panggil">Anak memanggil Anda</label>
-          <select id="p_panggil"><option>Bunda</option><option>Ayah</option><option>Umi</option><option>Abi</option><option>Ibu</option><option>Bapak</option><option>Mama</option><option>Papa</option></select></div>
-      </div>
-      <div class="field"><span class="lbl">Karakter ananda (boleh lebih dari satu)</span>
-        <div class="tags" id="p_karakter"></div></div>
-      <div class="field"><label for="p_keluarga">Kondisi keluarga</label>
-        <input id="p_keluarga" placeholder="mis. anak pertama, punya adik bayi, Ayah & Bunda bekerja">
-        <div class="hint">Opsional, tapi membuat saran AI jauh lebih pas.</div></div>
-      <div class="actions">
-        <button class="btn" type="submit">Simpan profil</button>
-        <button class="btn ghost" type="button" id="pfCancel">Batal</button>
-        <button class="btn ghost" type="button" id="pfDel" hidden>Hapus profil ini</button>
-      </div>
-    </form>
+    <div class="card" id="kidForm" hidden>
+      <h2 id="pfTitle">Kenalan dulu dengan ananda</h2>
+      <p class="sub">Data ini dipakai untuk menyesuaikan setiap prompt dan hanya tersimpan di perangkat Ayah/Bunda.</p>
+      <form id="pf" autocomplete="off">
+        <div class="grid2">
+          <div class="field"><label for="p_nama"><span>Nama panggilan anak <i>*</i></span></label><input id="p_nama" required placeholder="mis. Hafidz"></div>
+          <div class="field"><label for="p_lahir"><span>Tanggal lahir <i>*</i></span><span class="age-pill" id="p_usia" hidden></span></label><input id="p_lahir" type="date" required></div>
+          <div class="field"><label for="p_jk"><span>Jenis kelamin <i>*</i></span></label>
+            <select id="p_jk" required><option value="">— pilih —</option><option value="laki-laki">Laki-laki</option><option value="perempuan">Perempuan</option></select></div>
+          <div class="field"><label for="p_panggil"><span>Anak memanggil Anda</span></label>
+            <select id="p_panggil"><option>Bunda</option><option>Ayah</option><option>Umi</option><option>Abi</option><option>Ibu</option><option>Bapak</option><option>Mama</option><option>Papa</option></select></div>
+        </div>
+        <div class="field divider"><span class="lbl"><span>Karakter ananda <small>(boleh lebih dari satu)</small></span><span class="count" id="p_karakter_n"></span></span>
+          <div class="chips" id="p_karakter"></div></div>
+        <div class="field divider"><span class="lbl"><span>Kondisi keluarga <small>(opsional, boleh lebih dari satu)</small></span></span>
+          <div class="chips" id="p_kel_tags"></div>
+          <input id="p_keluarga" style="margin-top:14px" placeholder="Catatan tambahan, mis. baru punya adik usia 4 bulan">
+          <div class="hint">Opsional, tapi membuat saran AI jauh lebih pas.</div></div>
+        <div class="actions">
+          <button class="btn primary" type="submit">Simpan profil</button>
+          <button class="btn ghost" type="button" id="pfCancel">Batal</button>
+          <button class="btn ghost" type="button" id="pfDel" hidden>Hapus profil ini</button>
+        </div>
+      </form>
+    </div>
   </section>
 
   <div id="app" hidden>
-    <!-- TAHAP & TOPIK -->
-    <div class="step">2 · Pilih tahap &amp; kebutuhan</div>
-    <div class="stages" id="stages"></div>
-    <div class="stage-note" id="stageNote"></div>
-    <div class="tasks" id="tasks"></div>
-
-    <div id="workArea" hidden>
-      <div class="step">3 · Lengkapi &amp; salin prompt</div>
-      <div class="work">
-        <section class="panel">
-          <h2 id="tTitle"></h2>
-          <p class="sub" id="tDesc"></p>
-          <form id="form" autocomplete="off"></form>
-          <details class="opt">
-            <summary>Pengaturan jawaban</summary>
-            <div class="grid2">
-              <div class="field"><label for="o_gaya">Gaya bahasa AI</label>
-                <select id="o_gaya"><option>hangat dan menenangkan</option><option>santai seperti sahabat</option><option>ringkas dan praktis</option><option>seperti ustadzah yang lembut</option></select></div>
-              <div class="field"><label for="o_panjang">Panjang jawaban</label>
-                <select id="o_panjang"><option value="sedang">Sedang</option><option value="singkat, langsung ke inti">Singkat</option><option value="detail dan lengkap">Detail</option></select></div>
-              <div class="field"><label for="o_bahasa">Bahasa jawaban</label>
-                <select id="o_bahasa"><option>Bahasa Indonesia</option><option>Bahasa Jawa halus</option><option>Bahasa Sunda</option><option>Bahasa Inggris</option></select></div>
-              <div class="field"><label for="o_catatan">Catatan tambahan</label>
-                <input id="o_catatan" placeholder="opsional"></div>
-            </div>
-            <label class="check"><input type="checkbox" id="o_dalil" checked> Sertakan dalil Al-Qur'an / hadits beserta sumbernya</label>
-            <label class="check"><input type="checkbox" id="o_tanya" checked> Minta AI bertanya dulu bila ada info penting yang kurang</label>
-          </details>
-        </section>
-
-        <section class="panel out">
-          <h2>Prompt untuk ananda</h2>
-          <p class="sub">Tersusun otomatis dari profil &amp; isian.</p>
-          <div class="status" id="status"></div>
-          <pre id="prompt"></pre>
-          <div class="actions">
-            <button class="btn" id="copy" type="button">Salin prompt</button>
-            <button class="btn ghost" data-open="https://chatgpt.com/" type="button">Salin &amp; buka ChatGPT</button>
-            <button class="btn ghost" data-open="https://gemini.google.com/app" type="button">Gemini</button>
-            <button class="btn ghost" data-open="https://claude.ai/new" type="button">Claude</button>
-          </div>
-          <div class="meta" id="meta"></div>
-          <div class="tips"><b>Tips:</b> setelah AI menjawab, lanjutkan dengan “buat lebih sederhana”, “beri contoh lain”, atau “buatkan jadwal 7 hari dari saran ini”. Periksa kembali dalil yang disebutkan, dan tanyakan kepada ustadz/ustadzah bila ragu.</div>
-        </section>
+    <!-- 2. TAHAP & TANTANGAN -->
+    <section class="sec" id="step2">
+      <div class="eyebrow">2 · Pilih tantangan parenting</div>
+      <div class="card em">
+        <h2>Tantangan apa yang sedang dihadapi?</h2>
+        <p class="sub">Topik sudah disesuaikan dengan tahap usia ananda. Pilih satu agar panduan yang dihasilkan tepat sasaran.</p>
+        <div class="stages" id="stages"></div>
+        <div class="stage-note" id="stageNote"></div>
+        <div class="tasks" id="tasks"></div>
       </div>
-    </div>
+    </section>
+
+    <!-- 3. PROMPT -->
+    <section class="sec" id="step3">
+      <div class="eyebrow">3 · Lengkapi &amp; salin prompt</div>
+      <div class="card" id="pickFirst" style="text-align:center;color:var(--muted)">Pilih satu tantangan di atas, lalu prompt-nya akan tersusun di sini.</div>
+      <div id="workArea" hidden>
+        <div class="work">
+          <div class="card em">
+            <h2 id="tTitle"></h2>
+            <p class="sub" id="tDesc"></p>
+            <form id="form" autocomplete="off"></form>
+            <div class="field divider"><span class="lbl"><span>Gaya pendekatan yang diinginkan</span></span>
+              <div class="chips" id="o_pendekatan"></div></div>
+            <details class="opt">
+              <summary>Pengaturan jawaban</summary>
+              <div class="grid2">
+                <div class="field"><label for="o_gaya">Gaya bahasa AI</label>
+                  <select id="o_gaya"><option>hangat dan menenangkan</option><option>santai seperti sahabat</option><option>ringkas dan praktis</option><option>seperti ustadzah yang lembut</option></select></div>
+                <div class="field"><label for="o_panjang">Panjang jawaban</label>
+                  <select id="o_panjang"><option value="sedang">Sedang</option><option value="singkat, langsung ke inti">Singkat</option><option value="detail dan lengkap">Detail</option></select></div>
+                <div class="field"><label for="o_bahasa">Bahasa jawaban</label>
+                  <select id="o_bahasa"><option>Bahasa Indonesia</option><option>Bahasa Jawa halus</option><option>Bahasa Sunda</option><option>Bahasa Inggris</option></select></div>
+                <div class="field"><label for="o_catatan">Catatan tambahan</label>
+                  <input id="o_catatan" placeholder="opsional"></div>
+              </div>
+              <label class="check"><input type="checkbox" id="o_dalil" checked> Sertakan dalil Al-Qur'an / hadits beserta sumbernya</label>
+              <label class="check"><input type="checkbox" id="o_tanya" checked> Minta AI bertanya dulu bila ada info penting yang kurang</label>
+            </details>
+          </div>
+
+          <div class="card out">
+            <h2>Prompt siap digunakan</h2>
+            <p class="sub">Salin, lalu tempel (paste) ke aplikasi AI pilihan Ayah/Bunda.</p>
+            <div class="status" id="status"></div>
+            <div class="promptbox"><pre id="prompt"></pre></div>
+            <div class="actions">
+              <button class="btn primary" id="copy" type="button"><svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M8 5H6a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2v-1M8 5a2 2 0 002 2h2a2 2 0 002-2M8 5a2 2 0 012-2h2a2 2 0 012 2m0 0h2a2 2 0 012 2v3m2 4H10m0 0l3-3m-3 3l3 3"/></svg>Salin prompt</button>
+              <div class="open-in"><small>Salin &amp; buka:</small>
+                <button class="btn ghost sm" data-open="https://chatgpt.com/" type="button">ChatGPT ↗</button>
+                <button class="btn ghost sm" data-open="https://gemini.google.com/app" type="button">Gemini ↗</button>
+                <button class="btn ghost sm" data-open="https://claude.ai/new" type="button">Claude ↗</button>
+              </div>
+            </div>
+            <div class="meta" id="meta"></div>
+            <div class="tips"><b>Tips:</b> setelah AI menjawab, lanjutkan dengan “buat lebih sederhana”, “beri contoh lain”, atau “buatkan jadwal 7 hari dari saran ini”. Periksa kembali dalil yang disebutkan, dan tanyakan kepada ustadz/ustadzah bila ragu.</div>
+          </div>
+        </div>
+      </div>
+    </section>
   </div>
   <div class="access">Kode akses: <span id="kodeAktif"></span> · <button type="button" id="keluar">keluar dari perangkat ini</button></div>
   </div>
 </main>
 
-<footer>© Aksara Digital · Teman Parenting Islami. Prompt ini membantu menyusun pertanyaan ke AI dan tidak menggantikan nasihat dokter, psikolog, atau ustadz. Untuk kondisi darurat kesehatan, segera hubungi tenaga medis.</footer>
-<div class="toast" id="toast"></div>
+<footer>
+  <div class="f-brand"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 6.6L21 11l-6.6 2.4L12 20l-2.4-6.6L3 11l6.6-2.4z"/></svg>Aksara Digital — Teman Parenting Islami</div>
+  <p>Prompt ini membantu menyusun pertanyaan ke AI dan tidak menggantikan nasihat dokter, psikolog, atau ustadz. Untuk kondisi darurat kesehatan, segera hubungi tenaga medis.</p>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"><svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg><span id="toastMsg"></span></div>
 
 <script>
-const KARAKTER=['aktif','pemalu','sensitif/mudah menangis','keras kemauan','ceria','mudah bosan','penurut','perfeksionis','suka bertanya','mudah marah','penyayang','cepat cemas'];
+const KARAKTER=[['aktif','⚡'],['pemalu','🌿'],['sensitif/mudah menangis','💧'],['keras kemauan','🛡️'],['ceria','☀️'],['mudah bosan','🎈'],['penurut','🤍'],['perfeksionis','✨'],['suka bertanya','🔎'],['mudah marah','🔥'],['penyayang','💛'],['cepat cemas','☁️']];
+const KELUARGA=['Tinggal bersama Ayah & Bunda','Anak tunggal','Anak pertama','Punya kakak/adik','Tinggal bersama kakek/nenek','Ayah & Bunda bekerja','Single parent'];
+const PENDEKATAN=[['Lembut & Empatik','dengan pendekatan lembut dan empatik: validasi perasaan anak lebih dulu sebelum mengarahkan'],['Tegas tapi Hangat','dengan pendekatan tegas tapi hangat: batasan jelas dan konsisten, disampaikan tanpa membentak atau merendahkan'],['Lewat Cerita/Analogi Islami','dengan menyelipkan cerita, perumpamaan, atau kisah teladan Islami yang mudah dipahami anak']];
 
 /* ===== Tahap usia (dalam bulan) ===== */
 const STAGES=[
@@ -271,7 +395,12 @@ const stageOf=m=>STAGES.find(s=>s.min>=0&&m>=s.min&&m<=s.max);
 const kid=()=>db.kids.find(k=>k.id===db.active);
 
 /* ===== Profil ===== */
-$('#p_karakter').innerHTML=KARAKTER.map(k=>`<label><input type="checkbox" value="${esc(k)}">${esc(k)}</label>`).join('');
+$('#p_karakter').innerHTML=KARAKTER.map(([k,ic])=>`<label><input type="checkbox" value="${esc(k)}"><span>${ic}</span>${esc(k)}</label>`).join('');
+$('#p_kel_tags').innerHTML=KELUARGA.map(k=>`<label><input type="checkbox" value="${esc(k)}">${esc(k)}</label>`).join('');
+const karakterN=()=>{const n=document.querySelectorAll('#p_karakter input:checked').length;$('#p_karakter_n').textContent=n?n+' dipilih':''};
+$('#p_karakter').addEventListener('change',karakterN);
+const usiaPill=()=>{const v=$('#p_lahir').value,p=$('#p_usia');p.hidden=!v||v>$('#p_lahir').max;if(!p.hidden)p.textContent='Usia: '+ageText(months(v))};
+$('#p_lahir').addEventListener('input',usiaPill);
 $('#p_lahir').max=new Date().toISOString().slice(0,10);
 
 function showForm(k){
@@ -280,15 +409,18 @@ function showForm(k){
   $('#p_nama').value=k?.nama||''; $('#p_lahir').value=k?.lahir||''; $('#p_jk').value=k?.jk||'';
   $('#p_panggil').value=k?.panggil||'Bunda'; $('#p_keluarga').value=k?.keluarga||'';
   document.querySelectorAll('#p_karakter input').forEach(i=>i.checked=!!k?.karakter?.includes(i.value));
+  document.querySelectorAll('#p_kel_tags input').forEach(i=>i.checked=!!k?.kelTags?.includes(i.value));
+  karakterN(); usiaPill();
   $('#pfCancel').hidden=!db.kids.length; $('#pfDel').hidden=!k;
-  $('#kidForm').hidden=false; $('#kidCard').hidden=true; $('#app').hidden=true;
-  $('#p_nama').focus();
+  $('#kidForm').hidden=false; $('#kidCard').hidden=true; $('#app').hidden=true; $('#stepper').hidden=true;
+  $('#p_nama').focus({preventScroll:true});
 }
 $('#pf').addEventListener('submit',e=>{
   e.preventDefault();
   const k=editing||{id:Date.now().toString(36)};
   Object.assign(k,{nama:$('#p_nama').value.trim(),lahir:$('#p_lahir').value,jk:$('#p_jk').value,panggil:$('#p_panggil').value,
-    keluarga:$('#p_keluarga').value.trim(),karakter:[...document.querySelectorAll('#p_karakter input:checked')].map(i=>i.value)});
+    keluarga:$('#p_keluarga').value.trim(),karakter:[...document.querySelectorAll('#p_karakter input:checked')].map(i=>i.value),
+    kelTags:[...document.querySelectorAll('#p_kel_tags input:checked')].map(i=>i.value)});
   if(!editing) db.kids.push(k);
   db.active=k.id; viewStage=null; save(); renderAll();
   toast(`Profil ${k.nama} tersimpan.`);
@@ -315,10 +447,10 @@ function renderAll(){
   $('#kStage').textContent=`${st.ico} Tahap ${st.name} (${st.range})`;
   $('#kSwitch').innerHTML=db.kids.map(x=>`<option value="${x.id}"${x.id===k.id?' selected':''}>${esc(x.nama)}</option>`).join('');
   $('#kSwitch').hidden=db.kids.length<2;
-  $('#kidCard').hidden=false; $('#app').hidden=false;
+  $('#kidCard').hidden=false; $('#app').hidden=false; $('#stepper').hidden=false;
   if(!viewStage) viewStage=st.id;
   renderStages(); renderTasks();
-  if(curTask) openTask(curTask.stage,curTask.t,false); else $('#workArea').hidden=true;
+  if(curTask) openTask(curTask.stage,curTask.t,false); else {$('#workArea').hidden=true; $('#pickFirst').hidden=false}
 }
 
 /* ===== Tahap & topik ===== */
@@ -331,7 +463,7 @@ function renderStages(){
   $('#stageNote').innerHTML=s.note+(s.id!==now&&s.id!=='umum'?` <br><i>Catatan: tahap ini berbeda dari usia ${esc(kid().nama)} saat ini. Prompt tetap memakai usia sebenarnya.</i>`:'');
 }
 function renderTasks(){
-  $('#tasks').innerHTML=TOPICS[viewStage].map(t=>`<button class="task" type="button" data-t="${t.id}" aria-pressed="${curTask?.t===t}"><span class="ic">${t.ic}</span><div><strong>${esc(t.t)}</strong><span>${esc(t.d)}</span></div></button>`).join('');
+  $('#tasks').innerHTML=TOPICS[viewStage].map(t=>`<button class="task" type="button" data-t="${t.id}" aria-pressed="${curTask?.t===t}"><span class="ic">${t.ic}</span><div><strong>${esc(t.t)}</strong><span class="d">${esc(t.d)}</span></div><span class="tick"><svg fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M5 13l4 4L19 7"/></svg></span></button>`).join('');
 }
 $('#stages').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;viewStage=b.dataset.s;renderStages();renderTasks()});
 $('#tasks').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;openTask(viewStage,TOPICS[viewStage].find(t=>t.id===b.dataset.t),true)});
@@ -349,8 +481,8 @@ function openTask(stage,t,scroll){
   const v=db.inputs[kid().id+'/'+t.id]||{};
   $('#tTitle').textContent=t.ic+' '+t.t; $('#tDesc').textContent=t.d;
   $('#form').innerHTML=t.f.map(f=>fieldHTML(f,v[f.k]||'')).join('');
-  $('#workArea').hidden=false; renderTasks(); build();
-  if(scroll) $('#workArea').scrollIntoView({behavior:'smooth',block:'start'});
+  $('#workArea').hidden=false; $('#pickFirst').hidden=true; renderTasks(); build();
+  if(scroll) $('#step3').scrollIntoView({behavior:'smooth',block:'start'});
 }
 
 /* ===== Penyusun prompt ===== */
@@ -365,7 +497,8 @@ function build(){
 
   const about=[`- Nama panggilan: ${k.nama} (anak ${k.jk}), usia ${ageText(m)}.`];
   if(k.karakter?.length) about.push(`- Karakter: ${k.karakter.join(', ')}.`);
-  if(k.keluarga) about.push(`- Kondisi keluarga: ${k.keluarga}.`);
+  const kel=[...(k.kelTags||[])]; if(k.keluarga) kel.push(k.keluarga);
+  if(kel.length) about.push(`- Kondisi keluarga: ${kel.join('; ')}.`);
   about.push(`- Anak memanggil saya "${k.panggil}". Bila memberi contoh kalimat untuk diucapkan ke anak, gunakan panggilan ini.`);
 
   const ctx=t.ctx.filter(l=>has(l,v)).map(l=>'- '+fill(l,v));
@@ -374,6 +507,7 @@ function build(){
   rules.push('- Padukan tuntunan Islam (Al-Qur\'an dan Sunnah) dengan ilmu tumbuh kembang anak yang terkini; pendekatan lembut dan penuh kasih sayang sebagaimana teladan Rasulullah ﷺ.');
   if($('#o_dalil').checked) rules.push('- Bila menyebut ayat atau hadits, cantumkan sumbernya (nama surat & nomor ayat, atau perawi hadits). Gunakan hanya dalil yang shahih dan dikenal luas. Jangan mengarang dalil; bila ragu, katakan terus terang dan sarankan bertanya kepada ustadz/ustadzah.');
   else rules.push('- Tidak perlu mencantumkan dalil panjang; cukup sebutkan nilai Islaminya secara singkat.');
+  const pd=PENDEKATAN.find(p=>p[0]===db.pendekatan); if(pd) rules.push(`- Susun saran dan contoh kalimat ${pd[1]}.`);
   rules.push(`- Jawab dalam ${$('#o_bahasa').value} dengan gaya ${$('#o_gaya').value}. Panjang jawaban: ${$('#o_panjang').value}.`);
   const cat=$('#o_catatan').value.trim(); if(cat) rules.push('- '+cat);
   if($('#o_tanya').checked) rules.push('- Jika ada informasi penting yang kurang, ajukan maksimal 3 pertanyaan singkat terlebih dahulu sebelum menjawab.');
@@ -393,8 +527,22 @@ function build(){
 $('#form').addEventListener('input',build);
 document.querySelectorAll('.opt select,.opt input').forEach(el=>el.addEventListener('input',build));
 
+/* ===== Gaya pendekatan ===== */
+if(!db.pendekatan) db.pendekatan=PENDEKATAN[0][0];
+function renderPendekatan(){$('#o_pendekatan').innerHTML=PENDEKATAN.map(([p])=>`<button type="button" class="chip square" aria-pressed="${p===db.pendekatan}" data-p="${esc(p)}">${esc(p)}</button>`).join('')}
+renderPendekatan();
+$('#o_pendekatan').addEventListener('click',e=>{const b=e.target.closest('[data-p]');if(!b)return;db.pendekatan=b.dataset.p;save();renderPendekatan();build()});
+
+/* ===== Stepper ===== */
+const stepLinks=[...document.querySelectorAll('#stepper a')];
+function setStep(id){stepLinks.forEach(a=>a.classList.toggle('on',a.dataset.step===id))}
+if('IntersectionObserver' in window){
+  const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)setStep(en.target.id)}),{rootMargin:'-35% 0px -55% 0px'});
+  ['step1','step2','step3'].forEach(id=>io.observe(document.getElementById(id)));
+}
+
 /* ===== Salin ===== */
-function toast(msg){const e=$('#toast');e.textContent=msg;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2200)}
+function toast(msg){const e=$('#toast');$('#toastMsg').textContent=msg;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2200)}
 async function copy(){
   const text=$('#prompt').textContent;
   try{await navigator.clipboard.writeText(text)}
@@ -412,12 +560,12 @@ function deviceId(){
   return id;
 }
 function showLock(msg,kode){
-  $('#unlocked').hidden=true; $('#loading').hidden=true; $('#lock').hidden=false;
+  $('#unlocked').hidden=true; $('#loading').hidden=true; $('#lock').hidden=false; $('#stepper').hidden=true;
   if(kode) $('#kode').value=kode;
   $('#lockMsg').hidden=!msg; $('#lockMsg').textContent=msg||'';
 }
 async function cobaKode(kode,auto){
-  $('#lock').hidden=true; $('#loading').hidden=false;
+  $('#lock').hidden=true; $('#loading').hidden=false; $('#stepper').hidden=true;
   try{
     const url=API_URL+'?aksi=masuk&kode='+encodeURIComponent(kode)+'&perangkat='+encodeURIComponent(deviceId());
     const res=await (await fetch(url)).json();
