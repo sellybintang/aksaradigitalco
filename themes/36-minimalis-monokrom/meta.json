@@ -1,0 +1,39 @@
+{
+  "nama": "Minimalis Monokrom",
+  "tagline": "Hitam-putih bergaya katalog galeri & majalah mode: kisi tegas, angka raksasa",
+  "demo": "demo-minimalis-monokrom",
+  "musik": "/assets/music/default-wedding.mp3",
+  "terang": true,
+  "warna": {
+    "bg": "#f3f2ee",
+    "bg2": "#ffffff",
+    "kertas": "#f3f2ee",
+    "aksen": "#0b0b0b",
+    "teks": "#0b0b0b",
+    "teksRedup": "rgba(11,11,11,.62)"
+  },
+  "font": {
+    "judul": "'Anton', Impact, sans-serif",
+    "label": "'Space Grotesk', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Anton&family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["hero", "couple", "events", "countdown", "gallery", "story", "gift", "rsvp"],
+    "tampilan": [
+      ["cover", "Sampul"],
+      ["hero", "Pembuka"],
+      ["events", "Acara"],
+      ["gallery", "Galeri"]
+    ],
+    "fitur": ["events", "cover", "gallery"]
+  },
+  "video": {
+    "sampul": 3200
+  },
+  "katalog": {
+    "judul": "Undangan Pernikahan Digital Website Minimalis Hitam Putih Modern Elegan Nama Tamu RSVP Musik Maps Amplop Digital",
+    "pembuka": "Bergaya katalog galeri dan majalah mode hitam-putih: di sampul, panel hitam tersapu ke atas, baris-baris tulisan naik satu per satu, foto tersingkap, lalu nama mempelai berukuran besar. Kisi tegas, garis tipis, angka tanggal raksasa (18.09.27) dan pita teks berjalan, setiap tamu disapa dengan namanya sendiri.",
+    "catatan": "foto otomatis tampil hitam-putih (berwarna saat diperbesar). Foto boleh tidak dikirim: bingkai foto diganti blok hitam berkisi dengan inisial & tanggal bergaris."
+  }
+}

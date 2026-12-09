@@ -41,6 +41,12 @@ Nama folder lama (`01-boarding-pass`) tetap bisa dipakai. Versi tanpa foto: kolo
 | AD016 | Syukuran · Kunci Rumah | `28-kunci-rumah` | `/demo-kunci-rumah` |
 | AD017 | Syukuran · Griya Anyar | `29-griya-anyar` | `/demo-griya-anyar` |
 | AD018 | Syukuran · Cetak Biru | `30-cetak-biru` | `/demo-cetak-biru` |
+| AD019 | Kebun Teh | `31-kebun-teh` | `/demo-kebun-teh` |
+| AD020 | Pesisir Senja | `32-pesisir-senja` | `/demo-pesisir-senja` |
+| AD021 | Surat Kerajaan | `33-surat-kerajaan` | `/demo-surat-kerajaan` |
+| AD022 | Batik Modern | `34-batik-modern` | `/demo-batik-modern` |
+| AD023 | Polaroid Scrapbook | `35-polaroid-scrapbook` | `/demo-polaroid-scrapbook` |
+| AD024 | Minimalis Monokrom | `36-minimalis-monokrom` | `/demo-minimalis-monokrom` |
 | – | Simpanan (belum dijual): Vinyl Record, Art Gallery, Editorial, Atlas | `04`, `06`, `12`, `20` | `/demo-vinyl-record` dll. |
 
 Foto demo ada di `demo-data/img-private/` dan ikut di-commit (dipakai demo online).

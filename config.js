@@ -34,6 +34,9 @@ window.UNDANGAN_CONFIG = {
     AD019: '31-kebun-teh',           // Pernikahan, perkebunan teh berkabut
     AD020: '32-pesisir-senja',       // Pernikahan, pantai saat senja
     AD021: '33-surat-kerajaan',      // Pernikahan, amplop & segel lilin kerajaan
+    AD022: '34-batik-modern',        // Pernikahan, batik kawung/parang/mega mendung gaya grafis
+    AD023: '35-polaroid-scrapbook',  // Pernikahan, buku tempel polaroid & selotip washi
+    AD024: '36-minimalis-monokrom',  // Pernikahan, hitam-putih ala majalah mode
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -55,10 +58,10 @@ window.UNDANGAN_CONFIG = {
       // koleksi tema pernikahan baru (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel pernikahan
       pernikahan: {
         nama: 'Pernikahan Premium',
-        themes: ['31-kebun-teh', '32-pesisir-senja', '33-surat-kerajaan'],
+        themes: ['31-kebun-teh', '32-pesisir-senja', '33-surat-kerajaan', '34-batik-modern', '35-polaroid-scrapbook', '36-minimalis-monokrom'],
         basis: '31-kebun-teh',
-        tamu: ['32-pesisir-senja', '33-surat-kerajaan'],
-        fitur: [['31-kebun-teh', 'events'], ['33-surat-kerajaan', 'cover'], ['32-pesisir-senja', 'couple']],
+        tamu: ['36-minimalis-monokrom', '34-batik-modern'],
+        fitur: [['31-kebun-teh', 'events'], ['35-polaroid-scrapbook', 'cover'], ['32-pesisir-senja', 'couple']],
         order: '33-surat-kerajaan',
         keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
         slug: 'raka-nadia',

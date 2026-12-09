@@ -1,0 +1,38 @@
+{
+  "nama": "Batik Modern",
+  "tagline": "Kawung, parang & mega mendung dalam gaya grafis kekinian",
+  "demo": "demo-batik-modern",
+  "musik": "/assets/music/default-wedding.mp3",
+  "warna": {
+    "bg": "#1a2850",
+    "bg2": "#111b3a",
+    "kertas": "#faf6ee",
+    "aksen": "#e8946a",
+    "teks": "#f4ede1",
+    "teksRedup": "rgba(244,237,225,.76)"
+  },
+  "font": {
+    "judul": "'Fraunces', Georgia, serif",
+    "label": "'Outfit', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..600;1,9..144,300..600&family=Outfit:wght@300;400;500;600&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["hero", "couple", "countdown", "events", "story", "gallery", "gift", "rsvp"],
+    "tampilan": [
+      ["cover", "Kain Tersingkap"],
+      ["hero", "Pembuka"],
+      ["couple", "Mempelai"],
+      ["events", "Acara"]
+    ],
+    "fitur": ["countdown", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 4200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Pernikahan Batik Modern Indigo Terakota Kawung Parang Elegan Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Batik Indonesia dalam gaya grafis kekinian: di sampul, dua helai kain parang tersingkap ke tepi layar, lalu garis canting menggambar medali kawung yang membingkai foto mempelai, lengkap dengan nama tamu. Indigo batik tulis, terakota & krem dengan awan mega mendung yang bergerak pelan dan tipografi editorial yang rapi.",
+    "catatan": "foto boleh tidak dikirim: bingkai foto akan berisi motif parang dengan inisial kedua mempelai."
+  }
+}

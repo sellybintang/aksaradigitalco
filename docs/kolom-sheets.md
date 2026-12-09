@@ -6,7 +6,7 @@ Format kolom tanggal sebagai **Teks biasa** (Format → Angka → Teks biasa).
 | Kolom | Contoh | Keterangan |
 |---|---|---|
 | `slug` | `raka-nadia` | Alamat undangan: `domainanda.com/raka-nadia`. Huruf kecil, pakai tanda `-`, tanpa spasi |
-| `template` | `AD002` | Kode SKU tema = kode variasi di Shopee. **Pernikahan:** AD001 Analog Story · AD002 Boarding Pass · AD003 Cinema Premiere · AD004 Japandi · AD005 Café Menu · AD006 Arabesque · AD007 Celestial · AD008 Nusantara · AD009 Prambanan · AD010 Taman Istana · AD011 Lembah Wisteria · AD012 Danau Kembang Api. **Syukuran Rumah Baru:** AD013 Rumah Baru · AD014 Rumah Hangat · AD015 Cahaya Rumah · AD016 Kunci Rumah · AD017 Griya Anyar · AD018 Cetak Biru (arti kolom lihat bagian *Syukuran Rumah Baru* di bawah). Nama folder (`01-boarding-pass`) juga masih bisa. |
+| `template` | `AD002` | Kode SKU tema = kode variasi di Shopee. **Pernikahan:** AD001 Analog Story · AD002 Boarding Pass · AD003 Cinema Premiere · AD004 Japandi · AD005 Café Menu · AD006 Arabesque · AD007 Celestial · AD008 Nusantara · AD009 Prambanan · AD010 Taman Istana · AD011 Lembah Wisteria · AD012 Danau Kembang Api · AD019 Kebun Teh · AD020 Pesisir Senja · AD021 Surat Kerajaan · AD022 Batik Modern · AD023 Polaroid Scrapbook · AD024 Minimalis Monokrom. **Syukuran Rumah Baru:** AD013 Rumah Baru · AD014 Rumah Hangat · AD015 Cahaya Rumah · AD016 Kunci Rumah · AD017 Griya Anyar · AD018 Cetak Biru (arti kolom lihat bagian *Syukuran Rumah Baru* di bawah). Nama folder (`01-boarding-pass`) juga masih bisa. |
 | `status` | `aktif` / `draft` | `draft` = belum bisa dibuka (untuk dicek dulu) |
 | `aktif_sampai` | `2027-05-14` | Setelah tanggal ini undangan otomatis berakhir |
 | `pria_nama`, `wanita_nama` | `Raka Pradipta, S.T.` | Nama lengkap + gelar |
@@ -88,7 +88,7 @@ Jalankan `pasangPilihan()` sekali dari editor Apps Script (juga otomatis di `sia
 
 | Kolom Klien | Pilihan | Wajib dari daftar? |
 |---|---|---|
-| `template` | `AD001 · Analog Story` … `AD012 · Danau Kembang Api`, `AD013 · Syukuran · Rumah Baru` … `AD018 · Syukuran · Cetak Biru` | ya |
+| `template` | `AD001 · Analog Story` … `AD012 · Danau Kembang Api`, `AD013 · Syukuran · Rumah Baru` … `AD018 · Syukuran · Cetak Biru`, `AD019 · Kebun Teh` … `AD024 · Minimalis Monokrom` | ya |
 | `status` | `aktif`, `draft` | ya |
 | `zona_waktu` | `WIB`, `WITA`, `WIT` | ya |
 | `tanpa_foto` | `ya`, `tidak` | ya |

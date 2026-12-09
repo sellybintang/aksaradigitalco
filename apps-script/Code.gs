@@ -79,7 +79,8 @@ const TEMA = [
   ['AD017', '29-griya-anyar', 'Syukuran · Griya Anyar'], ['AD018', '30-cetak-biru', 'Syukuran · Cetak Biru'],
   // Pernikahan (lanjutan)
   ['AD019', '31-kebun-teh', 'Kebun Teh'], ['AD020', '32-pesisir-senja', 'Pesisir Senja'],
-  ['AD021', '33-surat-kerajaan', 'Surat Kerajaan'],
+  ['AD021', '33-surat-kerajaan', 'Surat Kerajaan'], ['AD022', '34-batik-modern', 'Batik Modern'],
+  ['AD023', '35-polaroid-scrapbook', 'Polaroid Scrapbook'], ['AD024', '36-minimalis-monokrom', 'Minimalis Monokrom'],
 ];
 const label_ = (t) => t[0] + ' · ' + t[2];
 // isi awal tab "Pilihan" — tab ini boleh kamu tambah sendiri (mis. tema baru, musik baru)

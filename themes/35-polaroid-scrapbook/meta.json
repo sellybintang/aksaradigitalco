@@ -1,0 +1,39 @@
+{
+  "nama": "Polaroid Scrapbook",
+  "tagline": "Buku tempel kisah cinta: polaroid, selotip washi & tulisan tangan",
+  "demo": "demo-polaroid-scrapbook",
+  "musik": "/assets/music/default-wedding.mp3",
+  "warna": {
+    "bg": "#5a4130",
+    "bg2": "#c79d6e",
+    "kertas": "#fbf6ec",
+    "aksen": "#eab3a8",
+    "teks": "#fbf6ec",
+    "teksRedup": "rgba(251,246,236,.76)"
+  },
+  "font": {
+    "judul": "'Caveat', 'Segoe Print', cursive",
+    "serif": "'Fraunces', Georgia, serif",
+    "label": "'DM Sans', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Special+Elite&family=Fraunces:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@500;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["hero", "couple", "countdown", "events", "story", "gallery", "gift", "rsvp"],
+    "tampilan": [
+      ["cover", "Sampul Album"],
+      ["hero", "Pembuka"],
+      ["couple", "Mempelai"],
+      ["gallery", "Galeri Polaroid"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "katalog": {
+    "judul": "Undangan Digital Pernikahan Scrapbook Polaroid Lucu Aesthetic Website Nama Tamu RSVP Musik Maps Amplop Digital",
+    "pembuka": "Bernuansa buku tempel (scrapbook) kisah cinta: di sampul album karton kraft, foto-foto polaroid jatuh satu per satu lalu ditempel selotip washi, kemudian nama mempelai tertulis tangan. Saat diketuk \"Buka Album\", sampul terbuka dan setiap halaman berisi polaroid bertulisan tangan, cap tanggal, kartu acara & coretan hati.",
+    "catatan": "foto boleh tidak dikirim, polaroid akan berisi kertas berwarna dengan coretan & huruf awal mempelai."
+  },
+  "video": {
+    "sampul": 4800
+  }
+}
