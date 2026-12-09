@@ -2,7 +2,7 @@
   "nama": "Surat Kerajaan",
   "tagline": "Amplop bersegel lilin, pita vellum & surat bermahkota emas",
   "demo": "demo-surat-kerajaan",
-  "musik": "/assets/music/princess-draft.mp3",
+  "musik": "/assets/music/default-wedding.mp3",
   "warna": {
     "bg": "#16244b",
     "bg2": "#0e1834",

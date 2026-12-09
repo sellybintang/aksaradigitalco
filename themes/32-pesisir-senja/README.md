@@ -33,7 +33,7 @@ Kolom pernikahan standar: `pria_*`, `wanita_*`, `akad_*`, `resepsi_*`, `zona_wak
 
 ## Aset
 Semua gambar (matahari, ombak, kelapa, camar, kerang, bintang laut, bulan, bintang) dibuat dengan SVG/CSS di `theme.js` / `theme.css`.
-Musik bawaan: `assets/music/senarai-vite.mp3`. Gerak berulang dimatikan bila perangkat meminta `prefers-reduced-motion`.
+Musik bawaan: `assets/music/default-wedding.mp3`. Gerak berulang dimatikan bila perangkat meminta `prefers-reduced-motion`.
 
 **Warna:** peach `#fbd3b6`, koral `#e9806a`, emas senja `#f4b46c`, lavender `#9a86bb`, petang `#4a4279`, malam `#1c1b3c`, tinta plum `#432a48`
 **Font:** Great Vibes (nama & aksen tulisan tangan), Cormorant Garamond (judul & teks serif), Jost (label, tombol, form)

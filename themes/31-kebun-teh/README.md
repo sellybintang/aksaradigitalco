@@ -21,7 +21,7 @@ kabut tipis yang melayang di antara bukit, matahari terbit lembut, saung pemetik
 
 ## Aset
 Semua gambar (bukit, kabut, saung, pucuk teh, cangkir) dibuat dengan SVG/CSS di `theme.js` / `theme.css`.
-Musik bawaan: `assets/music/atenaproject.mp3`.
+Musik bawaan: `assets/music/default-wedding.mp3`.
 
 **Warna:** hijau daun `#2f4734` / `#4f6e49`, hijau teh `#7d9471`, sage `#a9b99a`, kertas krem `#f6f3ea`, emas pudar `#b4955a` / `#d8c08c`
 **Font:** Cormorant Garamond (judul), Allura (aksen tulisan tangan), Jost (teks & label)

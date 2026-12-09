@@ -2,7 +2,7 @@
   "nama": "Kebun Teh",
   "tagline": "Pernikahan di perbukitan kebun teh berkabut pagi",
   "demo": "demo-kebun-teh",
-  "musik": "/assets/music/atenaproject.mp3",
+  "musik": "/assets/music/default-wedding.mp3",
   "warna": {
     "bg": "#2f4734",
     "bg2": "#5d7a55",
