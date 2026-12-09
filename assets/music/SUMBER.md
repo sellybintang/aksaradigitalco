@@ -4,6 +4,7 @@
 |---|---|---|
 | `srie-wedding.mp3` | "Srie Wedding Invitation" (`src/Srie_Wedding_Invitation.mp3`), disediakan pemilik toko | Bebas royalti (menurut pemilik toko) |
 | `gending-manten.mp3` | Dibuat sendiri dengan `tools/make-music.js` | Orisinal, bebas dipakai |
+| `default-wedding.mp3` | "Default Wedding" (`src/default_wedding.mp3`), disediakan pemilik toko (9-12-2026). Musik default (`config.js` → `musikDefault`) | Dari pemilik toko |
 | `princess-draft.mp3` | "Princess Draft" (`D:/undangan digital/istana/Princess_draft_mp3.mp3`), disediakan pemilik toko, musik tema Taman Istana | Dari pemilik toko |
 
 Pengolahan `srie-wedding.mp3`:
@@ -17,6 +18,8 @@ ffmpeg -i src/Srie_Wedding_Invitation.mp3 -i src/Srie_Wedding_Invitation.mp3 -fi
 ```
 
 Simpan link sumber atau bukti lisensinya di sini kalau suatu saat ada klaim.
+
+Pengolahan `default-wedding.mp3`: volume diratakan `loudnorm=I=-16:TP=-1.5:LRA=11`, 128 kbps (asli 65 kbps), durasi 1:44.
 
 ## Musik video produk premium
 

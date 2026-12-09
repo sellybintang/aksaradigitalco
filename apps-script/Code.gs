@@ -88,7 +88,7 @@ const PILIHAN = {
   status: ['aktif', 'draft'],
   zona_waktu: ['WIB', 'WITA', 'WIT'],
   ya_tidak: ['ya', 'tidak'],
-  musik: ['srie-wedding', 'pasuruan-sidoarjo', 'undangan-digital', 'atenaproject', 'cipaa', 'wcc-lampung', 'rona-cinta', 'senarai-vite', 'princess-draft', 'gending-manten', 'rumah-baru'],
+  musik: ['srie-wedding', 'pasuruan-sidoarjo', 'undangan-digital', 'atenaproject', 'cipaa', 'wcc-lampung', 'rona-cinta', 'senarai-vite', 'princess-draft', 'gending-manten', 'rumah-baru', 'default-wedding'],
   judul_acara: ['Akad Nikah', 'Pemberkatan Nikah', 'Resepsi Pernikahan', 'Ngunduh Mantu', 'Tasyakuran Pernikahan', "Walimatul 'Ursy", 'Unduh Mantu',
     'Syukuran & Doa Bersama', 'Pengajian & Doa Bersama', 'Selamatan Rumah Baru', 'Ramah Tamah', 'Ramah Tamah & Makan Malam', 'Open House'],
   paket: ['Dengan Foto', 'Tanpa Foto', 'DEMO'],

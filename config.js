@@ -5,7 +5,7 @@ window.UNDANGAN_CONFIG = {
   brand: 'Aksara Digital Co',      // muncul kecil di footer & gambar katalog
   domain: 'aksaradigitalco.pages.dev', // contoh link di gambar katalog "nama tamu"
   timezone: 'Asia/Jakarta',     // untuk tombol "Simpan ke Kalender"
-  musikDefault: '/assets/music/undangan-digital.mp3',   // dipakai bila kolom musik kosong & tema tidak punya musik bawaan
+  musikDefault: '/assets/music/default-wedding.mp3',   // dipakai bila kolom musik kosong & tema tidak punya musik bawaan
   slideDetik: 3,                // mode slide otomatis: lama tiap halaman (detik); halaman panjang dapat tambahan
   defaultTheme: '01-boarding-pass',
 
