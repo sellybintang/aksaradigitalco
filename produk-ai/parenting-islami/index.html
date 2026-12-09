@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Teman Parenting Islami — Asisten AI untuk Ayah &amp; Bunda (0–12 Tahun)</title>
+<meta name="description" content="Asisten penyusun prompt AI untuk orang tua Muslim: panduan mendidik anak usia 0–12 tahun sesuai tahap tumbuh kembang dan nilai Islam.">
+<style>
+  :root{
+    --navy:#1f2a44; --navy2:#2c3a5c; --gold:#c9a96e; --gold2:#e6d3ac;
+    --sage:#5f7f6a; --sage2:#e7efe9;
+    --bg:#f8f5ef; --card:#fff; --ink:#1d2433; --muted:#6b7385; --line:#e7e1d4;
+    --ok:#2f7d5b; --warn:#a8641b; --r:14px;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.5}
+  button,input,select,textarea{font:inherit;color:inherit}
+  [hidden]{display:none!important}
+  header{background:var(--navy);color:#fff;padding:22px 20px 26px;position:relative;overflow:hidden}
+  header::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;box-shadow:inset -38px 18px 0 0 rgba(201,169,110,.22)}
+  .wrap{max-width:1180px;margin:0 auto;position:relative}
+  .brand{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold2)}
+  h1{font-family:Georgia,"Times New Roman",serif;font-weight:600;font-size:clamp(26px,4vw,36px);margin:10px 0 4px}
+  header p{margin:0;color:#cfd5e3;max-width:640px}
+  .bismillah{font-family:Georgia,serif;color:var(--gold);font-size:20px;margin-top:2px}
+  main{padding:20px}
+  .step{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin:22px 0 10px}
+  .panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px}
+  .panel h2{font-family:Georgia,serif;font-size:20px;margin:0 0 2px;font-weight:600}
+  .panel .sub{color:var(--muted);font-size:14px;margin:0 0 14px}
+  /* profil */
+  .kid{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+  .avatar{width:54px;height:54px;border-radius:50%;background:var(--sage2);color:var(--sage);display:grid;place-items:center;font-family:Georgia,serif;font-size:24px;font-weight:600;flex:none}
+  .kid-info{flex:1;min-width:180px}
+  .kid-info strong{font-size:18px;display:block}
+  .kid-info span{color:var(--muted);font-size:14px}
+  .badge{display:inline-block;background:var(--sage2);color:var(--sage);font-weight:700;font-size:12px;padding:3px 10px;border-radius:999px;margin-top:4px}
+  .kid-actions{display:flex;gap:8px;flex-wrap:wrap}
+  .field{margin-bottom:12px}
+  .field label,.field .lbl{display:block;font-size:13px;font-weight:600;margin-bottom:5px}
+  .field label i,.field .lbl i{color:#b2433b;font-style:normal}
+  .field input,.field select,.field textarea{width:100%;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fdfcf9}
+  .field textarea{min-height:84px;resize:vertical}
+  .field input:focus,.field select:focus,.field textarea:focus{outline:2px solid var(--gold2);border-color:var(--gold)}
+  .hint{font-size:12px;color:var(--muted);margin-top:4px}
+  .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  @media (max-width:560px){.grid2{grid-template-columns:1fr}}
+  .tags{display:flex;flex-wrap:wrap;gap:6px}
+  .tags label{display:inline-flex;align-items:center;gap:6px;border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:13px;cursor:pointer;background:#fff;font-weight:500;margin:0}
+  .tags input{display:none}
+  .tags label:has(input:checked){background:var(--sage);border-color:var(--sage);color:#fff}
+  /* tahap & topik */
+  .stages{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:thin}
+  .stage{flex:none;border:1px solid var(--line);background:#fff;border-radius:12px;padding:9px 14px;cursor:pointer;text-align:left;transition:.15s}
+  .stage b{display:block;font-size:14px}
+  .stage small{color:var(--muted);font-size:12px}
+  .stage:hover{border-color:var(--gold)}
+  .stage[aria-pressed="true"]{background:var(--navy);border-color:var(--navy);color:#fff}
+  .stage[aria-pressed="true"] small{color:#cfd5e3}
+  .stage .now{display:inline-block;font-size:10px;font-weight:800;letter-spacing:.06em;text-transform:uppercase;background:var(--gold);color:var(--navy);border-radius:999px;padding:1px 7px;margin-left:6px;vertical-align:2px}
+  .stage-note{background:var(--sage2);border-radius:var(--r);padding:12px 14px;margin:12px 0;font-size:14px;color:#33493b}
+  .stage-note b{color:#22372a}
+  .tasks{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}
+  .task{text-align:left;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:13px 14px;cursor:pointer;transition:.15s;display:flex;gap:10px}
+  .task:hover{border-color:var(--gold);transform:translateY(-1px)}
+  .task[aria-pressed="true"]{border-color:var(--navy);box-shadow:inset 0 0 0 1px var(--navy)}
+  .task .ic{font-size:22px;line-height:1}
+  .task strong{display:block;font-size:15px;margin-bottom:3px}
+  .task span{font-size:13px;color:var(--muted)}
+  .work{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+  @media (max-width:880px){.work{grid-template-columns:1fr}}
+  details.opt{border-top:1px dashed var(--line);margin-top:6px;padding-top:12px}
+  details.opt summary{cursor:pointer;font-weight:600;font-size:14px;color:var(--navy2);margin-bottom:10px}
+  .check{display:flex;gap:8px;align-items:flex-start;font-size:14px;margin:8px 0}
+  .check input{margin-top:4px}
+  .out{position:sticky;top:14px}
+  .status{font-size:13px;padding:8px 12px;border-radius:10px;margin-bottom:10px}
+  .status.warn{background:#fbf1e3;color:var(--warn)}
+  .status.ok{background:#e8f4ee;color:var(--ok)}
+  pre{white-space:pre-wrap;word-wrap:break-word;background:#fbfaf6;border:1px solid var(--line);border-radius:10px;padding:14px;margin:0;font-family:ui-monospace,"Cascadia Code",Consolas,monospace;font-size:13px;max-height:58vh;overflow:auto}
+  .actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+  .btn{border:1px solid var(--navy);background:var(--navy);color:#fff;border-radius:10px;padding:10px 14px;cursor:pointer;font-weight:600;font-size:14px}
+  .btn.ghost{background:#fff;color:var(--navy)}
+  .btn.sm{padding:7px 12px;font-size:13px}
+  .btn:hover{opacity:.9}
+  .meta{font-size:12px;color:var(--muted);margin-top:8px}
+  .tips{margin-top:14px;font-size:13px;color:var(--muted);background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px 14px}
+  .tips b{color:var(--ink)}
+  .toast{position:fixed;left:50%;bottom:22px;transform:translateX(-50%) translateY(20px);background:var(--navy);color:#fff;padding:10px 16px;border-radius:999px;font-size:14px;opacity:0;transition:.2s;pointer-events:none;z-index:9}
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+  .lock{max-width:480px;margin:6px auto 0}
+  .lock input{font-family:ui-monospace,Consolas,monospace;font-size:20px;letter-spacing:.08em;text-transform:uppercase;text-align:center}
+  .lock .btn{width:100%}
+  .lock .help{font-size:13px;color:var(--muted);margin-top:12px;text-align:center}
+  .access{text-align:center;font-size:12px;color:var(--muted);margin-top:18px}
+  .access button{background:none;border:0;color:var(--navy2);text-decoration:underline;cursor:pointer;font-size:12px;padding:0}
+  footer{text-align:center;color:var(--muted);font-size:12px;padding:26px 20px 34px;max-width:720px;margin:0 auto}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <div class="brand">Aksara Digital</div>
+    <h1>Teman Parenting Islami</h1>
+    <p>Asisten parenting Islami untuk Ayah &amp; Bunda. Isi profil si kecil sekali saja, pilih tantangan yang sedang dihadapi, lalu salin prompt yang sudah disesuaikan dengan usia dan karakter ananda ke ChatGPT, Gemini, atau Claude.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <!-- KODE AKSES -->
+  <section class="panel lock" id="lock" hidden>
+    <h2>Masukkan kode akses</h2>
+    <p class="sub">Kode akses dikirim admin Aksara Digital setelah pesanan dibayar. Satu kode berlaku untuk maksimal 2 HP.</p>
+    <form id="lockForm" autocomplete="off">
+      <div class="field"><label for="kode">Kode akses</label>
+        <input id="kode" placeholder="TPI-XXXX-XXXX" maxlength="13" autocapitalize="characters" spellcheck="false" required></div>
+      <div class="status warn" id="lockMsg" hidden></div>
+      <button class="btn" type="submit" id="lockBtn">Buka aplikasi</button>
+    </form>
+    <p class="help">Belum punya kode atau ada kendala? Hubungi admin toko tempat kakak membeli.</p>
+  </section>
+  <div class="status ok" id="loading" hidden style="max-width:480px;margin:6px auto 0;text-align:center">Memeriksa kode akses…</div>
+
+  <div id="unlocked" hidden>
+  <!-- PROFIL -->
+  <div class="step">1 · Profil ananda</div>
+
+  <section class="panel" id="kidCard" hidden>
+    <div class="kid">
+      <div class="avatar" id="kAv"></div>
+      <div class="kid-info">
+        <strong id="kName"></strong>
+        <span id="kAge"></span><br>
+        <span class="badge" id="kStage"></span>
+      </div>
+      <div class="kid-actions">
+        <select id="kSwitch" class="btn ghost sm" aria-label="Ganti anak"></select>
+        <button class="btn ghost sm" id="kEdit" type="button">Ubah profil</button>
+        <button class="btn ghost sm" id="kAdd" type="button">+ Tambah anak</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="panel" id="kidForm" hidden>
+    <h2 id="pfTitle">Kenalan dulu dengan ananda</h2>
+    <p class="sub">Data ini dipakai untuk menyesuaikan setiap prompt dan hanya tersimpan di perangkat Ayah/Bunda.</p>
+    <form id="pf" autocomplete="off">
+      <div class="grid2">
+        <div class="field"><label for="p_nama">Nama panggilan anak <i>*</i></label><input id="p_nama" required placeholder="mis. Hafidz"></div>
+        <div class="field"><label for="p_lahir">Tanggal lahir <i>*</i></label><input id="p_lahir" type="date" required></div>
+        <div class="field"><label for="p_jk">Jenis kelamin <i>*</i></label>
+          <select id="p_jk" required><option value="">— pilih —</option><option value="laki-laki">Laki-laki</option><option value="perempuan">Perempuan</option></select></div>
+        <div class="field"><label for="p_panggil">Anak memanggil Anda</label>
+          <select id="p_panggil"><option>Bunda</option><option>Ayah</option><option>Umi</option><option>Abi</option><option>Ibu</option><option>Bapak</option><option>Mama</option><option>Papa</option></select></div>
+      </div>
+      <div class="field"><span class="lbl">Karakter ananda (boleh lebih dari satu)</span>
+        <div class="tags" id="p_karakter"></div></div>
+      <div class="field"><label for="p_keluarga">Kondisi keluarga</label>
+        <input id="p_keluarga" placeholder="mis. anak pertama, punya adik bayi, Ayah & Bunda bekerja">
+        <div class="hint">Opsional, tapi membuat saran AI jauh lebih pas.</div></div>
+      <div class="actions">
+        <button class="btn" type="submit">Simpan profil</button>
+        <button class="btn ghost" type="button" id="pfCancel">Batal</button>
+        <button class="btn ghost" type="button" id="pfDel" hidden>Hapus profil ini</button>
+      </div>
+    </form>
+  </section>
+
+  <div id="app" hidden>
+    <!-- TAHAP & TOPIK -->
+    <div class="step">2 · Pilih tahap &amp; kebutuhan</div>
+    <div class="stages" id="stages"></div>
+    <div class="stage-note" id="stageNote"></div>
+    <div class="tasks" id="tasks"></div>
+
+    <div id="workArea" hidden>
+      <div class="step">3 · Lengkapi &amp; salin prompt</div>
+      <div class="work">
+        <section class="panel">
+          <h2 id="tTitle"></h2>
+          <p class="sub" id="tDesc"></p>
+          <form id="form" autocomplete="off"></form>
+          <details class="opt">
+            <summary>Pengaturan jawaban</summary>
+            <div class="grid2">
+              <div class="field"><label for="o_gaya">Gaya bahasa AI</label>
+                <select id="o_gaya"><option>hangat dan menenangkan</option><option>santai seperti sahabat</option><option>ringkas dan praktis</option><option>seperti ustadzah yang lembut</option></select></div>
+              <div class="field"><label for="o_panjang">Panjang jawaban</label>
+                <select id="o_panjang"><option value="sedang">Sedang</option><option value="singkat, langsung ke inti">Singkat</option><option value="detail dan lengkap">Detail</option></select></div>
+              <div class="field"><label for="o_bahasa">Bahasa jawaban</label>
+                <select id="o_bahasa"><option>Bahasa Indonesia</option><option>Bahasa Jawa halus</option><option>Bahasa Sunda</option><option>Bahasa Inggris</option></select></div>
+              <div class="field"><label for="o_catatan">Catatan tambahan</label>
+                <input id="o_catatan" placeholder="opsional"></div>
+            </div>
+            <label class="check"><input type="checkbox" id="o_dalil" checked> Sertakan dalil Al-Qur'an / hadits beserta sumbernya</label>
+            <label class="check"><input type="checkbox" id="o_tanya" checked> Minta AI bertanya dulu bila ada info penting yang kurang</label>
+          </details>
+        </section>
+
+        <section class="panel out">
+          <h2>Prompt untuk ananda</h2>
+          <p class="sub">Tersusun otomatis dari profil &amp; isian.</p>
+          <div class="status" id="status"></div>
+          <pre id="prompt"></pre>
+          <div class="actions">
+            <button class="btn" id="copy" type="button">Salin prompt</button>
+            <button class="btn ghost" data-open="https://chatgpt.com/" type="button">Salin &amp; buka ChatGPT</button>
+            <button class="btn ghost" data-open="https://gemini.google.com/app" type="button">Gemini</button>
+            <button class="btn ghost" data-open="https://claude.ai/new" type="button">Claude</button>
+          </div>
+          <div class="meta" id="meta"></div>
+          <div class="tips"><b>Tips:</b> setelah AI menjawab, lanjutkan dengan “buat lebih sederhana”, “beri contoh lain”, atau “buatkan jadwal 7 hari dari saran ini”. Periksa kembali dalil yang disebutkan, dan tanyakan kepada ustadz/ustadzah bila ragu.</div>
+        </section>
+      </div>
+    </div>
+  </div>
+  <div class="access">Kode akses: <span id="kodeAktif"></span> · <button type="button" id="keluar">keluar dari perangkat ini</button></div>
+  </div>
+</main>
+
+<footer>© Aksara Digital · Teman Parenting Islami. Prompt ini membantu menyusun pertanyaan ke AI dan tidak menggantikan nasihat dokter, psikolog, atau ustadz. Untuk kondisi darurat kesehatan, segera hubungi tenaga medis.</footer>
+<div class="toast" id="toast"></div>
+
+<script>
+const KARAKTER=['aktif','pemalu','sensitif/mudah menangis','keras kemauan','ceria','mudah bosan','penurut','perfeksionis','suka bertanya','mudah marah','penyayang','cepat cemas'];
+
+/* ===== Tahap usia (dalam bulan) ===== */
+const STAGES=[
+ {id:'bayi',name:'Bayi',range:'0–12 bulan',min:0,max:11,ico:'🍼',
+  note:'<b>Fase membangun rasa aman.</b> Kelekatan dengan orang tua, ASI, stimulasi, dan memperdengarkan kalimat-kalimat thayyibah menjadi pondasi utama.'},
+ {id:'batita',name:'Batita',range:'1–3 tahun',min:12,max:35,ico:'🧸',
+  note:'<b>Fase eksplorasi & kemandirian awal.</b> Anak mulai berkata "tidak", belajar bicara, dan meniru. Saatnya mengenalkan Allah lewat hal-hal sederhana dan keteladanan.'},
+ {id:'pra',name:'Prasekolah',range:'3–6 tahun',min:36,max:83,ico:'🎨',
+  note:'<b>Fase bermain sambil belajar.</b> Waktu emas menanamkan adab, hafalan pendek, dan mengenalkan shalat lewat permainan, tanpa paksaan.'},
+ {id:'sd',name:'Usia Tamyiz',range:'7–9 tahun',min:84,max:119,ico:'📖',
+  note:'<b>Fase mulai diperintah shalat.</b> Rasulullah ﷺ memerintahkan anak shalat sejak usia 7 tahun (HR. Abu Dawud). Bangun kebiasaan, tanggung jawab, dan kedekatan.'},
+ {id:'baligh',name:'Pra-Baligh',range:'10–12 tahun',min:120,max:9999,ico:'🌙',
+  note:'<b>Fase persiapan menjadi mukallaf.</b> Saatnya mempersiapkan baligh, memisahkan tempat tidur, menjaga pergaulan dan gawai, serta mempererat komunikasi sebelum remaja.'},
+ {id:'umum',name:'Semua Usia',range:'kapan saja',min:-1,max:-1,ico:'🤲',
+  note:'<b>Topik yang bisa dipakai di usia berapa pun.</b> Semua prompt otomatis menyesuaikan usia ananda saat ini.'}
+];
+
+/* Isi topik dikirim server setelah kode akses valid (apps-script/Topik.gs). */
+let TOPICS=null;
+/* URL Web App Google Apps Script (Deploy > Web app). Lihat apps-script/PANDUAN-PASANG.md */
+let API_URL='https://script.google.com/macros/s/AKfycbx9eKzo0c9TnSRq7D3FTk6iCf15kLuWCZq9QC2ksxt-SmEcsykrT0Lkcle5VtB4wOG2nA/exec';
+
+/* ===== Penyimpanan ===== */
+const $=s=>document.querySelector(s);
+const STORE='aksara-teman-parenting-islami';
+let db={kids:[],active:null,inputs:{}};
+try{db=Object.assign(db,JSON.parse(localStorage.getItem(STORE))||{})}catch(e){}
+const save=()=>{try{localStorage.setItem(STORE,JSON.stringify(db))}catch(e){}};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+let editing=null, viewStage=null, curTask=null;
+
+/* ===== Usia ===== */
+function months(lahir){
+  const b=new Date(lahir+'T00:00:00'), n=new Date();
+  let m=(n.getFullYear()-b.getFullYear())*12+(n.getMonth()-b.getMonth());
+  if(n.getDate()<b.getDate()) m--;
+  return Math.max(0,m);
+}
+function ageText(m){
+  const y=Math.floor(m/12), r=m%12;
+  if(y===0) return r===0?'baru lahir (di bawah 1 bulan)':`${r} bulan`;
+  return r?`${y} tahun ${r} bulan`:`${y} tahun`;
+}
+const stageOf=m=>STAGES.find(s=>s.min>=0&&m>=s.min&&m<=s.max);
+const kid=()=>db.kids.find(k=>k.id===db.active);
+
+/* ===== Profil ===== */
+$('#p_karakter').innerHTML=KARAKTER.map(k=>`<label><input type="checkbox" value="${esc(k)}">${esc(k)}</label>`).join('');
+$('#p_lahir').max=new Date().toISOString().slice(0,10);
+
+function showForm(k){
+  editing=k||null;
+  $('#pfTitle').textContent=k?`Ubah profil ${k.nama}`:(db.kids.length?'Tambah profil anak':'Kenalan dulu dengan ananda');
+  $('#p_nama').value=k?.nama||''; $('#p_lahir').value=k?.lahir||''; $('#p_jk').value=k?.jk||'';
+  $('#p_panggil').value=k?.panggil||'Bunda'; $('#p_keluarga').value=k?.keluarga||'';
+  document.querySelectorAll('#p_karakter input').forEach(i=>i.checked=!!k?.karakter?.includes(i.value));
+  $('#pfCancel').hidden=!db.kids.length; $('#pfDel').hidden=!k;
+  $('#kidForm').hidden=false; $('#kidCard').hidden=true; $('#app').hidden=true;
+  $('#p_nama').focus();
+}
+$('#pf').addEventListener('submit',e=>{
+  e.preventDefault();
+  const k=editing||{id:Date.now().toString(36)};
+  Object.assign(k,{nama:$('#p_nama').value.trim(),lahir:$('#p_lahir').value,jk:$('#p_jk').value,panggil:$('#p_panggil').value,
+    keluarga:$('#p_keluarga').value.trim(),karakter:[...document.querySelectorAll('#p_karakter input:checked')].map(i=>i.value)});
+  if(!editing) db.kids.push(k);
+  db.active=k.id; viewStage=null; save(); renderAll();
+  toast(`Profil ${k.nama} tersimpan.`);
+});
+$('#pfCancel').addEventListener('click',renderAll);
+$('#pfDel').addEventListener('click',()=>{
+  if(!editing||!confirm(`Hapus profil ${editing.nama}? Isian yang tersimpan untuk anak ini ikut terhapus.`))return;
+  db.kids=db.kids.filter(k=>k!==editing);
+  Object.keys(db.inputs).forEach(key=>{if(key.startsWith(editing.id+'/'))delete db.inputs[key]});
+  db.active=db.kids[0]?.id||null; save(); renderAll();
+});
+$('#kEdit').addEventListener('click',()=>showForm(kid()));
+$('#kAdd').addEventListener('click',()=>showForm(null));
+$('#kSwitch').addEventListener('change',e=>{db.active=e.target.value;viewStage=null;curTask=null;save();renderAll()});
+
+function renderAll(){
+  $('#kidForm').hidden=true;
+  const k=kid();
+  if(!k){showForm(null);return}
+  const m=months(k.lahir), st=stageOf(m);
+  $('#kAv').textContent=k.nama.charAt(0).toUpperCase();
+  $('#kName').textContent=k.nama;
+  $('#kAge').textContent=`${k.jk==='laki-laki'?'Laki-laki':'Perempuan'} · ${ageText(m)}`;
+  $('#kStage').textContent=`${st.ico} Tahap ${st.name} (${st.range})`;
+  $('#kSwitch').innerHTML=db.kids.map(x=>`<option value="${x.id}"${x.id===k.id?' selected':''}>${esc(x.nama)}</option>`).join('');
+  $('#kSwitch').hidden=db.kids.length<2;
+  $('#kidCard').hidden=false; $('#app').hidden=false;
+  if(!viewStage) viewStage=st.id;
+  renderStages(); renderTasks();
+  if(curTask) openTask(curTask.stage,curTask.t,false); else $('#workArea').hidden=true;
+}
+
+/* ===== Tahap & topik ===== */
+function renderStages(){
+  const now=stageOf(months(kid().lahir)).id;
+  $('#stages').innerHTML=STAGES.map(s=>`<button class="stage" type="button" data-s="${s.id}" aria-pressed="${s.id===viewStage}"><b>${s.ico} ${s.name}${s.id===now?'<span class="now">usia ananda</span>':''}</b><small>${s.range} · ${TOPICS[s.id].length} topik</small></button>`).join('');
+  const on=$('#stages [aria-pressed="true"]'), bar=$('#stages');
+  if(on) bar.scrollLeft=on.offsetLeft-bar.offsetLeft-(bar.clientWidth-on.offsetWidth)/2;
+  const s=STAGES.find(x=>x.id===viewStage);
+  $('#stageNote').innerHTML=s.note+(s.id!==now&&s.id!=='umum'?` <br><i>Catatan: tahap ini berbeda dari usia ${esc(kid().nama)} saat ini. Prompt tetap memakai usia sebenarnya.</i>`:'');
+}
+function renderTasks(){
+  $('#tasks').innerHTML=TOPICS[viewStage].map(t=>`<button class="task" type="button" data-t="${t.id}" aria-pressed="${curTask?.t===t}"><span class="ic">${t.ic}</span><div><strong>${esc(t.t)}</strong><span>${esc(t.d)}</span></div></button>`).join('');
+}
+$('#stages').addEventListener('click',e=>{const b=e.target.closest('[data-s]');if(!b)return;viewStage=b.dataset.s;renderStages();renderTasks()});
+$('#tasks').addEventListener('click',e=>{const b=e.target.closest('[data-t]');if(!b)return;openTask(viewStage,TOPICS[viewStage].find(t=>t.id===b.dataset.t),true)});
+
+function fieldHTML(f,val){
+  const id='f_'+f.k, req=f.r?' <i>*</i>':'';
+  let input;
+  if(f.type==='a') input=`<textarea id="${id}" placeholder="${esc(f.p)}">${esc(val)}</textarea>`;
+  else if(f.type==='s') input=`<select id="${id}"><option value="">— pilih —</option>${f.o.map(o=>`<option${o===val?' selected':''}>${esc(o)}</option>`).join('')}</select>`;
+  else input=`<input id="${id}" placeholder="${esc(f.p)}" value="${esc(val)}">`;
+  return `<div class="field"><label for="${id}">${esc(f.l)}${req}</label>${input}</div>`;
+}
+function openTask(stage,t,scroll){
+  curTask={stage,t};
+  const v=db.inputs[kid().id+'/'+t.id]||{};
+  $('#tTitle').textContent=t.ic+' '+t.t; $('#tDesc').textContent=t.d;
+  $('#form').innerHTML=t.f.map(f=>fieldHTML(f,v[f.k]||'')).join('');
+  $('#workArea').hidden=false; renderTasks(); build();
+  if(scroll) $('#workArea').scrollIntoView({behavior:'smooth',block:'start'});
+}
+
+/* ===== Penyusun prompt ===== */
+const fill=(s,v)=>s.replace(/\{(\w+)\}/g,(m,k)=>v[k]??'');
+const has=(s,v)=>(s.match(/\{(\w+)\}/g)||[]).every(m=>v[m.slice(1,-1)]);
+function build(){
+  if(!curTask) return;
+  const t=curTask.t, k=kid(), m=months(k.lahir);
+  const inp={}; t.f.forEach(f=>inp[f.k]=($('#f_'+f.k).value||'').trim());
+  db.inputs[k.id+'/'+t.id]=inp; save();
+  const v=Object.assign({},inp,{nama:k.nama,usia:ageText(m),jk:k.jk,panggil:k.panggil});
+
+  const about=[`- Nama panggilan: ${k.nama} (anak ${k.jk}), usia ${ageText(m)}.`];
+  if(k.karakter?.length) about.push(`- Karakter: ${k.karakter.join(', ')}.`);
+  if(k.keluarga) about.push(`- Kondisi keluarga: ${k.keluarga}.`);
+  about.push(`- Anak memanggil saya "${k.panggil}". Bila memberi contoh kalimat untuk diucapkan ke anak, gunakan panggilan ini.`);
+
+  const ctx=t.ctx.filter(l=>has(l,v)).map(l=>'- '+fill(l,v));
+  const task=[].concat(t.task).filter((l,i)=>i===0||has(l,v)).map(l=>fill(l,v)).join(' ');
+  const rules=t.rules.filter(l=>has(l,v)).map(l=>'- '+fill(l,v));
+  rules.push('- Padukan tuntunan Islam (Al-Qur\'an dan Sunnah) dengan ilmu tumbuh kembang anak yang terkini; pendekatan lembut dan penuh kasih sayang sebagaimana teladan Rasulullah ﷺ.');
+  if($('#o_dalil').checked) rules.push('- Bila menyebut ayat atau hadits, cantumkan sumbernya (nama surat & nomor ayat, atau perawi hadits). Gunakan hanya dalil yang shahih dan dikenal luas. Jangan mengarang dalil; bila ragu, katakan terus terang dan sarankan bertanya kepada ustadz/ustadzah.');
+  else rules.push('- Tidak perlu mencantumkan dalil panjang; cukup sebutkan nilai Islaminya secara singkat.');
+  rules.push(`- Jawab dalam ${$('#o_bahasa').value} dengan gaya ${$('#o_gaya').value}. Panjang jawaban: ${$('#o_panjang').value}.`);
+  const cat=$('#o_catatan').value.trim(); if(cat) rules.push('- '+cat);
+  if($('#o_tanya').checked) rules.push('- Jika ada informasi penting yang kurang, ajukan maksimal 3 pertanyaan singkat terlebih dahulu sebelum menjawab.');
+
+  const parts=['# PERAN','Kamu adalah '+t.role+'. Saya adalah orang tua Muslim yang ingin mendidik anak sesuai nilai-nilai Islam.','','# TENTANG ANAK',...about];
+  if(ctx.length) parts.push('','# SITUASI',...ctx);
+  parts.push('','# TUGAS',task,'','# ATURAN',...rules,'','# FORMAT JAWABAN',t.out);
+  const text=parts.join('\n');
+  $('#prompt').textContent=text;
+
+  const miss=t.f.filter(f=>f.r&&!inp[f.k]).map(f=>f.l);
+  const st=$('#status');
+  if(miss.length){st.className='status warn';st.textContent='Lengkapi dulu: '+miss.join(', ')+'.'}
+  else{st.className='status ok';st.textContent=`Prompt untuk ${k.nama} siap disalin.`}
+  $('#meta').textContent=`${text.split(/\s+/).length} kata · ${t.t}`;
+}
+$('#form').addEventListener('input',build);
+document.querySelectorAll('.opt select,.opt input').forEach(el=>el.addEventListener('input',build));
+
+/* ===== Salin ===== */
+function toast(msg){const e=$('#toast');e.textContent=msg;e.classList.add('show');clearTimeout(e._t);e._t=setTimeout(()=>e.classList.remove('show'),2200)}
+async function copy(){
+  const text=$('#prompt').textContent;
+  try{await navigator.clipboard.writeText(text)}
+  catch(e){const ta=document.createElement('textarea');ta.value=text;document.body.appendChild(ta);ta.select();document.execCommand('copy');ta.remove()}
+  toast('Prompt tersalin. Tempel di kolom chat AI.');
+}
+$('#copy').addEventListener('click',copy);
+document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',async()=>{await copy();window.open(b.dataset.open,'_blank','noopener')}));
+
+/* ===== Kode akses ===== */
+const DEV_KEY='aksara-teman-parenting-perangkat';
+function deviceId(){
+  let id=localStorage.getItem(DEV_KEY);
+  if(!id){id=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12));localStorage.setItem(DEV_KEY,id)}
+  return id;
+}
+function showLock(msg,kode){
+  $('#unlocked').hidden=true; $('#loading').hidden=true; $('#lock').hidden=false;
+  if(kode) $('#kode').value=kode;
+  $('#lockMsg').hidden=!msg; $('#lockMsg').textContent=msg||'';
+}
+async function cobaKode(kode,auto){
+  $('#lock').hidden=true; $('#loading').hidden=false;
+  try{
+    const url=API_URL+'?aksi=masuk&kode='+encodeURIComponent(kode)+'&perangkat='+encodeURIComponent(deviceId());
+    const res=await (await fetch(url)).json();
+    if(res.ok){
+      TOPICS=res.topik; db.kode=kode; save();
+      $('#loading').hidden=true; $('#unlocked').hidden=false; $('#kodeAktif').textContent=kode;
+      renderAll();
+      if(!auto) toast('Kode diterima. Selamat datang!');
+      return;
+    }
+    if(res.tolak&&auto){db.kode=null;save()}
+    showLock(res.pesan,kode);
+  }catch(e){
+    showLock('Gagal terhubung ke server. Periksa koneksi internet lalu coba lagi.',kode);
+  }
+}
+$('#kode').addEventListener('input',e=>{
+  const raw=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,'');
+  const body=raw.startsWith('TPI')?raw.slice(3):raw;
+  const parts=['TPI',body.slice(0,4),body.slice(4,8)].filter(Boolean);
+  e.target.value=raw?parts.join('-'):'';
+});
+$('#lockForm').addEventListener('submit',e=>{
+  e.preventDefault();
+  const k=$('#kode').value.trim().toUpperCase();
+  if(!/^TPI-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(k)){showLock('Kode terdiri dari 8 huruf/angka, contoh: TPI-AB12-CD34',k);return}
+  cobaKode(k,false);
+});
+$('#keluar').addEventListener('click',()=>{
+  if(!confirm('Keluar dari perangkat ini? Profil anak tetap tersimpan. Untuk masuk lagi, kode akses perlu dimasukkan ulang.'))return;
+  db.kode=null; save(); TOPICS=null; curTask=null; showLock('');
+});
+
+if(!API_URL) showLock('Aplikasi belum terhubung ke server kode akses.');
+else if(db.kode) cobaKode(db.kode,true);
+else showLock('');
+</script>
+</body>
+</html>
