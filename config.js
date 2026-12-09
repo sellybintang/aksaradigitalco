@@ -31,6 +31,9 @@ window.UNDANGAN_CONFIG = {
     AD016: '28-kunci-rumah',         // Syukuran Rumah Baru, ceria retro & kunci
     AD017: '29-griya-anyar',         // Syukuran Rumah Baru, nuansa Jawa joglo & batik
     AD018: '30-cetak-biru',          // Syukuran Rumah Baru, gaya gambar arsitek / cetak biru
+    AD019: '31-kebun-teh',           // Pernikahan, perkebunan teh berkabut
+    AD020: '32-pesisir-senja',       // Pernikahan, pantai saat senja
+    AD021: '33-surat-kerajaan',      // Pernikahan, amplop & segel lilin kerajaan
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)

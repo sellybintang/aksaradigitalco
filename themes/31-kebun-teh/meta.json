@@ -1,0 +1,38 @@
+{
+  "nama": "Kebun Teh",
+  "tagline": "Pernikahan di perbukitan kebun teh berkabut pagi",
+  "demo": "demo-kebun-teh",
+  "musik": "/assets/music/atenaproject.mp3",
+  "warna": {
+    "bg": "#2f4734",
+    "bg2": "#5d7a55",
+    "kertas": "#f6f3ea",
+    "aksen": "#d1b67c",
+    "teks": "#f6f3ea",
+    "teksRedup": "rgba(246,243,234,.74)"
+  },
+  "font": {
+    "judul": "'Cormorant Garamond', Georgia, serif",
+    "label": "'Jost', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Allura&family=Jost:wght@400;500;600&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "hero", "gallery", "story", "gift"],
+    "tampilan": [
+      ["hero", "Pembuka"],
+      ["couple", "Mempelai"],
+      ["events", "Acara"],
+      ["gallery", "Galeri"]
+    ],
+    "fitur": ["countdown", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 9000
+  },
+  "katalog": {
+    "judul": "Undangan Pernikahan Digital Website Tema Kebun Teh Botanical Sage Green Elegan Nama Tamu RSVP Musik Maps Amplop",
+    "pembuka": "Bernuansa perbukitan kebun teh di pagi berkabut: di sampul kabut perlahan tersibak, bukit-bukit teras muncul lapis demi lapis, lalu nama kedua mempelai. Hijau sage yang tenang, kertas krem & aksen emas pudar, setiap tamu disapa dengan namanya sendiri.",
+    "catatan": "foto boleh tidak dikirim: bingkai lengkung akan berisi lukisan bukit kebun teh dengan inisial mempelai."
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "nama": "Surat Kerajaan",
+  "tagline": "Amplop bersegel lilin, pita vellum & surat bermahkota emas",
+  "demo": "demo-surat-kerajaan",
+  "musik": "/assets/music/princess-draft.mp3",
+  "warna": {
+    "bg": "#16244b",
+    "bg2": "#0e1834",
+    "kertas": "#f7f0e1",
+    "aksen": "#c9a55a",
+    "teks": "#f7f0e1",
+    "teksRedup": "rgba(247,240,225,.75)"
+  },
+  "font": {
+    "judul": "'Pinyon Script', 'Cormorant Garamond', cursive",
+    "serif": "'Cormorant Garamond', serif",
+    "label": "'Cinzel', serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Cinzel+Decorative:wght@700&family=Pinyon+Script&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,400&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "hero",
+      "couple",
+      "countdown",
+      "events",
+      "story",
+      "gallery",
+      "gift",
+      "rsvp"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Amplop Bersegel"
+      ],
+      [
+        "hero",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Mempelai"
+      ],
+      [
+        "events",
+        "Acara"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "judul": "Undangan Digital Pernikahan Elegan Mewah Royal Amplop Segel Lilin Website Nama Tamu RSVP Amplop Digital",
+    "pembuka": "Bernuansa surat kerajaan: di sampul, amplop gading tersegel lilin berinisial mempelai dengan nama tamu tertulis di pita vellum. Saat diketuk \"Buka Surat\", segel retak, tutup amplop terbuka dan surat undangan meluncur keluar. Isinya berupa lembar-lembar surat bertepi sobek dengan bingkai emas dan monogram bermahkota.",
+    "catatan": "foto boleh tidak dikirim, undangan tetap cantik dengan monogram inisial mempelai seperti pada gambar."
+  },
+  "video": {
+    "sampul": 4200
+  }
+}

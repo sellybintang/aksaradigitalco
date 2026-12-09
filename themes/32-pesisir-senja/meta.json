@@ -1,0 +1,142 @@
+{
+  "nama": "Pesisir Senja",
+  "tagline": "Pernikahan di tepi pantai saat matahari terbenam: ombak, kelapa & langit jingga",
+  "demo": "demo-pesisir-senja",
+  "musik": "/assets/music/senarai-vite.mp3",
+  "warna": {
+    "bg": "#3b2f58",
+    "bg2": "#e7a6ae",
+    "kertas": "#fff6ec",
+    "aksen": "#f4a77e",
+    "teks": "#fff3e8",
+    "teksRedup": "rgba(255,243,232,.75)"
+  },
+  "font": {
+    "judul": "'Great Vibes', 'Cormorant Garamond', cursive",
+    "serif": "'Cormorant Garamond', serif",
+    "label": "'Jost', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&family=Jost:wght@400;500;600&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "hero",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "gallery",
+      "rsvp",
+      "gift"
+    ],
+    "tampilan": [
+      [
+        "hero",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Mempelai"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "gallery",
+        "Galeri"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "countdown"
+    ]
+  },
+  "video": {
+    "sampul": 6000
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Sampul animasi matahari terbenam & ombak bergulung",
+      "Hitung mundur hari bahagia",
+      "Detail akad & resepsi + Google Maps & simpan ke kalender",
+      "Kisah cinta & galeri foto bingkai lengkung",
+      "RSVP & buku ucapan",
+      "Amplop digital: salin rekening sekali ketuk",
+      "Musik latar"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "RSVP",
+      "Amplop Digital",
+      "Galeri",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Ucapan",
+      "Amplop Digital",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama mempelai, jadwal acara, foto & rekening lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu pilihan mempelai, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk keluarga, sahabat & rekan, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama kedua mempelai"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & ucapan tamu kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Pernikahan Tema Pantai Senja Sunset Beach Wedding Elegan Website Nama Tamu RSVP Amplop Digital",
+    "pembuka": "Romantis bernuansa pantai saat senja: di sampul matahari perlahan turun ke cakrawala, ombak bergulung masuk, lalu nama kedua mempelai muncul. Halaman berganti warna dari senja jingga ke malam berbintang, dengan bingkai foto lengkung dan kartu bening yang elegan.",
+    "catatan": "foto boleh tidak dikirim, undangan tetap cantik dengan ilustrasi senja di pantai. Zona waktu WIB/WITA/WIT tampil otomatis sesuai lokasi acara."
+  }
+}

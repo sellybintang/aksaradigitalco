@@ -171,7 +171,7 @@ small { display: block; font-family: var(--f-label); font-size: 17px; letter-spa
 .u-seal { position: absolute; z-index: 4; left: 860px; top: 92px; width: 132px; height: 132px; border-radius: 50%; display: grid; place-content: center; text-align: center; background: var(--aksen); color: var(--bg); transform: rotate(12deg);
   box-shadow: 0 14px 30px rgba(0,0,0,.4), inset 0 0 0 5px var(--aksen), inset 0 0 0 7px rgba(0,0,0,.22); }
 .u-seal span { font-family: var(--f-label); font-size: 19px; font-weight: 600; letter-spacing: .14em; }
-.u-seal b { font-family: var(--f-judul); font-size: 20px; font-style: italic; font-weight: 500; }
+.u-seal b { font-family: var(--f-seal, var(--f-judul)); font-size: 20px; font-style: italic; font-weight: 500; }
 .u-bar .pills { gap: 9px; flex-wrap: nowrap; }
 .u-bar .pills span { font-size: 16px; padding: 9px 14px; }
 .u-kiri { top: 0; bottom: 104px; display: flex; flex-direction: column; justify-content: center; }

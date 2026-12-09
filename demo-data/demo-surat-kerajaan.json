@@ -1,0 +1,54 @@
+{
+  "slug": "demo-surat-kerajaan",
+  "template": "33-surat-kerajaan",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "pria_nama": "Bagaskara Adiwangsa, S.H., M.Kn.",
+  "pria_panggilan": "Bagas",
+  "pria_ortu": "Bapak Ir. Haryo Adiwangsa & Ibu Retno Kusumawardani",
+  "pria_ig": "bagaskara.contoh",
+  "pria_foto": "/demo-data/img-private/ap-pria.jpg",
+  "wanita_nama": "Kinanti Ayu Prameswari, S.Psi.",
+  "wanita_panggilan": "Kinanti",
+  "wanita_ortu": "Bapak Dr. Satrio Wibisono & Ibu Ratih Pramesti",
+  "wanita_ig": "kinanti.contoh",
+  "wanita_foto": "/demo-data/img-private/ap-wanita.jpg",
+  "akad_judul": "Akad Nikah",
+  "akad_mulai": "2027-09-18 08:00",
+  "akad_selesai": "2027-09-18 10:00",
+  "akad_tempat": "Masjid Agung Al-Mubarak",
+  "akad_alamat": "Jl. Pangeran Wiranata No. 12, Kotabaru, Yogyakarta",
+  "resepsi_judul": "Resepsi",
+  "resepsi_mulai": "2027-09-18 11:00",
+  "resepsi_selesai": "2027-09-18 14:00",
+  "resepsi_tempat": "Balairung Kencana Heritage Ballroom",
+  "resepsi_alamat": "Jl. Sultan Mangkurat No. 88, Kraton, Yogyakarta",
+  "zona_waktu": "WIB",
+  "kutipan": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu merasa tenteram kepadanya, dan dijadikan-Nya di antaramu rasa kasih dan sayang.",
+  "kutipan_sumber": "QS. Ar-Rum: 21",
+  "cerita": "2019|Surat Pertama|Kami berkenalan lewat sepucuk surat ucapan di acara kampus. Tulisan tangan yang rapi itu menjadi awal percakapan panjang.\n2022|Saling Menjaga|Jarak dua kota tidak memutus kabar. Kami belajar sabar, setia, dan saling mendoakan dari jauh.\n2026|Lamaran|Di hadapan kedua keluarga besar, Bagas memohon restu untuk meminang Kinanti, dan restu itu pun diberikan.\n2027|Ikatan Suci|Dengan izin Allah, kami menyatukan dua keluarga dan memulai babak baru sebagai suami dan istri.",
+  "foto_sampul": "/demo-data/img-private/ap-3.jpg",
+  "foto_berdua": "/demo-data/img-private/ap-3.jpg",
+  "galeri": "/demo-data/img-private/ap-2.jpg, /demo-data/img-private/ap-1.jpg, /demo-data/img-private/ap-3.jpg, /demo-data/img-private/ap-wanita.jpg, /demo-data/img-private/ap-pria.jpg",
+  "kredit_foto": "@ai_prewedding",
+  "musik": "/assets/music/princess-draft.mp3",
+  "rekening": "BCA|7812345690|Bagaskara Adiwangsa\nMandiri|1370098765432|Kinanti Ayu Prameswari",
+  "alamat_kado": "Jl. Pangeran Wiranata No. 12, Kotabaru, Yogyakarta 55224",
+  "_ucapan": [
+    {
+      "nama": "Raden Ayu Sekar",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat menempuh hidup baru, Bagas & Kinanti. Semoga menjadi keluarga yang sakinah, mawaddah, warahmah."
+    },
+    {
+      "nama": "Mas Pandu & Keluarga",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Turut berbahagia! Semoga langgeng sampai kakek nenek dan selalu dilimpahi keberkahan."
+    },
+    {
+      "nama": "Tante Wulan",
+      "kehadiran": "Tidak Hadir",
+      "ucapan": "Mohon maaf belum bisa hadir. Doa terbaik dari jauh untuk kalian berdua."
+    }
+  ]
+}

@@ -284,6 +284,7 @@
     Object.entries(meta.warna).forEach(([k, v]) => st.setProperty('--' + k, v));
     st.setProperty('--f-judul', meta.font.judul);
     st.setProperty('--f-label', meta.font.label);
+    if (meta.font.serif) st.setProperty('--f-seal', meta.font.serif);   // judul berupa huruf sambung → stiker pakai serif
     loadFont(meta.font.url);
     stage.className = 'l-' + layout + (meta.terang ? ' is-light' : '');
     const L = perTema(meta, pick);
