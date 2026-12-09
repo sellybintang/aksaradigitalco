@@ -4,7 +4,7 @@ Dipakai di langkah 3 "Kirim data" (lihat gambar Cara Order): setelah pesanan mas
 mengirim pesan di bawah lewat chat Shopee. Pesan dipecah jadi 3 bagian supaya tidak
 terpotong dan pembeli tidak kewalahan. Salin blok teks apa adanya.
 
-Kalau pembeli membalas, pindahkan jawabannya ke sheet "Klien" — pemetaan kolom ada di
+Kalau pembeli membalas, pindahkan jawabannya ke tab topiknya (Klien = pernikahan, Syukuran, Aqiqah) — pemetaan kolom tab Klien ada di
 bagian paling bawah.
 
 ---
@@ -189,7 +189,7 @@ Undangan aktif sampai: [tanggal]
 | Jawaban pembeli | Kolom sheet | Cara isi |
 |---|---|---|
 | No. pesanan Shopee, username | `_no_pesanan`, `_kontak` | Isi sendiri dari Shopee |
-| Tema / variasi, versi paket | `template`, `_paket` | Pilih dari dropdown: kode variasi Shopee, mis. `AD004 · Japandi` / `AD018 · Syukuran · Cetak Biru` |
+| Tema / variasi, versi paket | `template`, `_paket` | Pilih dari dropdown: kode variasi Shopee, mis. `AD004 · Japandi` (tab Syukuran & Aqiqah: lihat `docs/kolom-sheets.md`) |
 | Link undangan | `slug` | Huruf kecil, pakai `-`, tanpa spasi |
 | — | `status`, `aktif_sampai` | `draft` dulu; aktif 1 tahun sejak link dikirim |
 | Nama lengkap + gelar | `pria_nama`, `wanita_nama` | |

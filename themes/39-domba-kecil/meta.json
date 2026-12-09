@@ -1,0 +1,145 @@
+{
+  "nama": "Domba Kecil",
+  "tagline": "Undangan aqiqah ceria ala buku cerita: domba lucu di bukit hijau & gerbang pagar kayu yang terbuka",
+  "demo": "demo-domba-kecil",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Aqiqah",
+  "menu": {
+    "Mempelai": "Si Kecil",
+    "Ucapan": "Doa"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fffaf0",
+    "bg2": "#cfe8b8",
+    "kertas": "#fffaf0",
+    "aksen": "#4f9a3a",
+    "teks": "#4a3424",
+    "teksRedup": "#6e5442"
+  },
+  "font": {
+    "judul": "'Fredoka', 'Nunito', sans-serif",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "wishes",
+      "gift"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Si Kecil"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "rsvp",
+        "RSVP & Doa"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Data kelahiran & arti nama si kecil",
+      "Hitung mundur hari aqiqah",
+      "RSVP & doa dari tamu",
+      "Detail acara + Denah Lokasi (Google Maps)",
+      "Daftar sajian aqiqah",
+      "Amplop / kado digital (opsional)",
+      "Musik latar"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Data Kelahiran",
+      "RSVP",
+      "Doa Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Doa Tamu",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama si kecil, data kelahiran, nama orang tua, jadwal & alamat acara lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu atau shalawat pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si kecil & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan aqiqah siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk keluarga, tetangga & sahabat, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si kecil"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim, jadi kenang-kenangan"
+      ],
+      [
+        "Rekap RSVP & Doa",
+        "Daftar kehadiran & doa tamu untuk si kecil kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan aqiqah siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Aqiqah Tasyakuran Kelahiran Bayi Lucu Domba Website Nama Tamu RSVP Maps",
+    "pembuka": "Ceria & menggemaskan: seekor domba kecil melompat membuka gerbang pagar kayu, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto bayi boleh tidak dikirim, undangan tetap cantik dengan ilustrasi domba & matahari seperti pada gambar."
+  }
+}

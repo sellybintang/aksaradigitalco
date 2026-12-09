@@ -1,0 +1,146 @@
+{
+  "nama": "Taman Mungil",
+  "tagline": "Undangan aqiqah taman cat air pastel: karangan bunga yang mekar & kupu-kupu yang beterbangan",
+  "demo": "demo-taman-mungil",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Aqiqah",
+  "menu": {
+    "Mempelai": "Si Kecil",
+    "Ucapan": "Doa",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fffaf4",
+    "bg2": "#f6d4d4",
+    "kertas": "#ffffff",
+    "aksen": "#a9566a",
+    "teks": "#573d48",
+    "teksRedup": "#765c66"
+  },
+  "font": {
+    "judul": "'Fraunces', Georgia, serif",
+    "label": "'Quicksand', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Amiri&family=Dancing+Script:wght@500;600&family=Fraunces:ital,opsz,wght,SOFT@0,9..144,400..600,100;1,9..144,400..600,100&family=Quicksand:wght@400;500;600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Si Kecil"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "story",
+        "Cerita Si Kecil"
+      ]
+    ],
+    "fitur": [
+      "couple",
+      "cover",
+      "events"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Data kelahiran & arti nama si kecil",
+      "Hitung mundur hari aqiqah",
+      "RSVP & doa dari tamu",
+      "Detail acara + Denah Lokasi (Google Maps)",
+      "Menu jamuan aqiqah & cerita si kecil (opsional)",
+      "Amplop / kado digital (opsional)",
+      "Musik latar"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Arti Nama",
+      "RSVP",
+      "Doa Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Doa",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama si kecil, data kelahiran, nama orang tua, jadwal & alamat acara lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu/sholawat pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si kecil & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan aqiqah siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk keluarga, tetangga & sahabat, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si kecil"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim, jadi kenang-kenangan"
+      ],
+      [
+        "Rekap RSVP & Doa",
+        "Daftar kehadiran & doa tamu untuk si kecil kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan aqiqah siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Aqiqah Tasyakuran Kelahiran Bayi Bunga Pastel Website Nama Tamu RSVP Maps",
+    "pembuka": "Manis & lembut: tamu disambut karangan bunga cat air yang mekar dan kupu-kupu yang beterbangan, lalu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto si kecil boleh tidak dikirim, undangan tetap cantik dengan ilustrasi bayi & bunga seperti pada gambar."
+  }
+}

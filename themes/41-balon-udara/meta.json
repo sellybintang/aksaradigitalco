@@ -1,0 +1,145 @@
+{
+  "nama": "Balon Udara",
+  "tagline": "Undangan aqiqah ceria: langit biru, awan putih & balon udara yang membawa nama si kecil",
+  "demo": "demo-balon-udara",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Aqiqah",
+  "menu": {
+    "Mempelai": "Si Kecil",
+    "Ucapan": "Doa"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#21426a",
+    "bg2": "#3577b8",
+    "kertas": "#eaf6fd",
+    "aksen": "#f2b63c",
+    "teks": "#ffffff",
+    "teksRedup": "rgba(255,255,255,.75)"
+  },
+  "font": {
+    "judul": "'Baloo 2', 'Nunito', sans-serif",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "wishes",
+      "gift"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Si Kecil"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "rsvp",
+        "RSVP & Doa"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Data kelahiran & arti nama si kecil",
+      "Hitung mundur hari aqiqah",
+      "RSVP & titipan doa dari tamu",
+      "Detail acara + Denah Lokasi (Google Maps)",
+      "Menu jamuan aqiqah (opsional)",
+      "Amplop / kado digital (opsional)",
+      "Musik latar"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Arti Nama",
+      "RSVP",
+      "Doa Tamu",
+      "Maps",
+      "Musik"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Doa",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama si kecil, data kelahiran, nama orang tua, jadwal & alamat acara lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu atau shalawat pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si kecil & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan aqiqah siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk kerabat, tetangga & sahabat, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si kecil"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Doa",
+        "Daftar kehadiran & titipan doa tamu untuk si kecil kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan aqiqah siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Aqiqah Balon Udara Tasyakuran Kelahiran Bayi Website Nama Tamu RSVP Maps",
+    "pembuka": "Ceria & bersih: balon udara membawa nama si kecil terbang di langit biru, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto bayi boleh tidak dikirim, undangan tetap cantik dengan ilustrasi balon udara seperti pada gambar."
+  }
+}

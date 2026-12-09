@@ -1,0 +1,52 @@
+{
+  "slug": "demo-taman-mungil",
+  "template": "38-taman-mungil",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Arsyila Kirana Putri",
+  "anak_panggilan": "Syila",
+  "anak_lahir": "2027-01-10 04:30",
+  "anak_keterangan": "Putri pertama · 3,2 kg · 49 cm",
+  "anak_arti": "Anak perempuan yang lembut hatinya dan bersinar laksana cahaya, membawa kebahagiaan bagi keluarga.",
+  "anak_foto": "",
+  "pria_nama": "Fajar Ramadhan",
+  "pria_panggilan": "Fajar",
+  "wanita_nama": "Salma Nurhaliza",
+  "wanita_panggilan": "Salma",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Tasyakuran Aqiqah",
+  "akad_mulai": "2027-02-14 09:00",
+  "akad_selesai": "2027-02-14 11:00",
+  "akad_tempat": "Kediaman Bp. Fajar Ramadhan",
+  "akad_alamat": "Jl. Melati Indah No. 8, Perumahan Taman Sari, Sleman, Yogyakarta",
+  "resepsi_judul": "Ramah Tamah & Makan Siang",
+  "resepsi_mulai": "2027-02-14 11:30",
+  "resepsi_selesai": "2027-02-14 14:00",
+  "resepsi_tempat": "Kediaman Bp. Fajar Ramadhan",
+  "resepsi_alamat": "Jl. Melati Indah No. 8, Perumahan Taman Sari, Sleman, Yogyakarta",
+  "kutipan": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan sebagai penyenang hati kami, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+  "kutipan_sumber": "QS. Al-Furqan: 74",
+  "cerita": "Mei 2026|Kabar Gembira|Dua garis kecil membuat kami menangis bahagia. Sejak hari itu, doa kami selalu menyebut namamu.\nJan 2027|Hari yang Dinanti|Ahad dini hari, tangis pertamamu memenuhi ruangan. Alhamdulillah, Syila lahir sehat dan sempurna.\nFeb 2027|Syukur Bersama|Kami ingin berbagi kebahagiaan ini bersama keluarga, tetangga & sahabat lewat tasyakuran aqiqah.",
+  "jamuan": "Gulai Kambing|Sate Kambing|Nasi Kebuli|Acar Kuning|Puding Susu|Es Buah Segar",
+  "rekening": "BSI|7123456789|Fajar Ramadhan",
+  "alamat_kado": "",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Eyang Uti Sri",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat datang cucu Eyang yang cantik. Semoga tumbuh menjadi anak yang sholehah, sehat dan berbakti."
+    },
+    {
+      "nama": "Tante Rina & Om Bayu",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallahu laka fil mauhub laka. Semoga Syila jadi penyejuk hati ayah & bunda."
+    },
+    {
+      "nama": "Dewi (teman kantor)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat ya Salma & Fajar! Semoga dedek Syila sehat selalu dan jadi kebanggaan keluarga."
+    }
+  ]
+}

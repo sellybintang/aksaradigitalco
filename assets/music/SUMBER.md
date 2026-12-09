@@ -47,3 +47,8 @@ Tambahan:
   - `rona-cinta.mp3` ← `premium/7/Rona_Cinta_WCC_Bogor_mp3.mp3` (AD007 Celestial)
   - `senarai-vite.mp3` ← `jawa/hijau/senarai_vite_mp3.mp3` (AD009 Prambanan)
   - `rumah-baru.mp3` ← `Downloads/Desain_Rumah_24_mp3.mp3` (asli di `src/Desain_Rumah_24.mp3`, AD013 Rumah Baru), disediakan pemilik toko. Diratakan loudnorm I=-16 LUFS.
+
+## `aqiqah.mp3`
+
+Musik bawaan tema Aqiqah & Kelahiran (AD025–AD030): "Default Aqiqah" (`src/default_aqiqah.mp3`), disediakan pemilik toko (9-12-2026).
+Pengolahan: volume diratakan `loudnorm=I=-16:TP=-1.5:LRA=11`, 128 kbps, durasi 38 detik (diputar berulang).

@@ -22,7 +22,7 @@ Waktu: ±15 menit, cukup sekali. Setelah ini, setiap order baru cukup **tambah 1
 3. Muncul peringatan *"Google hasn't verified this app"* → klik **Advanced / Lanjutan** →
    **Go to … (unsafe) / Buka … (tidak aman)** → **Allow / Izinkan**.
    Ini normal untuk skrip buatan sendiri; skrip ini hanya membaca & menulis di file Sheets Anda.
-4. Kembali ke tab Google Sheets: sekarang ada tab **Klien** (lengkap dengan 1 baris contoh `raka-nadia`) dan tab **Ucapan**.
+4. Kembali ke tab Google Sheets: sekarang ada tab **Klien** (Pernikahan), **Syukuran**, **Aqiqah** (masing-masing dengan 1 baris contoh), tab **Ucapan**, dan tab **Pilihan**.
 
 ## Langkah 4 — Deploy sebagai Web App
 
@@ -67,9 +67,9 @@ Coba kirim ucapan → muncul baris baru di tab **Ucapan**.
 ## Alur order sehari-hari
 
 1. Pembeli bayar di Shopee → minta data lewat chat / form.
-2. Di tab **Klien**, tambah 1 baris:
-   - `slug` → alamat undangan, huruf kecil pakai tanda `-` (mis. `dimas-laras`)
-   - `template` → nama folder tema (mis. `18-arabesque`)
+2. Di tab **sesuai topik pesanan** (Klien = pernikahan, Syukuran, Aqiqah), tambah 1 baris:
+   - `slug` → alamat undangan, huruf kecil pakai tanda `-` (mis. `dimas-laras`), unik di semua tab
+   - `template` → pilih tema dari dropdown (hanya tema topik itu)
    - `status` → isi **`draft`** dulu
    - `aktif_sampai` → tanggal berakhir sesuai paket (mis. `2027-05-14`)
    - isi kolom lainnya (lihat `docs/kolom-sheets.md`)
@@ -97,10 +97,11 @@ Lakukan setiap kali ada tema/kode SKU baru (mis. AD013–AD018 Syukuran Rumah Ba
 1. Google Sheets → **Ekstensi → Apps Script**. Hapus isi `Code.gs`, tempel isi terbaru `apps-script/Code.gs`, **Simpan**.
 2. Pilih fungsi **`imporDemo`** → **▶ Jalankan**. Hasilnya:
    - dropdown kolom `template` berisi kode baru (mis. `AD018 · Syukuran · Cetak Biru`), musik & judul acara baru ikut;
-   - baris demo `ad013` … dst. ditambahkan (baris yang sudah ada tidak ditimpa);
+   - baris demo `ad013` … dst. ditambahkan ke tab topiknya (baris yang sudah ada tidak ditimpa);
+   - sekali saja setelah pembaruan per topik (Desember 2026): jalankan juga **`pindahkanKeTabTopik`** untuk memindah baris syukuran lama dari tab Klien ke tab Syukuran;
    - catatan di judul kolom diperbarui (arahkan kursor ke judul kolom untuk membaca arti kolom).
 3. **Tidak perlu deploy ulang** Web App — kecuali bagian `doGet`/`doPost` berubah. Kalau ragu:
    **Terapkan → Kelola deployment → ✏ Edit → Versi: Versi baru → Terapkan** (URL `/exec` tetap sama).
 
-Arti kolom untuk undangan syukuran (pria = Bapak, wanita = Ibu, akad = acara utama, …): `docs/kolom-sheets.md`.
+Kolom tiap tab topik (Klien, Syukuran, Aqiqah): `docs/kolom-sheets.md`.
 Pesan permintaan data ke pembeli (pernikahan & syukuran): `docs/template-data-pembeli.md`.

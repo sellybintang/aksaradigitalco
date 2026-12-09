@@ -2,234 +2,317 @@
  * Penghubung Google Sheets ↔ website undangan.
  * Panduan lengkap: docs/panduan-google-sheets.md
  *
- * Sheet "Klien"  : baris 1 = nama kolom, 1 baris = 1 klien. Dibuat otomatis oleh siapkanSheet().
- * Sheet "Ucapan" : waktu | slug | nama | kehadiran | jumlah | ucapan  (diisi otomatis dari RSVP)
+ * Satu tab data per TOPIK (jenis acara), kolomnya memakai nama sesuai topik:
+ *   "Klien"    : Pernikahan        (pria_* / wanita_* / akad_* / resepsi_* …)
+ *   "Syukuran" : Syukuran Rumah Baru (bapak_* / ibu_* / acara1_* / acara2_* / foto_rumah …)
+ *   "Aqiqah"   : Aqiqah & Kelahiran (anak_* / ayah_* / ibu_* / acara1_* / acara2_* / foto_bayi …)
+ * Website tetap menerima format yang sama: tiap tab diterjemahkan lewat TOPIK[..].peta.
+ * Sheet "Ucapan" : waktu | slug | nama | kehadiran | jumlah | ucapan  (diisi otomatis dari RSVP, semua topik)
  *
+ * Topik baru: tambahkan satu entri di TOPIK + tema-temanya di TEMA, lalu jalankan siapkanSheet().
  * Kolom yang namanya diawali "_" (mis. _no_pesanan, _kontak) TIDAK PERNAH dikirim ke website.
- * Pakai untuk catatan admin yang bersifat pribadi.
+ * Slug (alamat link) harus unik di SEMUA tab.
  */
 const SHEET_KLIEN = 'Klien';
 const SHEET_UCAPAN = 'Ucapan';
+const SHEET_PILIHAN = 'Pilihan';
 const MAX_UCAPAN = 150;
+const ADMIN = ['_no_pesanan', '_kontak', '_paket', '_catatan'];
 
-const KOLOM = [
-  'slug', 'template', 'status', 'aktif_sampai',
-  'pria_nama', 'pria_panggilan', 'pria_ortu', 'pria_foto', 'pria_ig',
-  'wanita_nama', 'wanita_panggilan', 'wanita_ortu', 'wanita_foto', 'wanita_ig',
-  'akad_judul', 'akad_mulai', 'akad_selesai', 'akad_tempat', 'akad_alamat', 'akad_maps',
-  'resepsi_judul', 'resepsi_mulai', 'resepsi_selesai', 'resepsi_tempat', 'resepsi_alamat', 'resepsi_maps',
-  'kutipan', 'kutipan_sumber', 'cerita', 'galeri', 'foto_sampul', 'foto_berdua', 'musik',
-  'rekening', 'alamat_kado', 'kredit_foto', 'tanpa_foto', 'zona_waktu', 'jamuan',
-  '_no_pesanan', '_kontak', '_paket', '_catatan',
+// Tema: kode SKU · folder · nama · topik (sama dengan config.js → sku). Website hanya membaca kodenya (AD011).
+const TEMA = [
+  ['AD001', '03-analog-story', 'Analog Story', 'nikah'], ['AD002', '01-boarding-pass', 'Boarding Pass', 'nikah'],
+  ['AD003', '08-cinema-premiere', 'Cinema Premiere', 'nikah'], ['AD004', '13-japandi', 'Japandi', 'nikah'],
+  ['AD005', '15-cafe-menu', 'Café Menu', 'nikah'], ['AD006', '18-arabesque', 'Arabesque', 'nikah'],
+  ['AD007', '09-celestial', 'Celestial', 'nikah'], ['AD008', '19-nusantara', 'Nusantara', 'nikah'],
+  ['AD009', '21-prambanan', 'Prambanan', 'nikah'], ['AD010', '22-taman-istana', 'Taman Istana', 'nikah'],
+  ['AD011', '23-lembah-wisteria', 'Lembah Wisteria', 'nikah'], ['AD012', '24-danau-kembang-api', 'Danau Kembang Api', 'nikah'],
+  ['AD013', '25-rumah-baru', 'Rumah Baru', 'syukuran'], ['AD014', '26-rumah-hangat', 'Rumah Hangat', 'syukuran'],
+  ['AD015', '27-cahaya-rumah', 'Cahaya Rumah', 'syukuran'], ['AD016', '28-kunci-rumah', 'Kunci Rumah', 'syukuran'],
+  ['AD017', '29-griya-anyar', 'Griya Anyar', 'syukuran'], ['AD018', '30-cetak-biru', 'Cetak Biru', 'syukuran'],
+  ['AD019', '31-kebun-teh', 'Kebun Teh', 'nikah'], ['AD020', '32-pesisir-senja', 'Pesisir Senja', 'nikah'],
+  ['AD021', '33-surat-kerajaan', 'Surat Kerajaan', 'nikah'], ['AD022', '34-batik-modern', 'Batik Modern', 'nikah'],
+  ['AD023', '35-polaroid-scrapbook', 'Polaroid Scrapbook', 'nikah'], ['AD024', '36-minimalis-monokrom', 'Minimalis Monokrom', 'nikah'],
+  ['AD025', '37-bulan-bintang', 'Bulan Bintang', 'aqiqah'], ['AD026', '38-taman-mungil', 'Taman Mungil', 'aqiqah'],
+  ['AD027', '39-domba-kecil', 'Domba Kecil', 'aqiqah'], ['AD028', '40-mihrab-emas', 'Mihrab Emas', 'aqiqah'],
+  ['AD029', '41-balon-udara', 'Balon Udara', 'aqiqah'], ['AD030', '42-buku-dongeng', 'Buku Dongeng', 'aqiqah'],
 ];
-const KOLOM_TANGGAL = ['aktif_sampai', 'akad_mulai', 'akad_selesai', 'resepsi_mulai', 'resepsi_selesai'];
+const label_ = (t) => t[0] + ' · ' + t[2];
+const temaDari_ = (v) => { const s = String(v || '').trim().toLowerCase(); return TEMA.find((x) => s === x[0].toLowerCase() || s === x[1] || s.indexOf(x[0].toLowerCase() + ' ') === 0); };
 
-const CONTOH = {
-  slug: 'raka-nadia', template: 'AD002', status: 'aktif', aktif_sampai: '2027-05-14',
-  pria_nama: 'Raka Pradipta, S.T.', pria_panggilan: 'Raka', pria_ortu: 'Bapak Hendra Wijaya & Ibu Sari Lestari', pria_ig: 'raka.contoh',
-  wanita_nama: 'Nadia Kirana, S.Ds.', wanita_panggilan: 'Nadia', wanita_ortu: 'Bapak Agus Santoso & Ibu Rina Melati', wanita_ig: 'nadia.contoh',
-  akad_judul: 'Akad Nikah', akad_mulai: '2027-02-14 08:00', akad_selesai: '2027-02-14 10:00', akad_tempat: 'Masjid Al-Ikhlas', akad_alamat: 'Jl. Melati No. 10, Bandung',
-  resepsi_judul: 'Resepsi', resepsi_mulai: '2027-02-14 11:00', resepsi_selesai: '2027-02-14 14:00', resepsi_tempat: 'Gedung Serbaguna Cendana', resepsi_alamat: 'Jl. Cendana Raya No. 25, Bandung',
-  kutipan: 'Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu merasa tenteram kepadanya.',
-  kutipan_sumber: 'QS. Ar-Rum: 21',
-  cerita: '2019|Pertemuan|Bertemu pertama kali saat penerbangan kami sama-sama tertunda.\n2025|Lamaran|Raka melamar Nadia di hadapan kedua keluarga.',
-  rekening: 'BCA|1234567890|Raka Pradipta\nMandiri|0987654321|Nadia Kirana',
-  alamat_kado: 'Jl. Melati No. 10, Bandung 40115',
-  _no_pesanan: 'CONTOH-001', _paket: 'Premium', _catatan: 'Baris contoh — boleh dihapus',
+const acara_ = (p) => [p + '_judul', p + '_mulai', p + '_selesai', p + '_tempat', p + '_alamat', p + '_maps'];
+const MUSIK_NIKAH = ['default-wedding', 'srie-wedding', 'pasuruan-sidoarjo', 'undangan-digital', 'atenaproject', 'cipaa', 'wcc-lampung', 'rona-cinta', 'senarai-vite', 'princess-draft', 'gending-manten'];
+
+/**
+ * Daftar topik. Per topik:
+ *  sheet  : nama tab   · kolom: urutan kolom di tab (kolom "_" admin ditambahkan otomatis di ujung)
+ *  peta   : kolom tab → kolom yang dibaca website (boleh array). Kolom yang tidak ada di peta dikirim dengan nama yang sama.
+ *  judul  : pilihan judul acara · musik: pilihan musik bawaan · catatan: keterangan judul kolom · contoh: baris contoh
+ */
+const TOPIK = {
+  nikah: {
+    sheet: SHEET_KLIEN, nama: 'Pernikahan', warna: '#f3ede3',
+    kolom: ['slug', 'template', 'status', 'aktif_sampai',
+      'pria_nama', 'pria_panggilan', 'pria_ortu', 'pria_foto', 'pria_ig',
+      'wanita_nama', 'wanita_panggilan', 'wanita_ortu', 'wanita_foto', 'wanita_ig']
+      .concat(acara_('akad'), acara_('resepsi'), ['zona_waktu',
+        'kutipan', 'kutipan_sumber', 'cerita', 'galeri', 'foto_sampul', 'foto_berdua', 'musik',
+        'rekening', 'alamat_kado', 'kredit_foto', 'tanpa_foto']),
+    peta: {},
+    judul: ['Akad Nikah', 'Pemberkatan Nikah', 'Resepsi', 'Resepsi Pernikahan', 'Ngunduh Mantu', 'Unduh Mantu', 'Tasyakuran Pernikahan', "Walimatul 'Ursy"],
+    musik: MUSIK_NIKAH,
+    catatan: {
+      pria_nama: 'Nama lengkap mempelai pria + gelar.', pria_ortu: 'Bapak … & Ibu … (orang tua pria).',
+      wanita_nama: 'Nama lengkap mempelai wanita + gelar.', wanita_ortu: 'Bapak … & Ibu … (orang tua wanita).',
+      foto_sampul: 'Foto sampul (boleh link share Google Drive).', foto_berdua: 'Foto berdua.',
+      cerita: 'Satu baris per kisah: tahun|judul|cerita (Alt+Enter untuk baris baru).',
+    },
+    contoh: {
+      slug: 'raka-nadia', template: 'AD002', status: 'aktif', aktif_sampai: '2027-05-14',
+      pria_nama: 'Raka Pradipta, S.T.', pria_panggilan: 'Raka', pria_ortu: 'Bapak Hendra Wijaya & Ibu Sari Lestari', pria_ig: 'raka.contoh',
+      wanita_nama: 'Nadia Kirana, S.Ds.', wanita_panggilan: 'Nadia', wanita_ortu: 'Bapak Agus Santoso & Ibu Rina Melati', wanita_ig: 'nadia.contoh',
+      akad_judul: 'Akad Nikah', akad_mulai: '2027-02-14 08:00', akad_selesai: '2027-02-14 10:00', akad_tempat: 'Masjid Al-Ikhlas', akad_alamat: 'Jl. Melati No. 10, Bandung',
+      resepsi_judul: 'Resepsi', resepsi_mulai: '2027-02-14 11:00', resepsi_selesai: '2027-02-14 14:00', resepsi_tempat: 'Gedung Serbaguna Cendana', resepsi_alamat: 'Jl. Cendana Raya No. 25, Bandung',
+      kutipan: 'Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu merasa tenteram kepadanya.',
+      kutipan_sumber: 'QS. Ar-Rum: 21',
+      cerita: '2019|Pertemuan|Bertemu pertama kali saat penerbangan kami sama-sama tertunda.\n2025|Lamaran|Raka melamar Nadia di hadapan kedua keluarga.',
+      rekening: 'BCA|1234567890|Raka Pradipta\nMandiri|0987654321|Nadia Kirana', alamat_kado: 'Jl. Melati No. 10, Bandung 40115',
+      _no_pesanan: 'CONTOH-001', _paket: 'Premium', _catatan: 'Baris contoh — boleh dihapus',
+    },
+  },
+  syukuran: {
+    sheet: 'Syukuran', nama: 'Syukuran Rumah Baru', warna: '#e3eee0',
+    kolom: ['slug', 'template', 'status', 'aktif_sampai',
+      'bapak_nama', 'bapak_panggilan', 'bapak_foto', 'ibu_nama', 'ibu_panggilan', 'ibu_foto']
+      .concat(acara_('acara1'), acara_('acara2'), ['zona_waktu',
+        'kutipan', 'kutipan_sumber', 'jamuan', 'cerita_rumah', 'galeri', 'foto_rumah', 'foto_keluarga', 'musik', 'kredit_foto']),
+    peta: {
+      bapak_nama: 'pria_nama', bapak_panggilan: 'pria_panggilan', bapak_foto: 'pria_foto',
+      ibu_nama: 'wanita_nama', ibu_panggilan: 'wanita_panggilan', ibu_foto: 'wanita_foto',
+      acara1_judul: 'akad_judul', acara1_mulai: 'akad_mulai', acara1_selesai: 'akad_selesai', acara1_tempat: 'akad_tempat', acara1_alamat: 'akad_alamat', acara1_maps: 'akad_maps',
+      acara2_judul: 'resepsi_judul', acara2_mulai: 'resepsi_mulai', acara2_selesai: 'resepsi_selesai', acara2_tempat: 'resepsi_tempat', acara2_alamat: 'resepsi_alamat', acara2_maps: 'resepsi_maps',
+      cerita_rumah: 'cerita', foto_rumah: 'foto_sampul', foto_keluarga: 'foto_berdua',
+    },
+    judul: ['Syukuran Rumah Baru', 'Syukuran & Doa Bersama', 'Pengajian & Doa Bersama', 'Selamatan Rumah Baru', 'Tasyakuran Rumah Baru', 'Ramah Tamah', 'Ramah Tamah & Makan Malam', 'Open House'],
+    musik: ['rumah-baru', 'default-wedding', 'gending-manten'],
+    catatan: {
+      bapak_nama: 'Nama Bapak / tuan rumah 1 (tanpa "Bapak"), tampil "Bp. …".', bapak_panggilan: 'Panggilan Bapak.',
+      ibu_nama: 'Nama Ibu / tuan rumah 2 (boleh kosong).', ibu_panggilan: 'Panggilan Ibu.',
+      acara1_judul: 'Acara utama, mis. Syukuran & Doa Bersama.', acara2_judul: 'Acara kedua (opsional), mis. Ramah Tamah. Kosongkan acara2_mulai bila tidak ada.',
+      jamuan: 'Daftar hidangan, pisahkan dengan | (mis. Nasi Tumpeng|Sate Ayam|Es Buah).',
+      cerita_rumah: 'Perjalanan membangun rumah, satu baris per momen: tahun|judul|cerita.',
+      foto_rumah: 'Foto rumah (opsional, kosong = ilustrasi).', foto_keluarga: 'Foto keluarga (opsional).',
+    },
+    contoh: {
+      slug: 'keluarga-dimas', template: 'AD013', status: 'draft', aktif_sampai: '2027-12-31',
+      bapak_nama: 'Dimas Prasetyo', bapak_panggilan: 'Dimas', ibu_nama: 'Laras Ayuningtyas', ibu_panggilan: 'Laras',
+      acara1_judul: 'Syukuran & Doa Bersama', acara1_mulai: '2027-06-12 15:45', acara1_tempat: 'Kediaman Bp. Dimas', acara1_alamat: 'Jl. Kenanga No. 21, Bandung',
+      kutipan: 'Ya Tuhanku, tempatkanlah aku pada tempat yang diberkahi, dan Engkau adalah sebaik-baik Pemberi tempat.', kutipan_sumber: "QS. Al-Mu'minun: 29",
+      jamuan: 'Nasi Tumpeng|Sate Ayam|Es Buah', musik: 'rumah-baru',
+      _no_pesanan: 'CONTOH-002', _catatan: 'Baris contoh — boleh dihapus',
+    },
+  },
+  aqiqah: {
+    sheet: 'Aqiqah', nama: 'Aqiqah & Kelahiran', warna: '#e4e8f5',
+    kolom: ['slug', 'template', 'status', 'aktif_sampai',
+      'anak_nama', 'anak_panggilan', 'anak_lahir', 'anak_keterangan', 'anak_arti', 'foto_bayi',
+      'ayah_nama', 'ayah_panggilan', 'ayah_foto', 'ibu_nama', 'ibu_panggilan', 'ibu_foto']
+      .concat(acara_('acara1'), acara_('acara2'), ['zona_waktu',
+        'kutipan', 'kutipan_sumber', 'jamuan', 'cerita', 'galeri', 'foto_keluarga', 'musik', 'rekening', 'alamat_kado', 'kredit_foto']),
+    peta: {
+      foto_bayi: ['foto_sampul', 'anak_foto'],
+      ayah_nama: 'pria_nama', ayah_panggilan: 'pria_panggilan', ayah_foto: 'pria_foto',
+      ibu_nama: 'wanita_nama', ibu_panggilan: 'wanita_panggilan', ibu_foto: 'wanita_foto',
+      acara1_judul: 'akad_judul', acara1_mulai: 'akad_mulai', acara1_selesai: 'akad_selesai', acara1_tempat: 'akad_tempat', acara1_alamat: 'akad_alamat', acara1_maps: 'akad_maps',
+      acara2_judul: 'resepsi_judul', acara2_mulai: 'resepsi_mulai', acara2_selesai: 'resepsi_selesai', acara2_tempat: 'resepsi_tempat', acara2_alamat: 'resepsi_alamat', acara2_maps: 'resepsi_maps',
+      foto_keluarga: 'foto_berdua',
+    },
+    judul: ['Tasyakuran Aqiqah', 'Aqiqah', 'Aqiqah & Cukur Rambut', 'Tasyakuran Kelahiran', 'Doa Bersama & Ramah Tamah', 'Ramah Tamah'],
+    musik: ['aqiqah'],
+    catatan: {
+      anak_nama: 'Nama lengkap si kecil.', anak_panggilan: 'Panggilan si kecil.',
+      anak_lahir: 'Tanggal & jam lahir. Format: 2027-01-10 04:30 (jam boleh dikosongkan).',
+      anak_keterangan: 'Opsional, mis. Putra pertama · 3,2 kg · 49 cm (kata Putra/Putri menentukan "Putra dari"/"Putri dari").',
+      anak_arti: 'Opsional: arti / doa di balik nama si kecil.', foto_bayi: 'Foto si kecil (opsional, kosong = ilustrasi).',
+      ayah_nama: 'Nama Ayah.', ibu_nama: 'Nama Ibu.',
+      acara1_judul: 'Acara utama, mis. Tasyakuran Aqiqah.', acara2_judul: 'Acara kedua (opsional), mis. Ramah Tamah. Kosongkan acara2_mulai bila tidak ada.',
+      kutipan: 'Doa untuk si kecil, mis. QS. Ibrahim: 40.', jamuan: 'Daftar hidangan, pisahkan dengan | (mis. Gulai Kambing|Sate Kambing|Es Buah).',
+      cerita: 'Opsional, satu baris per momen: bulan tahun|judul|cerita.',
+      rekening: 'Opsional, tampil sebagai "Kado untuk Si Kecil". Satu baris per rekening: BANK|nomor|atas nama.',
+      foto_keluarga: 'Foto keluarga (opsional).',
+    },
+    contoh: {
+      slug: 'aqiqah-arsyila', template: 'AD025', status: 'draft', aktif_sampai: '2027-12-31',
+      anak_nama: 'Arsyila Naura Rahmani', anak_panggilan: 'Syila', anak_lahir: '2027-01-10 04:30', anak_keterangan: 'Putri pertama · 3,2 kg · 49 cm',
+      ayah_nama: 'Fajar Ramadhan', ayah_panggilan: 'Fajar', ibu_nama: 'Nisa Rahmawati', ibu_panggilan: 'Nisa',
+      acara1_judul: 'Tasyakuran Aqiqah', acara1_mulai: '2027-02-07 10:00', acara1_tempat: 'Kediaman Bp. Fajar', acara1_alamat: 'Jl. Melati No. 8, Yogyakarta',
+      kutipan: 'Ya Tuhanku, jadikanlah aku dan anak cucuku orang yang tetap mendirikan salat. Ya Tuhan kami, perkenankanlah doaku.', kutipan_sumber: 'QS. Ibrahim: 40',
+      musik: 'aqiqah', _no_pesanan: 'CONTOH-003', _catatan: 'Baris contoh — boleh dihapus',
+    },
+  },
+};
+const CATATAN_UMUM = {
+  slug: 'Alamat link: huruf kecil, tanpa spasi, pakai tanda - (mis. dimas-dian). Harus unik di semua tab.',
+  aktif_sampai: 'Tanggal terakhir link bisa dibuka. Format: 2027-05-14',
+  rekening: 'Satu baris per rekening: BANK|nomor|atas nama (Alt+Enter untuk baris baru).',
+  galeri: 'Beberapa foto dipisah koma / baris baru. Boleh link Google Drive.',
+  zona_waktu: 'WIB / WITA / WIT. Kosong = WIB.',
+};
+const kolomTopik_ = (t) => t.kolom.concat(ADMIN);
+const isTanggal_ = (k) => k === 'aktif_sampai' || k === 'anak_lahir' || /_(mulai|selesai)$/.test(k);
+
+// isi tab "Pilihan" — boleh kamu tambah sendiri (mis. tema baru, musik baru). Kolom dicari dari judulnya.
+function daftarPilihan_() {
+  const p = { status: ['aktif', 'draft'], zona_waktu: ['WIB', 'WITA', 'WIT'], ya_tidak: ['ya', 'tidak'], paket: ['Dengan Foto', 'Tanpa Foto', 'DEMO'] };
+  Object.keys(TOPIK).forEach((k) => {
+    p['tema_' + k] = TEMA.filter((x) => x[3] === k).map(label_);
+    p['judul_' + k] = TOPIK[k].judul;
+    p['musik_' + k] = TOPIK[k].musik;
+  });
+  return p;
+}
+// kolom → [daftar di tab Pilihan, wajib dari daftar?, keterangan]  ({t} = kunci topik)
+const DROPDOWN = {
+  template: ['tema_{t}', true, 'Pilih tema (kode SKU sama dengan produk Shopee).'],
+  status: ['status', true, 'aktif = link bisa dibuka · draft = disembunyikan.'],
+  zona_waktu: ['zona_waktu', true, 'Zona waktu acara. Kosong = WIB.'],
+  tanpa_foto: ['ya_tidak', true, 'ya = versi tanpa foto (ilustrasi).'],
+  musik: ['musik_{t}', false, 'Pilih musik bawaan, atau tempel link Google Drive (akses: siapa saja yang memiliki link).'],
+  akad_judul: ['judul_{t}', false, 'Pilih atau ketik judul acara sendiri.'], resepsi_judul: ['judul_{t}', false, 'Pilih atau ketik judul acara sendiri.'],
+  acara1_judul: ['judul_{t}', false, 'Pilih atau ketik judul acara sendiri.'], acara2_judul: ['judul_{t}', false, 'Pilih atau ketik judul acara sendiri.'],
+  _paket: ['paket', false, 'Catatan admin (tidak tampil di undangan).'],
 };
 
-/* ---------- jalankan sekali dari editor ---------- */
+/* ---------- jalankan dari editor ---------- */
 
-/** Membuat sheet Klien (kolom + 1 contoh) dan sheet Ucapan. Aman dijalankan ulang. */
+/** Membuat tab data per topik (kolom + 1 contoh), tab Ucapan & Pilihan. Aman dijalankan ulang. */
 function siapkanSheet() {
   const ss = SpreadsheetApp.getActive();
   ss.setSpreadsheetTimeZone('Asia/Jakarta');
-  let sh = ss.getSheetByName(SHEET_KLIEN);
-  if (!sh) sh = ss.insertSheet(SHEET_KLIEN);
-  if (sh.getLastRow() === 0) {
-    sh.getRange(1, 1, 1, KOLOM.length).setValues([KOLOM]).setFontWeight('bold').setBackground('#f3ede3');
-    sh.setFrozenRows(1);
-    sh.setFrozenColumns(1);
-    // kolom tanggal & slug sebagai teks biasa agar tidak diubah otomatis oleh Sheets
-    KOLOM.forEach((k, i) => { if (KOLOM_TANGGAL.indexOf(k) >= 0 || k === 'slug') sh.getRange(2, i + 1, 999, 1).setNumberFormat('@'); });
-    sh.getRange(2, 1, 1, KOLOM.length).setValues([KOLOM.map((k) => CONTOH[k] || '')]);
-    sh.getRange(1, KOLOM.indexOf('_no_pesanan') + 1, 1, 4).setBackground('#fde2e2');
-  }
+  Object.keys(TOPIK).forEach((k) => {
+    const t = TOPIK[k], kol = kolomTopik_(t);
+    let sh = ss.getSheetByName(t.sheet);
+    if (!sh) sh = ss.insertSheet(t.sheet);
+    if (sh.getLastRow() === 0) {
+      sh.getRange(1, 1, 1, kol.length).setValues([kol]).setFontWeight('bold').setBackground(t.warna);
+      sh.setFrozenRows(1); sh.setFrozenColumns(1); sh.setTabColor(t.warna);
+      kol.forEach((c, i) => { if (isTanggal_(c) || c === 'slug') sh.getRange(2, i + 1, 999, 1).setNumberFormat('@'); });
+      sh.getRange(2, 1, 1, kol.length).setValues([kol.map((c) => t.contoh[c] || '')]);
+      sh.getRange(1, kol.indexOf('_no_pesanan') + 1, 1, ADMIN.length).setBackground('#fde2e2');
+    }
+  });
   sheet_(SHEET_UCAPAN, ['waktu', 'slug', 'nama', 'kehadiran', 'jumlah', 'ucapan']).setFrozenRows(1);
   const awal = ss.getSheetByName('Sheet1') || ss.getSheetByName('Lembar1');
   if (awal && awal.getLastRow() === 0 && ss.getSheets().length > 2) ss.deleteSheet(awal);
   pasangPilihan();
-  Logger.log('Sheet siap. Cek tab "Klien" dan "Ucapan".');
+  Logger.log('Sheet siap: %s, Ucapan, Pilihan.', Object.keys(TOPIK).map((k) => TOPIK[k].sheet).join(', '));
 }
 
-/* ---------- dropdown pilihan ---------- */
-
-const SHEET_PILIHAN = 'Pilihan';
-// Tema: kode SKU · nama (sama dengan config.js → sku). Website hanya membaca kodenya (AD011).
-const TEMA = [
-  ['AD001', '03-analog-story', 'Analog Story'], ['AD002', '01-boarding-pass', 'Boarding Pass'],
-  ['AD003', '08-cinema-premiere', 'Cinema Premiere'], ['AD004', '13-japandi', 'Japandi'],
-  ['AD005', '15-cafe-menu', 'Café Menu'], ['AD006', '18-arabesque', 'Arabesque'],
-  ['AD007', '09-celestial', 'Celestial'], ['AD008', '19-nusantara', 'Nusantara'],
-  ['AD009', '21-prambanan', 'Prambanan'], ['AD010', '22-taman-istana', 'Taman Istana'],
-  ['AD011', '23-lembah-wisteria', 'Lembah Wisteria'], ['AD012', '24-danau-kembang-api', 'Danau Kembang Api'],
-  // Syukuran Rumah Baru (1 produk Shopee, variasi = tema): kolom pria/wanita = tuan rumah, akad/resepsi = acara 1/2
-  ['AD013', '25-rumah-baru', 'Syukuran · Rumah Baru'], ['AD014', '26-rumah-hangat', 'Syukuran · Rumah Hangat'],
-  ['AD015', '27-cahaya-rumah', 'Syukuran · Cahaya Rumah'], ['AD016', '28-kunci-rumah', 'Syukuran · Kunci Rumah'],
-  ['AD017', '29-griya-anyar', 'Syukuran · Griya Anyar'], ['AD018', '30-cetak-biru', 'Syukuran · Cetak Biru'],
-  // Pernikahan (lanjutan)
-  ['AD019', '31-kebun-teh', 'Kebun Teh'], ['AD020', '32-pesisir-senja', 'Pesisir Senja'],
-  ['AD021', '33-surat-kerajaan', 'Surat Kerajaan'], ['AD022', '34-batik-modern', 'Batik Modern'],
-  ['AD023', '35-polaroid-scrapbook', 'Polaroid Scrapbook'], ['AD024', '36-minimalis-monokrom', 'Minimalis Monokrom'],
-];
-const label_ = (t) => t[0] + ' · ' + t[2];
-// isi awal tab "Pilihan" — tab ini boleh kamu tambah sendiri (mis. tema baru, musik baru)
-const PILIHAN = {
-  tema: TEMA.map(label_),
-  status: ['aktif', 'draft'],
-  zona_waktu: ['WIB', 'WITA', 'WIT'],
-  ya_tidak: ['ya', 'tidak'],
-  musik: ['srie-wedding', 'pasuruan-sidoarjo', 'undangan-digital', 'atenaproject', 'cipaa', 'wcc-lampung', 'rona-cinta', 'senarai-vite', 'princess-draft', 'gending-manten', 'rumah-baru', 'default-wedding'],
-  judul_acara: ['Akad Nikah', 'Pemberkatan Nikah', 'Resepsi Pernikahan', 'Ngunduh Mantu', 'Tasyakuran Pernikahan', "Walimatul 'Ursy", 'Unduh Mantu',
-    'Syukuran & Doa Bersama', 'Pengajian & Doa Bersama', 'Selamatan Rumah Baru', 'Ramah Tamah', 'Ramah Tamah & Makan Malam', 'Open House'],
-  paket: ['Dengan Foto', 'Tanpa Foto', 'DEMO'],
-};
-// kolom Klien → [daftar di tab Pilihan, wajib dari daftar?, keterangan]
-const DROPDOWN = {
-  template: ['tema', true, 'Pilih tema (kode SKU sama dengan produk Shopee).'],
-  status: ['status', true, 'aktif = link bisa dibuka · draft = disembunyikan.'],
-  zona_waktu: ['zona_waktu', true, 'Zona waktu acara. Kosong = WIB.'],
-  tanpa_foto: ['ya_tidak', true, 'ya = versi tanpa foto (ilustrasi).'],
-  musik: ['musik', false, 'Pilih musik bawaan, atau tempel link Google Drive (akses: siapa saja yang memiliki link).'],
-  akad_judul: ['judul_acara', false, 'Pilih atau ketik judul acara sendiri.'],
-  resepsi_judul: ['judul_acara', false, 'Pilih atau ketik judul acara sendiri.'],
-  _paket: ['paket', false, 'Catatan admin (tidak tampil di undangan).'],
-};
-const CATATAN = {
-  slug: 'Alamat link: huruf kecil, tanpa spasi, pakai tanda - (mis. dimas-dian). Harus unik.',
-  aktif_sampai: 'Tanggal terakhir link bisa dibuka. Format: 2027-05-14',
-  akad_mulai: 'Format: 2027-02-14 08:00', akad_selesai: 'Format: 2027-02-14 10:00',
-  resepsi_mulai: 'Format: 2027-02-14 11:00', resepsi_selesai: 'Format: 2027-02-14 14:00',
-  rekening: 'Satu baris per rekening: BANK|nomor|atas nama (Alt+Enter untuk baris baru).',
-  galeri: 'Beberapa foto dipisah koma / baris baru. Boleh link Google Drive.',
-  foto_sampul: 'Link foto (boleh link share Google Drive).\nSyukuran: foto rumah.',
-  // kolom yang artinya beda untuk tema Syukuran Rumah Baru (AD013–AD018)
-  pria_nama: 'Pernikahan: nama lengkap mempelai pria + gelar.\nSyukuran (AD013–AD018): nama BAPAK / tuan rumah 1.',
-  pria_panggilan: 'Pernikahan: panggilan mempelai pria.\nSyukuran: panggilan Bapak (tampil "Bp. …").',
-  pria_ortu: 'Pernikahan: Bapak … & Ibu … (orang tua pria).\nSyukuran: kosongkan.',
-  wanita_nama: 'Pernikahan: nama lengkap mempelai wanita + gelar.\nSyukuran (AD013–AD018): nama IBU / tuan rumah 2 (boleh kosong).',
-  wanita_panggilan: 'Pernikahan: panggilan mempelai wanita.\nSyukuran: panggilan Ibu (tampil "Ibu …").',
-  wanita_ortu: 'Pernikahan: Bapak … & Ibu … (orang tua wanita).\nSyukuran: kosongkan.',
-  akad_judul: 'Pernikahan: Akad Nikah / Pemberkatan.\nSyukuran: acara utama, mis. Syukuran & Doa Bersama.',
-  resepsi_judul: 'Pernikahan: Resepsi.\nSyukuran: acara kedua (opsional), mis. Ramah Tamah. Kosongkan resepsi_mulai bila tidak ada.',
-  foto_berdua: 'Pernikahan: foto pasangan.\nSyukuran: foto keluarga.',
-  cerita: 'Satu baris per kisah: tahun|judul|cerita (Alt+Enter untuk baris baru).\nSyukuran: perjalanan membangun rumah.',
-  jamuan: 'Khusus Syukuran: daftar hidangan, pisahkan dengan | (mis. Nasi Tumpeng|Sate Ayam|Es Buah).',
-  zona_waktu: 'WIB / WITA / WIT. Kosong = WIB.',
-};
-
 /**
- * Memasang dropdown & keterangan di sheet Klien, membuat/menambah tab "Pilihan".
+ * Memasang dropdown & keterangan di setiap tab topik, membuat/menambah tab "Pilihan".
  * Aman dijalankan ulang: isian tab Pilihan yang kamu tambahkan sendiri tidak dihapus.
  */
 function pasangPilihan() {
   const ss = SpreadsheetApp.getActive();
-  // 1) tab Pilihan: satu kolom per daftar; nilai bawaan yang belum ada ditambahkan di bawahnya
+  // 1) tab Pilihan: satu kolom per daftar (dicari dari judulnya); nilai bawaan yang belum ada ditambahkan di bawahnya
   let pl = ss.getSheetByName(SHEET_PILIHAN);
   if (!pl) { pl = ss.insertSheet(SHEET_PILIHAN); pl.setTabColor('#b89150'); }
-  const nama = Object.keys(PILIHAN);
+  const PIL = daftarPilihan_();
+  let judulPl = pl.getLastColumn() ? pl.getRange(1, 1, 1, pl.getLastColumn()).getDisplayValues()[0].map((h) => String(h).trim()) : [];
   const kol = {};
-  nama.forEach((n, i) => {
-    const c = i + 1;
-    pl.getRange(1, c).setValue(n).setFontWeight('bold').setBackground('#f3ede3');
+  Object.keys(PIL).forEach((n) => {
+    let c = judulPl.indexOf(n) + 1;
+    if (!c) { c = judulPl.length + 1; judulPl.push(n); pl.getRange(1, c).setValue(n).setFontWeight('bold').setBackground('#f3ede3'); }
     const last = Math.max(pl.getLastRow(), 1);
     const ada = last > 1 ? pl.getRange(2, c, last - 1, 1).getDisplayValues().map((x) => x[0]).filter(String) : [];
-    const kurang = PILIHAN[n].filter((v) => ada.indexOf(v) < 0);
+    const kurang = PIL[n].filter((v) => ada.indexOf(v) < 0);
     if (kurang.length) pl.getRange(ada.length + 2, c, kurang.length, 1).setNumberFormat('@').setValues(kurang.map((v) => [v]));
     kol[n] = c;
   });
   pl.setFrozenRows(1);
 
-  // 2) sheet Klien: kolom yang belum ada (mis. zona_waktu) ditambahkan di kanan
-  const sh = sheet_(SHEET_KLIEN);
-  let head = sh.getRange(1, 1, 1, Math.max(sh.getLastColumn(), 1)).getDisplayValues()[0].map((h) => String(h).trim());
-  const baru = KOLOM.filter((k) => head.indexOf(k) < 0);
-  if (baru.length) { sh.getRange(1, head.length + 1, 1, baru.length).setValues([baru]).setFontWeight('bold').setBackground('#f3ede3'); head = head.concat(baru); }
-  const baris = Math.max(sh.getMaxRows() - 1, 1);
-
-  // 3) isi template lama (AD011 / 23-lembah-wisteria) → "AD011 · Lembah Wisteria" agar cocok dengan dropdown
-  const iT = head.indexOf('template');
-  if (iT >= 0 && sh.getLastRow() > 1) {
-    const rg = sh.getRange(2, iT + 1, sh.getLastRow() - 1, 1);
-    rg.setValues(rg.getDisplayValues().map(([v]) => {
-      const s = String(v).trim().toLowerCase();
-      const t = TEMA.find((x) => s === x[0].toLowerCase() || s === x[1] || s.indexOf(x[0].toLowerCase() + ' ') === 0);
-      return [t ? label_(t) : v];
-    }));
-  }
-  // musik lama "/assets/music/cipaa.mp3" → "cipaa"
-  const iM = head.indexOf('musik');
-  if (iM >= 0 && sh.getLastRow() > 1) {
-    const rg = sh.getRange(2, iM + 1, sh.getLastRow() - 1, 1);
-    rg.setValues(rg.getDisplayValues().map(([v]) => [String(v).replace(/^\/assets\/music\/([\w-]+)\.mp3$/i, '$1')]));
-  }
-
-  // 4) dropdown + keterangan kolom
-  Object.keys(DROPDOWN).forEach((k) => {
-    const i = head.indexOf(k); if (i < 0) return;
-    const [daftar, wajib, ket] = DROPDOWN[k];
-    const sumber = pl.getRange(2, kol[daftar], pl.getMaxRows() - 1, 1);
-    const rule = SpreadsheetApp.newDataValidation().requireValueInRange(sumber, true)
-      .setAllowInvalid(!wajib).setHelpText(ket).build();
-    sh.getRange(2, i + 1, baris, 1).setDataValidation(rule);
-    sh.getRange(1, i + 1).setNote(ket);
+  Object.keys(TOPIK).forEach((tk) => {
+    const t = TOPIK[tk];
+    const sh = ss.getSheetByName(t.sheet); if (!sh) return;
+    // 2) kolom yang belum ada ditambahkan di kanan
+    let head = sh.getRange(1, 1, 1, Math.max(sh.getLastColumn(), 1)).getDisplayValues()[0].map((h) => String(h).trim());
+    const baru = kolomTopik_(t).filter((k) => head.indexOf(k) < 0);
+    if (baru.length) { sh.getRange(1, head.length + 1, 1, baru.length).setValues([baru]).setFontWeight('bold').setBackground(t.warna); head = head.concat(baru); }
+    const baris = Math.max(sh.getMaxRows() - 1, 1);
+    // 3) template "AD011" / "23-lembah-wisteria" → "AD011 · Lembah Wisteria"; musik "/assets/music/cipaa.mp3" → "cipaa"
+    const rapikan = (nama, fn) => { const i = head.indexOf(nama); if (i < 0 || sh.getLastRow() < 2) return;
+      const rg = sh.getRange(2, i + 1, sh.getLastRow() - 1, 1);
+      const lama = rg.getDisplayValues(), baru = lama.map(([v]) => [fn(v)]);
+      if (baru.every((x, j) => x[0] === lama[j][0])) return;
+      rg.clearDataValidations();   // dropdown lama bisa menolak label baru; dipasang lagi di langkah 4
+      rg.setValues(baru); };
+    rapikan('template', (v) => { const x = temaDari_(v); return x ? label_(x) : v; });
+    rapikan('musik', (v) => String(v).replace(/^\/assets\/music\/([\w-]+)\.mp3$/i, '$1'));
+    // 4) dropdown + keterangan kolom
+    Object.keys(DROPDOWN).forEach((k) => {
+      const i = head.indexOf(k); if (i < 0) return;
+      const [daftar, wajib, ket] = DROPDOWN[k];
+      const c = kol[daftar.replace('{t}', tk)]; if (!c) return;
+      const rule = SpreadsheetApp.newDataValidation().requireValueInRange(pl.getRange(2, c, pl.getMaxRows() - 1, 1), true)
+        .setAllowInvalid(!wajib).setHelpText(ket).build();
+      sh.getRange(2, i + 1, baris, 1).setDataValidation(rule);
+      sh.getRange(1, i + 1).setNote(ket);
+    });
+    const cat = Object.assign({}, CATATAN_UMUM, t.catatan);
+    head.forEach((h, i) => {
+      if (/_mulai$|_selesai$/.test(h) && !cat[h]) cat[h] = 'Format: 2027-02-14 08:00';
+      if (cat[h]) sh.getRange(1, i + 1).setNote(cat[h]);
+      if (isTanggal_(h) || h === 'slug') sh.getRange(2, i + 1, baris, 1).setNumberFormat('@');   // tetap teks biasa
+    });
   });
-  Object.keys(CATATAN).forEach((k) => { const i = head.indexOf(k); if (i >= 0) sh.getRange(1, i + 1).setNote(CATATAN[k]); });
-  // kolom tanggal & slug tetap teks biasa
-  head.forEach((h, i) => { if (KOLOM_TANGGAL.indexOf(h) >= 0 || h === 'slug') sh.getRange(2, i + 1, baris, 1).setNumberFormat('@'); });
-
-  ss.setActiveSheet(sh);
-  Logger.log('Dropdown terpasang di %s kolom. Daftar pilihan bisa ditambah di tab "%s".', Object.keys(DROPDOWN).filter((k) => head.indexOf(k) >= 0).length, SHEET_PILIHAN);
+  ss.setActiveSheet(ss.getSheetByName(SHEET_KLIEN));
+  Logger.log('Dropdown terpasang. Daftar pilihan bisa ditambah di tab "%s".', SHEET_PILIHAN);
 }
 
 /**
- * Mengisi baris demo katalog per SKU (ad001, ad002, ...) + ucapan contoh dari repo GitHub.
- * Hanya MENAMBAH slug yang belum ada — baris demo yang sudah kamu ubah di Sheets tidak ditimpa.
+ * Memindahkan baris Syukuran/Aqiqah yang masih ada di tab "Klien" (format lama: pria_* = Bapak/Ayah, akad_* = acara 1)
+ * ke tab topiknya dengan nama kolom yang sesuai. Jalankan sekali setelah memperbarui skrip. Aman dijalankan ulang.
+ */
+function pindahkanKeTabTopik() {
+  const sh = sheet_(SHEET_KLIEN);
+  if (sh.getLastRow() < 2) return;
+  const data = sh.getDataRange().getDisplayValues();
+  const head = data[0].map((h) => String(h).trim());
+  const pindah = {}, hapus = [];
+  for (let r = 1; r < data.length; r++) {
+    const o = {}; head.forEach((h, i) => { if (h) o[h] = data[r][i]; });
+    const x = temaDari_(o.template); if (!x || x[3] === 'nikah') continue;
+    (pindah[x[3]] = pindah[x[3]] || []).push(o); hapus.push(r + 1);
+  }
+  Object.keys(pindah).forEach((tk) => tulisBaris_(tk, pindah[tk]));
+  hapus.reverse().forEach((r) => sh.deleteRow(r));
+  pasangPilihan();
+  Logger.log('Dipindahkan: %s', Object.keys(pindah).map((k) => k + ' ' + pindah[k].length).join(', ') || 'tidak ada');
+}
+
+/**
+ * Mengisi baris demo katalog per SKU (ad001, ad002, ...) + ucapan contoh dari repo GitHub, ke tab topiknya masing-masing.
+ * Hanya MENAMBAH slug yang belum ada di tab mana pun — baris demo yang sudah kamu ubah di Sheets tidak ditimpa.
  * Sumber: demo-data/sheet-demo.json (dibuat dengan node tools/sheet-demo.js).
  */
 const SUMBER_DEMO = 'https://raw.githubusercontent.com/sellybintang/aksaradigitalco/main/demo-data/sheet-demo.json';
 function imporDemo() {
   const src = JSON.parse(UrlFetchApp.fetch(SUMBER_DEMO).getContentText());
-  const sh = sheet_(SHEET_KLIEN);
-  let head = sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map((h) => String(h).trim());
-  // kolom yang belum ada di sheet → ditambahkan di ujung kanan
-  const baru = [];
-  src.rows.forEach((r) => Object.keys(r).forEach((k) => { if (head.indexOf(k) < 0 && baru.indexOf(k) < 0) baru.push(k); }));
-  if (baru.length) { sh.getRange(1, head.length + 1, 1, baru.length).setValues([baru]).setFontWeight('bold'); head = head.concat(baru); }
-  const iSlug = head.indexOf('slug');
-  const ada = sh.getLastRow() > 1 ? sh.getRange(2, iSlug + 1, sh.getLastRow() - 1, 1).getDisplayValues().map((x) => String(x[0]).toLowerCase().trim()) : [];
-  const tambah = src.rows.filter((r) => ada.indexOf(String(r.slug).toLowerCase()) < 0);
-  if (tambah.length) {
-    const rg = sh.getRange(sh.getLastRow() + 1, 1, tambah.length, head.length);
-    rg.setNumberFormat('@');   // semua teks biasa: tanggal, nomor rekening, dll. tidak diubah otomatis
-    // dropdown wajib (template, status, …) menolak isian di luar daftar → lepas dulu, dipasang lagi oleh pasangPilihan()
-    rg.clearDataValidations();
-    const isi = (r, h) => {
-      const v = r[h] == null ? '' : String(r[h]);
-      if (h === 'template') { const t = TEMA.find((x) => x[0] === v.toUpperCase()); return t ? label_(t) : v; }   // "AD013" → "AD013 · Syukuran · Rumah Baru"
-      if (h === 'musik') return v.replace(/^\/assets\/music\/([\w-]+)\.mp3$/i, '$1');
-      return v;
-    };
-    rg.setValues(tambah.map((r) => head.map((h) => isi(r, h))));
-  }
+  const ada = semuaSlug_();
+  const per = {};
+  src.rows.filter((r) => ada.indexOf(String(r.slug).toLowerCase()) < 0).forEach((r) => {
+    const x = temaDari_(r.template); const tk = x ? x[3] : 'nikah';
+    (per[tk] = per[tk] || []).push(r);
+  });
+  let n = 0; Object.keys(per).forEach((tk) => { tulisBaris_(tk, per[tk]); n += per[tk].length; });
   // ucapan contoh: hanya untuk slug yang belum punya ucapan sama sekali
   const uc = sheet_(SHEET_UCAPAN, ['waktu', 'slug', 'nama', 'kehadiran', 'jumlah', 'ucapan']);
   const punya = uc.getLastRow() > 1 ? uc.getRange(2, 2, uc.getLastRow() - 1, 1).getValues().map((x) => String(x[0]).toLowerCase()) : [];
   const ucapan = src.wishes.filter((w) => punya.indexOf(w.slug) < 0).reverse()
     .map((w) => [new Date(), w.slug, w.nama, w.kehadiran, w.jumlah, w.ucapan]);
   if (ucapan.length) uc.getRange(uc.getLastRow() + 1, 1, ucapan.length, 6).setValues(ucapan);
-  pasangPilihan();   // template "AD011" → "AD011 · Lembah Wisteria", musik → nama pendek
-  Logger.log('Demo: %s baris ditambahkan, %s sudah ada. Ucapan contoh: %s.', tambah.length, src.rows.length - tambah.length, ucapan.length);
+  pasangPilihan();
+  Logger.log('Demo: %s baris ditambahkan, %s sudah ada. Ucapan contoh: %s.', n, src.rows.length - n, ucapan.length);
 }
 
 /** Cek data yang akan diterima website untuk satu slug (lihat hasilnya di Log eksekusi). */
@@ -278,32 +361,71 @@ function getKlien_(slug) {
   return { ok: true, data: data, wishes: getUcapan_(slug) };
 }
 
+/** Cari slug di semua tab topik; hasilnya sudah diterjemahkan ke nama kolom yang dibaca website. */
 function findKlien_(slug) {
   if (!slug) return null;
-  const range = sheet_(SHEET_KLIEN).getDataRange();
-  const raw = range.getValues();
-  const shown = range.getDisplayValues();
-  const tz = SpreadsheetApp.getActive().getSpreadsheetTimeZone();
-  const head = shown[0].map((h) => String(h).trim());
-  const iSlug = head.indexOf('slug');
-  for (let r = 1; r < raw.length; r++) {
-    if (String(shown[r][iSlug]).toLowerCase().trim() !== slug) continue;
-    const o = {};
-    head.forEach((h, i) => {
-      if (!h) return;
-      const v = raw[r][i];
-      // Tanggal yang sudah diubah Sheets menjadi format tanggal → kembalikan ke pola 2027-02-14 08:00
-      if (v instanceof Date) {
-        const adaJam = v.getHours() || v.getMinutes();
-        o[h] = Utilities.formatDate(v, tz, adaJam ? 'yyyy-MM-dd HH:mm' : 'yyyy-MM-dd');
-      } else {
-        o[h] = shown[r][i];
-      }
-    });
-    o.status = String(o.status || 'aktif').toLowerCase().trim();
-    return o;
+  const ss = SpreadsheetApp.getActive();
+  const tz = ss.getSpreadsheetTimeZone();
+  const keys = Object.keys(TOPIK);
+  for (let n = 0; n < keys.length; n++) {
+    const t = TOPIK[keys[n]], sh = ss.getSheetByName(t.sheet);
+    if (!sh || sh.getLastRow() < 2) continue;
+    const range = sh.getDataRange();
+    const raw = range.getValues();
+    const shown = range.getDisplayValues();
+    const head = shown[0].map((h) => String(h).trim());
+    const iSlug = head.indexOf('slug');
+    if (iSlug < 0) continue;
+    for (let r = 1; r < raw.length; r++) {
+      if (String(shown[r][iSlug]).toLowerCase().trim() !== slug) continue;
+      const o = {};
+      head.forEach((h, i) => {
+        if (!h) return;
+        const v = raw[r][i];
+        // Tanggal yang sudah diubah Sheets menjadi format tanggal → kembalikan ke pola 2027-02-14 08:00
+        let isi = shown[r][i];
+        if (v instanceof Date) isi = Utilities.formatDate(v, tz, (v.getHours() || v.getMinutes()) ? 'yyyy-MM-dd HH:mm' : 'yyyy-MM-dd');
+        [].concat(t.peta[h] || h).forEach((tujuan) => { if (!o[tujuan] || isi) o[tujuan] = isi; });
+      });
+      o.status = String(o.status || 'aktif').toLowerCase().trim();
+      return o;
+    }
   }
   return null;
+}
+
+/** Menulis baris berformat website (pria_*, akad_* …) ke tab topik, nama kolom diterjemahkan lewat peta. */
+function tulisBaris_(tk, rows) {
+  if (!rows.length) return;
+  const t = TOPIK[tk], sh = sheet_(t.sheet);
+  let head = sh.getLastColumn() ? sh.getRange(1, 1, 1, sh.getLastColumn()).getValues()[0].map((h) => String(h).trim()) : [];
+  const baru = kolomTopik_(t).filter((k) => head.indexOf(k) < 0);
+  if (baru.length) { sh.getRange(1, head.length + 1, 1, baru.length).setValues([baru]).setFontWeight('bold').setBackground(t.warna); head = head.concat(baru); }
+  const balik = {};   // kolom website → kolom tab (yang pertama di peta)
+  Object.keys(t.peta).forEach((k) => [].concat(t.peta[k]).forEach((w) => { if (!balik[w]) balik[w] = k; }));
+  const isi = (r, h) => {
+    const sumber = Object.keys(balik).filter((w) => balik[w] === h);
+    let v = sumber.length ? sumber.map((w) => r[w]).find((x) => x != null && x !== '') : r[h];
+    v = v == null ? '' : String(v);
+    if (h === 'template') { const x = temaDari_(v); return x ? label_(x) : v; }   // "AD025" → "AD025 · Bulan Bintang"
+    if (h === 'musik') return v.replace(/^\/assets\/music\/([\w-]+)\.mp3$/i, '$1');
+    return v;
+  };
+  const rg = sh.getRange(sh.getLastRow() + 1, 1, rows.length, head.length);
+  rg.setNumberFormat('@');   // semua teks biasa: tanggal, nomor rekening, dll. tidak diubah otomatis
+  rg.clearDataValidations();  // dropdown wajib dipasang lagi oleh pasangPilihan()
+  rg.setValues(rows.map((r) => head.map((h) => isi(r, h))));
+}
+
+function semuaSlug_() {
+  const ss = SpreadsheetApp.getActive(), out = [];
+  Object.keys(TOPIK).forEach((k) => {
+    const sh = ss.getSheetByName(TOPIK[k].sheet); if (!sh || sh.getLastRow() < 2) return;
+    const head = sh.getRange(1, 1, 1, sh.getLastColumn()).getDisplayValues()[0].map((h) => String(h).trim());
+    const i = head.indexOf('slug'); if (i < 0) return;
+    sh.getRange(2, i + 1, sh.getLastRow() - 1, 1).getDisplayValues().forEach((x) => out.push(String(x[0]).toLowerCase().trim()));
+  });
+  return out;
 }
 
 function isExpired_(k) {

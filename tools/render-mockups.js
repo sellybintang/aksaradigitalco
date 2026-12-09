@@ -12,8 +12,8 @@ const os = require('os');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const PORT = 5199;
-const DEBUG_PORT = 9333;
+const PORT = Number(process.env.RENDER_PORT) || 5199;
+const DEBUG_PORT = Number(process.env.DEBUG_PORT) || 9333;
 const LAYOUTS = ['utama', 'nama-tamu', 'fitur', 'tampilan', 'cara-order', 'fasilitas'];
 const KOLEKSI = ['koleksi-kipas', 'koleksi-grid', 'koleksi-deret'];
 const BROWSERS = [

@@ -37,6 +37,12 @@ window.UNDANGAN_CONFIG = {
     AD022: '34-batik-modern',        // Pernikahan, batik kawung/parang/mega mendung gaya grafis
     AD023: '35-polaroid-scrapbook',  // Pernikahan, buku tempel polaroid & selotip washi
     AD024: '36-minimalis-monokrom',  // Pernikahan, hitam-putih ala majalah mode
+    AD025: '37-bulan-bintang',       // Aqiqah & Kelahiran, malam berbintang & ayunan bulan sabit
+    AD026: '38-taman-mungil',        // Aqiqah & Kelahiran, bunga cat air pastel & kupu-kupu
+    AD027: '39-domba-kecil',         // Aqiqah & Kelahiran, domba lucu di bukit hijau
+    AD028: '40-mihrab-emas',         // Aqiqah & Kelahiran, islami, lengkung mihrab hijau zamrud & emas
+    AD029: '41-balon-udara',         // Aqiqah & Kelahiran, langit biru, awan & balon udara
+    AD030: '42-buku-dongeng',        // Aqiqah & Kelahiran, buku cerita bergambar krayon
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -45,6 +51,17 @@ window.UNDANGAN_CONFIG = {
     // produk gabungan per jenis acara (1 produk Shopee, variasi = tema/SKU): node tools/render-mockups.js bundel syukuran
     // basis = tema yang teks katalog & warnanya dipakai untuk gambar Nama Tamu / Fitur / Cara Order / Fasilitas
     bundel: {
+      // Aqiqah & Kelahiran (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel aqiqah
+      aqiqah: {
+        nama: 'Aqiqah & Kelahiran',
+        themes: ['37-bulan-bintang', '38-taman-mungil', '39-domba-kecil', '40-mihrab-emas', '41-balon-udara', '42-buku-dongeng'],
+        basis: '37-bulan-bintang',
+        tamu: ['40-mihrab-emas', '39-domba-kecil'],
+        fitur: [['41-balon-udara', 'events'], ['42-buku-dongeng', 'cover'], ['38-taman-mungil', 'couple']],
+        order: '37-bulan-bintang',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'arsyila',
+      },
       syukuran: {
         nama: 'Syukuran Rumah Baru',
         themes: ['25-rumah-baru', '26-rumah-hangat', '27-cahaya-rumah', '28-kunci-rumah', '29-griya-anyar', '30-cetak-biru'],

@@ -47,6 +47,12 @@ Nama folder lama (`01-boarding-pass`) tetap bisa dipakai. Versi tanpa foto: kolo
 | AD022 | Batik Modern | `34-batik-modern` | `/demo-batik-modern` |
 | AD023 | Polaroid Scrapbook | `35-polaroid-scrapbook` | `/demo-polaroid-scrapbook` |
 | AD024 | Minimalis Monokrom | `36-minimalis-monokrom` | `/demo-minimalis-monokrom` |
+| AD025 | Aqiqah · Bulan Bintang | `37-bulan-bintang` | `/demo-bulan-bintang` |
+| AD026 | Aqiqah · Taman Mungil | `38-taman-mungil` | `/demo-taman-mungil` |
+| AD027 | Aqiqah · Domba Kecil | `39-domba-kecil` | `/demo-domba-kecil` |
+| AD028 | Aqiqah · Mihrab Emas | `40-mihrab-emas` | `/demo-mihrab-emas` |
+| AD029 | Aqiqah · Balon Udara | `41-balon-udara` | `/demo-balon-udara` |
+| AD030 | Aqiqah · Buku Dongeng | `42-buku-dongeng` | `/demo-buku-dongeng` |
 | – | Simpanan (belum dijual): Vinyl Record, Art Gallery, Editorial, Atlas | `04`, `06`, `12`, `20` | `/demo-vinyl-record` dll. |
 
 Foto demo ada di `demo-data/img-private/` dan ikut di-commit (dipakai demo online).

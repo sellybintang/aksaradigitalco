@@ -1,0 +1,146 @@
+{
+  "nama": "Mihrab Emas",
+  "tagline": "Undangan aqiqah islami: lengkung mihrab hijau zamrud, garis emas & lentera bercahaya",
+  "demo": "demo-mihrab-emas",
+  "slugContoh": "aqiqah-hafidz",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Aqiqah",
+  "menu": {
+    "Mempelai": "Si Kecil",
+    "Ucapan": "Doa"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#0e4537",
+    "bg2": "#1f6b55",
+    "kertas": "#fbf7ec",
+    "aksen": "#c9a24f",
+    "teks": "#fbf7ec",
+    "teksRedup": "rgba(251,247,236,.75)"
+  },
+  "font": {
+    "judul": "'Cormorant Garamond', Georgia, serif",
+    "label": "'Karla', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Karla:wght@400;500;700&family=Amiri:wght@400;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "rsvp",
+      "gift",
+      "wishes",
+      "events"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Si Kecil"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "gift",
+        "Kado Digital"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Data kelahiran & arti nama si kecil",
+      "Nama Ayah & Ibu + doa untuk si kecil",
+      "Acara, waktu Ba'da Ashar & Denah Lokasi",
+      "Hitung mundur hari aqiqah",
+      "RSVP & doa dari tamu",
+      "Kado / amplop digital (opsional)",
+      "Musik latar islami"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Data Kelahiran",
+      "RSVP",
+      "Doa Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Doa",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama si kecil, data kelahiran, nama orang tua, jadwal & alamat acara lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu/sholawat pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si kecil & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan aqiqah siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk keluarga, tetangga & sahabat, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si kecil"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Doa",
+        "Daftar kehadiran & doa tamu untuk si kecil kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan aqiqah siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Aqiqah Islami Tasyakuran Kelahiran Bayi Website Nama Tamu RSVP Maps Mihrab Hijau Emas",
+    "pembuka": "Islami & anggun: tamu disambut pintu mihrab yang terbuka bercahaya, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": true,
+    "catatan": "foto si kecil boleh tidak dikirim, undangan tetap cantik dengan ilustrasi bayi di ayunan bulan sabit seperti pada gambar."
+  }
+}

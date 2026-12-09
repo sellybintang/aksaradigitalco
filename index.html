@@ -11,7 +11,8 @@
 <body class="u-locked">
   <div id="app"><div class="u-msg"><div class="u-spinner"></div><p>Memuat undangan…</p></div></div>
   <script>/* judul sementara saat memuat: netral, atau khusus syukuran untuk rute demo Rumah Baru (judul akhir diatur mesin dari meta tema) */
-    if (/rumah-baru|rumah-hangat|cahaya-rumah|kunci-rumah|griya-anyar|cetak-biru|ad01[3-8]/i.test(location.pathname)) { document.title = 'Undangan Syukuran Rumah Baru'; document.querySelector('.u-msg p').textContent = 'Memuat undangan syukuran…'; }</script>
+    if (/rumah-baru|rumah-hangat|cahaya-rumah|kunci-rumah|griya-anyar|cetak-biru|ad01[3-8]/i.test(location.pathname)) { document.title = 'Undangan Syukuran Rumah Baru'; document.querySelector('.u-msg p').textContent = 'Memuat undangan syukuran…'; }
+    else if (/bulan-bintang|taman-mungil|domba-kecil|mihrab-emas|balon-udara|buku-dongeng|ad02[5-9]|ad030/i.test(location.pathname)) { document.title = 'Undangan Aqiqah'; document.querySelector('.u-msg p').textContent = 'Memuat undangan aqiqah…'; }</script>
   <script src="/core/engine.js"></script>
 </body>
 </html>

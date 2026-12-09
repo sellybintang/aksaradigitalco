@@ -1,4 +1,17 @@
-# Kolom Google Sheets (sheet "Klien")
+# Kolom Google Sheets
+
+Data klien dipisah **per topik**, satu tab per topik, dengan nama kolom yang sesuai kebutuhan topiknya:
+
+| Tab | Topik | Kode tema |
+|---|---|---|
+| **Klien** | Pernikahan | AD001–AD012, AD019–AD024 |
+| **Syukuran** | Syukuran Rumah Baru | AD013–AD018 |
+| **Aqiqah** | Aqiqah & Kelahiran | AD025–AD030 |
+
+Slug (alamat link) harus unik di semua tab. Website tidak perlu tahu tab mana: Apps Script mencari slug di semua tab
+dan menerjemahkan kolomnya (`TOPIK[..].peta` di `apps-script/Code.gs`). Topik baru = tambah satu entri `TOPIK` + temanya di `TEMA`.
+
+Tabel di bawah ini kolom tab **Klien** (Pernikahan); kolom tab Syukuran & Aqiqah ada di bagiannya masing-masing.
 
 Baris 1 berisi nama kolom persis seperti di bawah. Satu baris = satu klien.
 Format kolom tanggal sebagai **Teks biasa** (Format → Angka → Teks biasa).
@@ -36,27 +49,23 @@ Format kolom tanggal sebagai **Teks biasa** (Format → Angka → Teks biasa).
 
 Sheet **"Klien"** dan **"Ucapan"** dibuat otomatis dengan fungsi `siapkanSheet()` — lihat `docs/panduan-google-sheets.md`.
 
-## Syukuran Rumah Baru (AD013–AD018): arti kolom
+## Tab "Syukuran" — Syukuran Rumah Baru (AD013–AD018)
 
-Tema syukuran memakai kolom yang sama dengan pernikahan, hanya artinya berbeda. Arahkan kursor ke judul kolom
-di Sheets untuk melihat catatan ini juga.
-
-| Kolom | Isi untuk syukuran | Contoh |
+| Kolom | Isi | Contoh |
 |---|---|---|
-| `template` | AD013 … AD018 (sesuai variasi yang dibeli) | `AD018 · Syukuran · Cetak Biru` |
-| `pria_nama`, `pria_panggilan` | Bapak / tuan rumah 1 (tampil "Bp. …") | `Dimas Prasetyo`, `Dimas` |
-| `wanita_nama`, `wanita_panggilan` | Ibu / tuan rumah 2 (boleh kosong bila tuan rumah 1 orang) | `Laras Ayuningtyas`, `Laras` |
-| `pria_ortu`, `wanita_ortu`, `*_ig` | kosongkan | |
-| `akad_judul`, `akad_mulai` … `akad_maps` | acara utama | `Syukuran & Doa Bersama`, `2027-06-12 15:45` |
-| `resepsi_*` | acara kedua (opsional; kosongkan `resepsi_mulai` bila tidak ada) | `Ramah Tamah & Makan Malam` |
-| `foto_sampul` | foto rumah (opsional: tanpa foto tetap tampil ilustrasi) | |
-| `foto_berdua` | foto keluarga (opsional) | |
+| `slug`, `template`, `status`, `aktif_sampai` | sama seperti pernikahan | `keluarga-dimas`, `AD018 · Cetak Biru` |
+| `bapak_nama`, `bapak_panggilan`, `bapak_foto` | Bapak / tuan rumah 1 (tampil "Bp. …") | `Dimas Prasetyo`, `Dimas` |
+| `ibu_nama`, `ibu_panggilan`, `ibu_foto` | Ibu / tuan rumah 2 (boleh kosong) | `Laras Ayuningtyas`, `Laras` |
+| `acara1_judul`, `acara1_mulai` … `acara1_maps` | acara utama | `Syukuran & Doa Bersama`, `2027-06-12 15:45` |
+| `acara2_*` | acara kedua (opsional; kosongkan `acara2_mulai` bila tidak ada) | `Ramah Tamah & Makan Malam` |
+| `zona_waktu` | WIB / WITA / WIT | |
+| `kutipan`, `kutipan_sumber` | doa / ayat | `QS. Al-Mu'minun: 29` |
 | `jamuan` | daftar hidangan, dipisah `|` | `Nasi Tumpeng|Sate Ayam|Es Buah` |
-| `cerita` | perjalanan membangun rumah: `tahun|judul|isi` | `2025|Batu Pertama|…` |
-| `kutipan` | doa / ayat | `QS. Al-Mu'minun: 29` |
+| `cerita_rumah` | perjalanan membangun rumah: `tahun|judul|isi` | `2025|Batu Pertama|…` |
+| `galeri`, `foto_rumah`, `foto_keluarga` | opsional (tanpa foto rumah tetap tampil ilustrasi) | |
 | `musik` | `rumah-baru` (bawaan) atau link sendiri | |
-| `rekening`, `alamat_kado` | opsional, sama seperti pernikahan | |
 
+Tanpa amplop digital (di syukuran, tuan rumah yang menjamu tamu).
 Jam acara otomatis diberi keterangan waktu salat (mis. 15:45 → *Ba'da Ashar*) di tema yang mendukung.
 
 ## Tampilan undangan
@@ -74,9 +83,9 @@ Kolom foto (`pria_foto`, `wanita_foto`, `foto_sampul`, `foto_berdua`, `galeri`) 
 menjadi gambar/audio. Link langsung lain (Cloudinary, dll.) dan alamat pendek file di situs (`/assets/music/cipaa.mp3`,
 `/demo-data/img-private/bp-01.jpg`) juga bisa.
 
-## Baris demo katalog (ad001 … ad018)
+## Baris demo katalog (ad001 … ad030)
 
-Demo per produk juga berupa baris di sheet Klien: slug = kode SKU huruf kecil (`ad011`), template = SKU (`AD011`),
+Demo per produk juga berupa baris di tab topiknya (Klien / Syukuran / Aqiqah): slug = kode SKU huruf kecil (`ad011`), template = SKU (`AD011`),
 `aktif_sampai` = `2099-12-31`. Link demo: `…/aksaradigitalco/ad011`. Foto, musik, nama & ucapan contoh cukup diubah di Sheets.
 RSVP di link demo tidak dicatat. Baris demo diisi sekali dengan fungsi `imporDemo()` di Apps Script
 (sumber: `demo-data/sheet-demo.json`, dibuat dengan `node tools/sheet-demo.js`); fungsi ini hanya menambah slug yang belum ada.
@@ -86,19 +95,45 @@ Bila baris demo belum ada / Sheets gagal dimuat, website memakai data demo bawaa
 
 Jalankan `pasangPilihan()` sekali dari editor Apps Script (juga otomatis di `siapkanSheet()` dan `imporDemo()`). Hasilnya:
 
-| Kolom Klien | Pilihan | Wajib dari daftar? |
+| Kolom | Pilihan | Wajib dari daftar? |
 |---|---|---|
-| `template` | `AD001 · Analog Story` … `AD012 · Danau Kembang Api`, `AD013 · Syukuran · Rumah Baru` … `AD018 · Syukuran · Cetak Biru`, `AD019 · Kebun Teh` … `AD024 · Minimalis Monokrom` | ya |
+| `template` | hanya tema topik tab itu (daftar `tema_nikah`, `tema_syukuran`, `tema_aqiqah` di tab Pilihan) | ya |
 | `status` | `aktif`, `draft` | ya |
 | `zona_waktu` | `WIB`, `WITA`, `WIT` | ya |
-| `tanpa_foto` | `ya`, `tidak` | ya |
-| `musik` | nama musik bawaan (`cipaa`, `srie-wedding`, …) | tidak — boleh tempel link Google Drive |
-| `akad_judul`, `resepsi_judul` | Akad Nikah, Pemberkatan Nikah, Resepsi Pernikahan, Ngunduh Mantu, …, Syukuran & Doa Bersama, Pengajian, Ramah Tamah, Open House | tidak — boleh ketik sendiri |
+| `tanpa_foto` (Klien) | `ya`, `tidak` | ya |
+| `musik` | musik bawaan topik itu (`musik_nikah`, `musik_syukuran`, `musik_aqiqah`) | tidak — boleh tempel link Google Drive |
+| `akad_judul`/`resepsi_judul` (Klien), `acara1_judul`/`acara2_judul` (Syukuran, Aqiqah) | judul acara topik itu (`judul_nikah`, …) | tidak — boleh ketik sendiri |
 | `_paket` | Dengan Foto, Tanpa Foto, DEMO | tidak |
 
-- Daftar pilihan ada di tab **Pilihan** dan boleh ditambah sendiri (mis. tema baru `AD012 · Nama Tema`, musik baru) —
+- Daftar pilihan ada di tab **Pilihan** dan boleh ditambah sendiri (mis. tema baru di kolom `tema_aqiqah`, musik baru) —
   dropdown langsung ikut. Tema baru tetap perlu didaftarkan juga di `config.js` → `sku`.
 - Website hanya membaca kode tema (`AD011`), jadi label di belakang kode boleh berbeda.
 - Musik cukup nama file di `assets/music/` tanpa `.mp3`.
 - Kepala kolom (baris 1) diberi catatan format: arahkan kursor ke sel judul kolom untuk melihatnya.
 - Kolom yang belum ada di sheet (mis. `zona_waktu`) otomatis ditambahkan di ujung kanan.
+
+## Tab "Aqiqah" — Aqiqah & Kelahiran (AD025–AD030)
+
+| Kolom | Isi | Contoh |
+|---|---|---|
+| `slug`, `template`, `status`, `aktif_sampai` | sama seperti pernikahan | `aqiqah-arsyila`, `AD025 · Bulan Bintang` |
+| `anak_nama`, `anak_panggilan` | nama si kecil | `Arsyila Naura Rahmani`, `Syila` |
+| `anak_lahir` | tanggal & jam lahir (jam boleh kosong) | `2027-01-10 04:30` |
+| `anak_keterangan` | opsional: anak ke-, berat & panjang. Kata *Putra/Putri* menentukan "Putra dari"/"Putri dari" | `Putri pertama · 3,2 kg · 49 cm` |
+| `anak_arti` | opsional: arti / doa di balik nama | `Anak perempuan yang lembut dan penuh rahmat` |
+| `foto_bayi` | opsional: foto si kecil (kosong → ilustrasi) | |
+| `ayah_nama`, `ayah_panggilan`, `ayah_foto` | Ayah | `Fajar Ramadhan`, `Fajar` |
+| `ibu_nama`, `ibu_panggilan`, `ibu_foto` | Ibu | `Nisa Rahmawati`, `Nisa` |
+| `acara1_*` | acara utama (judul kosong → "Tasyakuran Aqiqah") | `Tasyakuran Aqiqah`, `2027-02-07 10:00` |
+| `acara2_*` | acara kedua (opsional), mis. `Ramah Tamah` | |
+| `zona_waktu`, `kutipan`, `kutipan_sumber` | doa untuk anak | `QS. Ibrahim: 40` |
+| `jamuan` | opsional: daftar hidangan, dipisah `|` | `Gulai Kambing|Sate Kambing|Es Buah` |
+| `cerita`, `galeri`, `foto_keluarga` | opsional | |
+| `musik` | `aqiqah` (bawaan) atau link sendiri | |
+| `rekening`, `alamat_kado` | opsional: tampil sebagai "Kado untuk Si Kecil" | `BSI|7123456789|Fajar Ramadhan` |
+
+## Memindahkan baris lama
+
+Baris syukuran yang dulu ditulis di tab Klien (format lama: `pria_*` = Bapak, `akad_*` = acara 1) tetap bisa dibuka.
+Untuk merapikannya, jalankan fungsi `pindahkanKeTabTopik()` sekali: baris AD013–AD030 di tab Klien dipindah ke tab
+topiknya dengan nama kolom yang sesuai.

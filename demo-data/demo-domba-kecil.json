@@ -1,0 +1,52 @@
+{
+  "slug": "demo-domba-kecil",
+  "template": "39-domba-kecil",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Muhammad Rafa Alfarizqi",
+  "anak_panggilan": "Rafa",
+  "anak_lahir": "2027-01-10 04:30",
+  "anak_keterangan": "Putra pertama · 3,2 kg · 49 cm",
+  "anak_arti": "Anak laki-laki yang terpuji, membawa kebahagiaan, dan dilimpahi rezeki yang baik.",
+  "anak_foto": "",
+  "pria_nama": "Arif Hidayat",
+  "pria_panggilan": "Arif",
+  "wanita_nama": "Salsabila Putri",
+  "wanita_panggilan": "Salsa",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Tasyakuran Aqiqah",
+  "akad_mulai": "2027-02-07 09:00",
+  "akad_selesai": "2027-02-07 11:30",
+  "akad_tempat": "Kediaman Keluarga Bp. Arif Hidayat",
+  "akad_alamat": "Jl. Melati Hijau No. 12, Perumahan Taman Sari, Sleman, Yogyakarta",
+  "resepsi_judul": "Ramah Tamah & Santap Siang",
+  "resepsi_mulai": "2027-02-07 12:00",
+  "resepsi_selesai": "2027-02-07 14:00",
+  "resepsi_tempat": "Kediaman Keluarga Bp. Arif Hidayat",
+  "resepsi_alamat": "Jl. Melati Hijau No. 12, Perumahan Taman Sari, Sleman, Yogyakarta",
+  "kutipan": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyenang hati (kami), dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+  "kutipan_sumber": "QS. Al-Furqan: 74",
+  "cerita": "Mei 2026|Kabar Bahagia|Dua garis kecil yang membuat kami menangis haru. Sejak hari itu, setiap doa kami selalu menyebut namamu.\nJanuari 2027|Hari Kelahiran|Subuh yang tenang, tangis pertamamu memecah sunyi. Alhamdulillah, ibu dan Rafa sehat.\nFebruari 2027|Aqiqah Rafa|Dengan dua ekor kambing, kami menunaikan aqiqah sebagai wujud syukur atas karunia-Nya.",
+  "jamuan": "Gulai Kambing|Sate Kambing|Tongseng|Nasi Putih & Acar|Aneka Kue Basah|Es Buah Segar",
+  "rekening": "BSI|7123456789|Arif Hidayat\nBCA|8890123456|Salsabila Putri",
+  "alamat_kado": "Jl. Melati Hijau No. 12, Perumahan Taman Sari, Sleman, Yogyakarta 55581",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Bude Ratna",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat datang ke dunia, Rafa sayang. Semoga tumbuh menjadi anak yang saleh, sehat, dan berbakti kepada orang tua."
+    },
+    {
+      "nama": "Ustadz Hasan",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallahu laka fil mauhubi laka. Semoga menjadi penyejuk mata dan kebanggaan keluarga di dunia dan akhirat."
+    },
+    {
+      "nama": "Dewi & Fajar",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Ikut bahagia! Semoga Rafa jadi anak yang ceria, pintar, dan selalu dalam lindungan Allah."
+    }
+  ]
+}

@@ -27,7 +27,8 @@
     const m = Object.assign(base, extra, { id, layar: Object.assign({}, base.layar, extra.layar) });
     // contoh link mengikuti nama panggilan mempelai di data demo
     try { const d = await (await fetch(`/demo-data/${m.demo}.json`)).json(); const k = (x) => String(x || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
-      if (d.pria_panggilan && d.wanita_panggilan) m.slugContoh = k(d.pria_panggilan) + '-' + k(d.wanita_panggilan); } catch (e) { /* pakai bawaan */ }
+      if (d.anak_panggilan) m.slugContoh = 'aqiqah-' + k(d.anak_panggilan);   // aqiqah: link memakai nama si kecil
+      else if (d.pria_panggilan && d.wanita_panggilan) m.slugContoh = k(d.pria_panggilan) + '-' + k(d.wanita_panggilan); } catch (e) { /* pakai bawaan */ }
     return m;
   };
 

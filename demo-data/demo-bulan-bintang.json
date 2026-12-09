@@ -1,0 +1,52 @@
+{
+  "slug": "demo-bulan-bintang",
+  "template": "37-bulan-bintang",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Aira Nur Kamila",
+  "anak_panggilan": "Aira",
+  "anak_lahir": "2027-01-10 04:30",
+  "anak_keterangan": "Putri pertama · 3,2 kg · 49 cm",
+  "anak_arti": "Aira: hembusan angin yang lembut · Nur: cahaya · Kamila: sempurna. Semoga tumbuh menjadi pribadi yang lembut, menjadi cahaya bagi sekitarnya, dan sempurna akhlaknya.",
+  "anak_foto": "",
+  "pria_nama": "Fajar Ramadhan",
+  "pria_panggilan": "Fajar",
+  "wanita_nama": "Laila Kusumawati",
+  "wanita_panggilan": "Laila",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Tasyakuran Aqiqah",
+  "akad_mulai": "2027-01-16 09:00",
+  "akad_selesai": "2027-01-16 11:00",
+  "akad_tempat": "Kediaman Bapak Fajar Ramadhan",
+  "akad_alamat": "Jl. Melati Indah No. 8, Perumahan Taman Sari, Sleman, Yogyakarta",
+  "resepsi_judul": "Ramah Tamah & Makan Siang",
+  "resepsi_mulai": "2027-01-16 11:30",
+  "resepsi_selesai": "2027-01-16 14:00",
+  "resepsi_tempat": "Kediaman Bapak Fajar Ramadhan",
+  "resepsi_alamat": "Jl. Melati Indah No. 8, Perumahan Taman Sari, Sleman, Yogyakarta",
+  "kutipan": "Ya Tuhanku, jadikanlah aku dan anak cucuku orang yang tetap melaksanakan salat. Ya Tuhan kami, perkenankanlah doaku.",
+  "kutipan_sumber": "QS. Ibrahim: 40",
+  "cerita": "Mei 2026|Kabar Bahagia|Dua garis kecil yang membuat kami bersujud syukur: Allah menitipkan amanah yang telah lama kami nantikan.\nSembilan Bulan|Menanti dengan Doa|Setiap malam kami bacakan doa & lantunan shalawat, menunggu hari pertemuan dengan buah hati kami.\n10 Januari 2027|Hari yang Dinanti|Menjelang subuh, tangis pertama Aira memenuhi ruangan. Alhamdulillah, ibu & bayi sehat.",
+  "jamuan": "Nasi Kebuli Kambing|Gulai Kambing|Sate Kambing|Acar & Emping|Aneka Kue Basah|Es Buah",
+  "rekening": "BSI|7123456789|Fajar Ramadhan",
+  "alamat_kado": "",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Eyang Sri",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat datang ke dunia, cucuku Aira. Semoga menjadi anak salehah, sehat, dan menjadi penyejuk hati ayah & bunda."
+    },
+    {
+      "nama": "Tante Rina & Om Bayu",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallahu fii auladikum. Semoga Aira tumbuh cerdas, berbakti, dan selalu dalam lindungan Allah."
+    },
+    {
+      "nama": "Keluarga Pak Darto",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas kelahiran putri pertamanya. Semoga menjadi anak yang lembut hatinya dan terang jalannya."
+    }
+  ]
+}

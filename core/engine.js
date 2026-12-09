@@ -78,7 +78,7 @@
       const st = parseDate(e.start); if (!st) return '#';
       const en = parseDate(e.end) || new Date(st.getTime() + 2 * 3600e3);
       const f = (x) => `${x.getFullYear()}${pad(x.getMonth() + 1)}${pad(x.getDate())}T${pad(x.getHours())}${pad(x.getMinutes())}00`;
-      const p = new URLSearchParams({ action: 'TEMPLATE', text: `${e.title} ${d.groom.nick} & ${d.bride.nick}`, dates: `${f(st)}/${f(en)}`, location: [e.place, e.address].filter(Boolean).join(', '), ctz: ZONA[e.tz] || CFG.timezone });
+      const p = new URLSearchParams({ action: 'TEMPLATE', text: d.child && d.child.nick ? `${e.title} ${d.child.nick}` : `${e.title} ${d.groom.nick} & ${d.bride.nick}`, dates: `${f(st)}/${f(en)}`, location: [e.place, e.address].filter(Boolean).join(', '), ctz: ZONA[e.tz] || CFG.timezone });
       return 'https://calendar.google.com/calendar/render?' + p.toString();
     },
     img(url, alt, cls, fallbackText) {
@@ -104,6 +104,8 @@
       gifts: split(r.rekening, /\r?\n/).map((l) => { const [bank, number, name] = l.split('|').map((s) => (s || '').trim()); return { bank, number, name }; }).filter((g) => g.number),
       giftAddress: r.alamat_kado || '',
       dishes: split(r.jamuan, /[\r\n|]+/),   // opsional: daftar hidangan/jamuan (dipakai tema syukuran)
+      // Aqiqah / kelahiran: data anak (pria_* = Ayah, wanita_* = Ibu). Kosong di undangan pernikahan & syukuran.
+      child: { name: r.anak_nama || '', nick: r.anak_panggilan || (r.anak_nama || '').split(' ')[0], born: r.anak_lahir || '', info: r.anak_keterangan || '', meaning: r.anak_arti || '', photo: media(r.anak_foto) },
       cover: media(r.foto_sampul), couplephoto: media(r.foto_berdua), music: /^(-|tidak|tanpa)$/i.test(String(r.musik || '').trim()) ? '' : media(r.musik, 'audio'),
       noMusic: /^(-|tidak|tanpa)$/i.test(String(r.musik || '').trim()),   // "-" / "tidak" = tanpa musik
       photoCredit: r.kredit_foto || '',
@@ -509,7 +511,7 @@
     } else if (!d.noMusic && !d.music) d.music = media(meta.musik || CFG.musikDefault || '', 'audio');
     // Judul tab: pernikahan (bawaan) atau acara lain dari meta.json "acara", mis. "Syukuran Rumah Baru"
     const names = [d.groom.nick, d.bride.nick].filter(Boolean).join(' & ');
-    document.title = meta.acara ? `${meta.acara} · Keluarga ${names}` : `The Wedding of ${names}`;
+    document.title = meta.acara && d.child.name ? `${meta.acara} · ${d.child.name}` : meta.acara ? `${meta.acara} · Keluarga ${names}` : `The Wedding of ${names}`;
     document.body.dataset.theme = theme;
     app.innerHTML = Theme.render(d, h);
     setupMusic(app, d);

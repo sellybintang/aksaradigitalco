@@ -1,0 +1,52 @@
+{
+  "slug": "demo-balon-udara",
+  "template": "41-balon-udara",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Muhammad Al-Fatih Arrasyid",
+  "anak_panggilan": "Fatih",
+  "anak_lahir": "2027-01-10 04:30",
+  "anak_keterangan": "Putra pertama · 3,2 kg · 49 cm",
+  "anak_arti": "Muhammad (yang terpuji), Al-Fatih (sang pembuka), Arrasyid (yang mendapat petunjuk). Semoga tumbuh menjadi pribadi terpuji yang membuka jalan kebaikan dan selalu dalam petunjuk Allah.",
+  "anak_foto": "",
+  "pria_nama": "Rizky Ananda Putra",
+  "pria_panggilan": "Rizky",
+  "wanita_nama": "Salsabila Nur Aini",
+  "wanita_panggilan": "Salsa",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Tasyakuran Aqiqah",
+  "akad_mulai": "2027-01-16 09:00",
+  "akad_selesai": "2027-01-16 11:00",
+  "akad_tempat": "Kediaman Bapak Rizky Ananda",
+  "akad_alamat": "Jl. Cempaka Biru No. 8, Perumahan Taman Sari, Sleman, Yogyakarta",
+  "resepsi_judul": "Ramah Tamah & Makan Siang",
+  "resepsi_mulai": "2027-01-16 11:00",
+  "resepsi_selesai": "2027-01-16 13:00",
+  "resepsi_tempat": "Kediaman Bapak Rizky Ananda",
+  "resepsi_alamat": "Jl. Cempaka Biru No. 8, Perumahan Taman Sari, Sleman, Yogyakarta",
+  "kutipan": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyenang hati (kami), dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+  "kutipan_sumber": "QS. Al-Furqan: 74",
+  "cerita": "April 2026|Kabar Bahagia|Dua garis yang kami nantikan akhirnya datang. Sejak hari itu, setiap doa kami selipkan nama calon buah hati.\n10 Januari 2027|Hari yang Dinanti|Menjelang subuh, tangis pertama Fatih memenuhi ruangan. Alhamdulillah, ibu dan bayi sehat.\n16 Januari 2027|Tasyakuran Aqiqah|Di hari ketujuh, kami bersyukur bersama keluarga, tetangga & sahabat.",
+  "jamuan": "Gulai Kambing|Sate Kambing|Nasi Kebuli|Acar Segar|Puding Susu|Es Buah",
+  "rekening": "BSI|7123456789|Rizky Ananda Putra",
+  "alamat_kado": "Jl. Cempaka Biru No. 8, Perumahan Taman Sari, Sleman, Yogyakarta 55581",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Eyang Putri Sri",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallahu fiik, cucu Eyang. Semoga Fatih tumbuh sehat, shalih, dan menjadi penyejuk hati ayah ibunya."
+    },
+    {
+      "nama": "Tante Dewi & Om Fajar",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelahiran Fatih! Semoga menjadi anak yang cerdas, berbakti, dan selalu dalam lindungan Allah."
+    },
+    {
+      "nama": "Keluarga Pak Harun",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Ikut bahagia, semoga Fatih jadi anak yang membanggakan dan membawa banyak kebaikan untuk sekitarnya. Aamiin."
+    }
+  ]
+}

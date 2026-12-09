@@ -10,8 +10,8 @@ const os = require('os');
 const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
-const PORT = 5198;
-const DEBUG_PORT = 9334;
+const PORT = Number(process.env.RENDER_PORT) || 5198;
+const DEBUG_PORT = Number(process.env.DEBUG_PORT) || 9334;
 const VIEW = { w: 360, h: 640, scale: 3 };      // -> 1080x1920
 const SECTIONS = ['hero', 'couple', 'countdown', 'events', 'maps', 'gallery', 'story', 'rsvp', 'gift', 'wishes'];
 

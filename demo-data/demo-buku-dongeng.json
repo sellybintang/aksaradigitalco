@@ -1,0 +1,52 @@
+{
+  "slug": "demo-buku-dongeng",
+  "template": "42-buku-dongeng",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Aisyah Kirana Putri",
+  "anak_panggilan": "Kirana",
+  "anak_lahir": "2027-01-10 04:30",
+  "anak_keterangan": "Putri pertama · 3,2 kg · 49 cm",
+  "anak_arti": "Perempuan yang hidup penuh berkah, bercahaya indah, dan menjadi kebanggaan keluarga.",
+  "anak_foto": "",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "pria_nama": "Raditya Pratama",
+  "pria_panggilan": "Radit",
+  "wanita_nama": "Salsabila Anindya",
+  "wanita_panggilan": "Salsa",
+  "akad_judul": "Tasyakuran Aqiqah",
+  "akad_mulai": "2027-02-07 09:00",
+  "akad_selesai": "2027-02-07 11:30",
+  "akad_tempat": "Kediaman Bp. Raditya Pratama",
+  "akad_alamat": "Jl. Melati Indah No. 8, Perumahan Taman Asri, Yogyakarta",
+  "resepsi_judul": "Ramah Tamah & Makan Siang",
+  "resepsi_mulai": "2027-02-07 12:00",
+  "resepsi_selesai": "2027-02-07 14:00",
+  "resepsi_tempat": "Kediaman Bp. Raditya Pratama",
+  "resepsi_alamat": "Jl. Melati Indah No. 8, Perumahan Taman Asri, Yogyakarta",
+  "kutipan": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan kami sebagai penyejuk hati, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+  "kutipan_sumber": "QS. Al-Furqan: 74",
+  "cerita": "Mei 2026|Kabar Bahagia|Dua garis kecil membuat kami menangis haru. Sejak hari itu, setiap doa kami selalu menyebut namamu.\nSeptember 2026|Tendangan Pertama|Kamu mulai menyapa dari dalam perut. Ayah rajin membacakan dongeng sebelum tidur.\nJanuari 2027|Halo, Dunia!|Subuh yang tenang, tangis pertamamu terdengar. Alhamdulillah, kisah baru kami dimulai.",
+  "jamuan": "Nasi Kebuli|Gulai Kambing|Sate Kambing|Acar & Sambal|Aneka Kue Tradisional|Es Teh Manis",
+  "rekening": "BSI|7123456789|Raditya Pratama",
+  "alamat_kado": "",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Eyang Putri",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat datang cucu Eyang yang cantik. Semoga jadi anak salehah, sehat, dan berbakti pada orang tua."
+    },
+    {
+      "nama": "Tante Laras & Om Bima",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah! Semoga Kirana tumbuh ceria dan selalu dalam lindungan Allah."
+    },
+    {
+      "nama": "Dewi (teman kantor Salsa)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Ikut bahagia! Semoga si kecil jadi penyejuk hati keluarga, aamiin."
+    }
+  ]
+}

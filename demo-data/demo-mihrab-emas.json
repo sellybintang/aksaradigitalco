@@ -1,0 +1,45 @@
+{
+  "slug": "demo-mihrab-emas",
+  "template": "40-mihrab-emas",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Muhammad Hafidz Al-Fatih",
+  "anak_panggilan": "Hafidz",
+  "anak_lahir": "2027-01-10 04:30",
+  "anak_keterangan": "Putra pertama · 3,2 kg · 49 cm",
+  "anak_arti": "Penjaga yang terpuji dan sang pembuka kebaikan; semoga kelak menjadi penjaga Al-Qur'an yang membuka pintu-pintu kebaikan.",
+  "anak_foto": "",
+  "pria_nama": "Ahmad Rizki Ramadhan",
+  "pria_panggilan": "Rizki",
+  "wanita_nama": "Annisa Fitri Lestari",
+  "wanita_panggilan": "Annisa",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Tasyakuran Aqiqah",
+  "akad_mulai": "2027-01-24 15:45",
+  "akad_selesai": "2027-01-24 17:30",
+  "akad_tempat": "Kediaman Bapak Ahmad Rizki",
+  "akad_alamat": "Jl. Melati Indah No. 8, Perumahan Taman Sari, Yogyakarta",
+  "kutipan": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan sebagai penyenang hati kami, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+  "kutipan_sumber": "QS. Al-Furqan: 74",
+  "jamuan": "Nasi Kebuli|Gulai Kambing|Sate Kambing|Acar & Sambal|Aneka Kue Basah|Es Buah",
+  "rekening": "BSI|7123456789|Ahmad Rizki Ramadhan",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Ustadzah Halimah",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallahu laka fil mauhubi laka. Semoga Hafidz tumbuh menjadi anak yang shalih, berbakti dan menjadi penyejuk hati ayah bundanya."
+    },
+    {
+      "nama": "Om Fajar & Tante Dewi",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelahiran Hafidz! Semoga sehat selalu dan menjadi kebanggaan keluarga."
+    },
+    {
+      "nama": "Rina (teman kantor)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Ikut bahagia, Annisa! Semoga dedek Hafidz jadi anak yang cerdas dan penyayang. Aamiin."
+    }
+  ]
+}
