@@ -211,7 +211,15 @@ function imporDemo() {
   if (tambah.length) {
     const rg = sh.getRange(sh.getLastRow() + 1, 1, tambah.length, head.length);
     rg.setNumberFormat('@');   // semua teks biasa: tanggal, nomor rekening, dll. tidak diubah otomatis
-    rg.setValues(tambah.map((r) => head.map((h) => (r[h] == null ? '' : String(r[h])))));
+    // dropdown wajib (template, status, …) menolak isian di luar daftar → lepas dulu, dipasang lagi oleh pasangPilihan()
+    rg.clearDataValidations();
+    const isi = (r, h) => {
+      const v = r[h] == null ? '' : String(r[h]);
+      if (h === 'template') { const t = TEMA.find((x) => x[0] === v.toUpperCase()); return t ? label_(t) : v; }   // "AD013" → "AD013 · Syukuran · Rumah Baru"
+      if (h === 'musik') return v.replace(/^\/assets\/music\/([\w-]+)\.mp3$/i, '$1');
+      return v;
+    };
+    rg.setValues(tambah.map((r) => head.map((h) => isi(r, h))));
   }
   // ucapan contoh: hanya untuk slug yang belum punya ucapan sama sekali
   const uc = sheet_(SHEET_UCAPAN, ['waktu', 'slug', 'nama', 'kehadiran', 'jumlah', 'ucapan']);

@@ -62,6 +62,9 @@ const PRODUK = {
   'rumah/kunci/df': '28-kunci-rumah',
   'rumah/jawa/df': '29-griya-anyar',
   'rumah/biru/df': '30-cetak-biru',
+  'kebun/hijau/df': '31-kebun-teh',
+  'pesisir/senja/df': '32-pesisir-senja',
+  'kerajaan/biru/df': '33-surat-kerajaan',
 };
 
 // keunikan tiap tema (untuk deskripsi)
@@ -85,6 +88,9 @@ const KHAS = {
   '28-kunci-rumah': ['Gaya retro ceria: krem bertabur titik terrazzo, koral, hijau toska & kuning mustard', 'Tombol "Putar Kunci": kunci berkepala rumah berputar, lalu undangan terbuka dari lubang kunci', 'Nama tamu, tuan rumah & kartu acara bergaya gantungan kunci', 'Cocok untuk syukuran pagi/siang & pengajian, tanpa amplop digital'],
   '29-griya-anyar': ['Nuansa Jawa: batik kawung cokelat sogan & emas dengan ilustrasi rumah joglo', 'Tombol "Buka Undangan": dua panel batik bergeser membuka seperti gerbang kayu', "Keterangan waktu otomatis (mis. Ba'da Ashar), hitung mundur belah ketupat & menu kenduri dalam tampah", 'Cocok untuk selamatan, kenduri & pengajian rumah baru, tanpa amplop digital'],
   '30-cetak-biru': ['Gaya gambar arsitek: kertas cetak biru bergaris kisi dengan aksen kuning pensil', 'Rumah tergambar sendiri garis demi garis, lalu berwarna saat tombol "Buka Denah" ditekan', "Nama tamu di kotak keterangan gambar, keterangan waktu otomatis (mis. Ba'da Ashar) & cerita tahap pembangunan", 'Cocok untuk syukuran rumah baru keluarga muda yang suka gaya modern & unik, tanpa amplop digital'],
+  '31-kebun-teh': ['Nuansa perkebunan teh berkabut pagi: hijau daun, sage, krem & emas lembut', 'Sampul ilustrasi bukit teh bertingkat: kabut menipis lalu bukit muncul lapis demi lapis', 'Bingkai foto melengkung (arch), cangkir teh mengepul di hitung mundur', 'Kartu amplop digital hijau dengan ranting daun teh, tetap cantik tanpa foto'],
+  '32-pesisir-senja': ['Nuansa pantai saat matahari terbenam: jingga, koral, lavender & malam berbintang', 'Sampul ilustrasi matahari tenggelam, ombak bergulung & pohon kelapa yang bergerak', 'Kartu transparan ala vellum & bingkai foto melengkung (arch)', 'Halaman berganti dari senja ke malam berbintang, cocok untuk pernikahan pantai / outdoor'],
+  '33-surat-kerajaan': ['Sampul amplop bersegel lilin merah berinisial mempelai, nama tamu tertulis di amplop', 'Animasi buka surat: segel pecah, tutup amplop terbuka & surat keluar dari amplop', 'Isi berupa lembaran surat kerajaan bermahkota emas dengan tepi kertas sobek & pita', 'Warna biru dongker kerajaan, emas antik & gading, mewah dan klasik'],
   '09-celestial': ['Langit malam berbintang yang berkelip', 'Peta bintang berbentuk hati, unik untuk setiap pasangan', 'Fase bulan asli pada malam pernikahan Anda', 'Efek melesat ke bintang saat undangan dibuka'],
 };
 
