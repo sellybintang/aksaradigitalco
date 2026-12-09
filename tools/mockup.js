@@ -213,8 +213,8 @@
           <div><small>${kecil}</small><h1>Pilih Tema<br>Favoritmu</h1></div>
           <div class="kl-seal"><b>${n}</b><span>Tema<br>${BUN ? 'Pilihan' : 'Premium'}</span></div>
         </header>
-        <div class="kl-grid">${metas.map((m, i) => `
-          <figure class="${i >= 4 ? 'kl-r2' : ''}">${screen(m, 'cover', .3, { phone: true })}${label(m)}</figure>`).join('')}
+        <div class="kl-grid${n <= 3 ? ' kl-grid--few' : ''}">${metas.map((m, i) => `
+          <figure class="${i >= 4 ? 'kl-r2' : ''}">${screen(m, 'cover', n <= 3 ? .56 : .3, { phone: true })}${label(m)}</figure>`).join('')}
         </div>
         ${ungChips('kl-ung--grid')}
         <footer class="kl-grid-foot">${LBL.map(esc).join(' · ')} ${brand ? '· ' + brand : ''}</footer>`,

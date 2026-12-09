@@ -52,6 +52,17 @@ window.UNDANGAN_CONFIG = {
         keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
         slug: 'syukuran-keluarga',                        // contoh link di gambar Nama Tamu
       },
+      // koleksi tema pernikahan baru (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel pernikahan
+      pernikahan: {
+        nama: 'Pernikahan Premium',
+        themes: ['31-kebun-teh', '32-pesisir-senja', '33-surat-kerajaan'],
+        basis: '31-kebun-teh',
+        tamu: ['32-pesisir-senja', '33-surat-kerajaan'],
+        fitur: [['31-kebun-teh', 'events'], ['33-surat-kerajaan', 'cover'], ['32-pesisir-senja', 'couple']],
+        order: '33-surat-kerajaan',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'raka-nadia',
+      },
     },
     koleksi: ['01-boarding-pass', '03-analog-story', '08-cinema-premiere', '13-japandi', '15-cafe-menu', '18-arabesque', '09-celestial'],
     proses: '1×24 jam',   // lama pengerjaan maksimal, tampil di gambar "Cara Order"

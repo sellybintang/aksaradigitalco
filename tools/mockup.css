@@ -116,6 +116,7 @@ small { display: block; font-family: var(--f-label); font-size: 17px; letter-spa
 .kl-seal b { font: 800 58px/1 'Playfair Display', serif; }
 .kl-seal span { font: 600 14px/1.2 'Inter', sans-serif; letter-spacing: .14em; text-transform: uppercase; }
 .kl-grid { position: absolute; left: 0; right: 0; top: 250px; display: flex; flex-wrap: wrap; justify-content: center; gap: 22px 34px; padding: 0 200px; }
+.kl-grid--few { top: 236px; padding: 0 40px; gap: 22px 28px; }
 .kl-grid figure { display: flex; flex-direction: column; align-items: center; }
 .kl-grid .ph { --bz: 8px; }
 .kl-grid-foot { position: absolute; left: 0; right: 0; bottom: 34px; text-align: center; font: 500 18px 'Inter', sans-serif; letter-spacing: .06em; color: rgba(246,241,232,.65); }
