@@ -66,6 +66,28 @@ window.UNDANGAN_CONFIG = {
         keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
         slug: 'raka-nadia',
       },
+      // produk gabungan "Modern & Kreatif" (AD001–AD005, AD007): node tools/render-mockups.js bundel modern
+      modern: {
+        nama: 'Modern & Kreatif',
+        themes: ['03-analog-story', '01-boarding-pass', '08-cinema-premiere', '13-japandi', '15-cafe-menu', '09-celestial'],
+        basis: '13-japandi',
+        tamu: ['15-cafe-menu', '01-boarding-pass'],
+        fitur: [['08-cinema-premiere', 'events'], ['09-celestial', 'cover'], ['03-analog-story', 'couple']],
+        order: '01-boarding-pass',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'raka-nadia',
+      },
+      // produk gabungan "Elegan, Adat & Islami" (AD006, AD008–AD012): node tools/render-mockups.js bundel adat
+      adat: {
+        nama: 'Elegan, Adat & Islami',
+        themes: ['18-arabesque', '19-nusantara', '21-prambanan', '22-taman-istana', '23-lembah-wisteria', '24-danau-kembang-api'],
+        basis: '22-taman-istana',
+        tamu: ['18-arabesque', '19-nusantara'],
+        fitur: [['21-prambanan', 'events'], ['24-danau-kembang-api', 'cover'], ['23-lembah-wisteria', 'couple']],
+        order: '21-prambanan',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'raka-nadia',
+      },
     },
     koleksi: ['01-boarding-pass', '03-analog-story', '08-cinema-premiere', '13-japandi', '15-cafe-menu', '18-arabesque', '09-celestial'],
     proses: '1×24 jam',   // lama pengerjaan maksimal, tampil di gambar "Cara Order"

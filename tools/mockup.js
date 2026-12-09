@@ -185,8 +185,8 @@
     const n = metas.length;
     const judul = BUN ? `${n} Pilihan Tema` : `${n} Tema Premium`;
     const label = (m) => `<span class="kl-name">${esc(m.nama)}${BUN && skuOf(m.id) ? `<em>${esc(skuOf(m.id))}</em>` : ''}</span>`;
-    const UNG = BUN ? (BUN.keunggulan || (basis && basis.katalog.keunggulan) || UNG0) : UNG0;
-    const LBL = BUN && basis ? (basis.katalog.label || LBL0) : LBL0;
+    const UNG = BUN ? (BUN.keunggulan || (basis && (basis.katalog || {}).keunggulan) || UNG0) : UNG0;
+    const LBL = BUN && basis ? ((basis.katalog || {}).label || LBL0) : LBL0;
     const ungChips = (cls) => `<ul class="kl-ung ${cls || ''}">${UNG.map(([k, t]) => `<li><i>${ikonU(k)}</i>${esc(t)}</li>`).join('')}</ul>`;
     const kecil = BUN ? `Undangan Digital · ${esc(BUN.nama)}` : 'Undangan Digital · Website';
     return {
