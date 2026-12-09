@@ -18,7 +18,7 @@ tools/dev-server.js   server pratinjau lokal
 ## Daftar tema
 
 Kolom `template` di Sheets diisi **kode SKU** (sama dengan produk Shopee); daftarnya di `config.js` → `sku`.
-Link demo per produk: `/ad001` … `/ad011` (data di Google Sheets, lihat `docs/kolom-sheets.md`); demo lama `/demo-…` tetap jalan. Tema baru = kode berikutnya (AD012, dst.).
+Link demo per produk: `/ad001` … `/ad018` (data di Google Sheets, lihat `docs/kolom-sheets.md`); demo lama `/demo-…` tetap jalan. Tema baru = kode berikutnya (AD012, dst.).
 Nama folder lama (`01-boarding-pass`) tetap bisa dipakai. Versi tanpa foto: kolom `tanpa_foto` = ya.
 
 | SKU | Tema | Folder | Demo |
@@ -34,6 +34,13 @@ Nama folder lama (`01-boarding-pass`) tetap bisa dipakai. Versi tanpa foto: kolo
 | AD009 | Prambanan (+ tanpa foto) | `21-prambanan` | `/demo-prambanan` · `/demo-prambanan-tanpa-foto` |
 | AD010 | Taman Istana | `22-taman-istana` | `/demo-taman-istana` |
 | AD011 | Lembah Wisteria | `23-lembah-wisteria` | `/demo-lembah-wisteria` |
+| AD012 | Danau Kembang Api | `24-danau-kembang-api` | `/demo-danau-kembang-api` |
+| AD013 | Syukuran · Rumah Baru | `25-rumah-baru` | `/demo-rumah-baru` |
+| AD014 | Syukuran · Rumah Hangat | `26-rumah-hangat` | `/demo-rumah-hangat` |
+| AD015 | Syukuran · Cahaya Rumah | `27-cahaya-rumah` | `/demo-cahaya-rumah` |
+| AD016 | Syukuran · Kunci Rumah | `28-kunci-rumah` | `/demo-kunci-rumah` |
+| AD017 | Syukuran · Griya Anyar | `29-griya-anyar` | `/demo-griya-anyar` |
+| AD018 | Syukuran · Cetak Biru | `30-cetak-biru` | `/demo-cetak-biru` |
 | – | Simpanan (belum dijual): Vinyl Record, Art Gallery, Editorial, Atlas | `04`, `06`, `12`, `20` | `/demo-vinyl-record` dll. |
 
 Foto demo ada di `demo-data/img-private/` dan ikut di-commit (dipakai demo online).
@@ -112,5 +119,12 @@ Nama toko & domain contoh diambil dari `config.js`. Butuh Chrome atau Edge terpa
 Pratinjau satu layout di browser: `/tools/mockup.html?theme=<tema>&layout=utama|nama-tamu|fitur`.
 
 ## Menambah tema baru
+Checklist agar pengisian data di Sheets tetap jelas:
+1. Folder tema + `demo-data/demo-<nama>.json`, daftarkan kode SKU berikutnya di `config.js` → `sku`.
+2. Tambahkan baris `['ADxxx', '<folder>', '<Nama>']` di `apps-script/Code.gs` → `TEMA` (dropdown Sheets).
+3. `node tools/sheet-demo.js` → baris demo `/adxxx` untuk Sheets.
+4. Tabel SKU di README & `docs/kolom-sheets.md`.
+5. Setelah push: tempel ulang `Code.gs` di editor Apps Script, jalankan `imporDemo` (lihat `docs/panduan-google-sheets.md` → *Memperbarui*).
+
 Salin folder tema yang ada, ganti nama `nn-nama-tema`, ubah `theme.js` dan `theme.css`.
 Atribut perilaku (`data-open`, `data-rsvp`, `data-countdown`, dll.) dijelaskan di kepala `core/engine.js`.

@@ -73,6 +73,10 @@ const TEMA = [
   ['AD007', '09-celestial', 'Celestial'], ['AD008', '19-nusantara', 'Nusantara'],
   ['AD009', '21-prambanan', 'Prambanan'], ['AD010', '22-taman-istana', 'Taman Istana'],
   ['AD011', '23-lembah-wisteria', 'Lembah Wisteria'], ['AD012', '24-danau-kembang-api', 'Danau Kembang Api'],
+  // Syukuran Rumah Baru (1 produk Shopee, variasi = tema): kolom pria/wanita = tuan rumah, akad/resepsi = acara 1/2
+  ['AD013', '25-rumah-baru', 'Syukuran · Rumah Baru'], ['AD014', '26-rumah-hangat', 'Syukuran · Rumah Hangat'],
+  ['AD015', '27-cahaya-rumah', 'Syukuran · Cahaya Rumah'], ['AD016', '28-kunci-rumah', 'Syukuran · Kunci Rumah'],
+  ['AD017', '29-griya-anyar', 'Syukuran · Griya Anyar'], ['AD018', '30-cetak-biru', 'Syukuran · Cetak Biru'],
 ];
 const label_ = (t) => t[0] + ' · ' + t[2];
 // isi awal tab "Pilihan" — tab ini boleh kamu tambah sendiri (mis. tema baru, musik baru)
@@ -81,8 +85,9 @@ const PILIHAN = {
   status: ['aktif', 'draft'],
   zona_waktu: ['WIB', 'WITA', 'WIT'],
   ya_tidak: ['ya', 'tidak'],
-  musik: ['srie-wedding', 'pasuruan-sidoarjo', 'undangan-digital', 'atenaproject', 'cipaa', 'wcc-lampung', 'rona-cinta', 'senarai-vite', 'princess-draft', 'gending-manten'],
-  judul_acara: ['Akad Nikah', 'Pemberkatan Nikah', 'Resepsi Pernikahan', 'Ngunduh Mantu', 'Tasyakuran Pernikahan', "Walimatul 'Ursy", 'Unduh Mantu'],
+  musik: ['srie-wedding', 'pasuruan-sidoarjo', 'undangan-digital', 'atenaproject', 'cipaa', 'wcc-lampung', 'rona-cinta', 'senarai-vite', 'princess-draft', 'gending-manten', 'rumah-baru'],
+  judul_acara: ['Akad Nikah', 'Pemberkatan Nikah', 'Resepsi Pernikahan', 'Ngunduh Mantu', 'Tasyakuran Pernikahan', "Walimatul 'Ursy", 'Unduh Mantu',
+    'Syukuran & Doa Bersama', 'Pengajian & Doa Bersama', 'Selamatan Rumah Baru', 'Ramah Tamah', 'Ramah Tamah & Makan Malam', 'Open House'],
   paket: ['Dengan Foto', 'Tanpa Foto', 'DEMO'],
 };
 // kolom Klien → [daftar di tab Pilihan, wajib dari daftar?, keterangan]
@@ -101,10 +106,22 @@ const CATATAN = {
   aktif_sampai: 'Tanggal terakhir link bisa dibuka. Format: 2027-05-14',
   akad_mulai: 'Format: 2027-02-14 08:00', akad_selesai: 'Format: 2027-02-14 10:00',
   resepsi_mulai: 'Format: 2027-02-14 11:00', resepsi_selesai: 'Format: 2027-02-14 14:00',
-  cerita: 'Satu baris per kisah: tahun|judul|cerita (Alt+Enter untuk baris baru).',
   rekening: 'Satu baris per rekening: BANK|nomor|atas nama (Alt+Enter untuk baris baru).',
   galeri: 'Beberapa foto dipisah koma / baris baru. Boleh link Google Drive.',
-  foto_sampul: 'Link foto (boleh link share Google Drive).',
+  foto_sampul: 'Link foto (boleh link share Google Drive).\nSyukuran: foto rumah.',
+  // kolom yang artinya beda untuk tema Syukuran Rumah Baru (AD013–AD018)
+  pria_nama: 'Pernikahan: nama lengkap mempelai pria + gelar.\nSyukuran (AD013–AD018): nama BAPAK / tuan rumah 1.',
+  pria_panggilan: 'Pernikahan: panggilan mempelai pria.\nSyukuran: panggilan Bapak (tampil "Bp. …").',
+  pria_ortu: 'Pernikahan: Bapak … & Ibu … (orang tua pria).\nSyukuran: kosongkan.',
+  wanita_nama: 'Pernikahan: nama lengkap mempelai wanita + gelar.\nSyukuran (AD013–AD018): nama IBU / tuan rumah 2 (boleh kosong).',
+  wanita_panggilan: 'Pernikahan: panggilan mempelai wanita.\nSyukuran: panggilan Ibu (tampil "Ibu …").',
+  wanita_ortu: 'Pernikahan: Bapak … & Ibu … (orang tua wanita).\nSyukuran: kosongkan.',
+  akad_judul: 'Pernikahan: Akad Nikah / Pemberkatan.\nSyukuran: acara utama, mis. Syukuran & Doa Bersama.',
+  resepsi_judul: 'Pernikahan: Resepsi.\nSyukuran: acara kedua (opsional), mis. Ramah Tamah. Kosongkan resepsi_mulai bila tidak ada.',
+  foto_berdua: 'Pernikahan: foto pasangan.\nSyukuran: foto keluarga.',
+  cerita: 'Satu baris per kisah: tahun|judul|cerita (Alt+Enter untuk baris baru).\nSyukuran: perjalanan membangun rumah.',
+  jamuan: 'Khusus Syukuran: daftar hidangan, pisahkan dengan | (mis. Nasi Tumpeng|Sate Ayam|Es Buah).',
+  zona_waktu: 'WIB / WITA / WIT. Kosong = WIB.',
 };
 
 /**

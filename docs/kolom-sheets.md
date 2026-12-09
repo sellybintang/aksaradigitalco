@@ -6,7 +6,7 @@ Format kolom tanggal sebagai **Teks biasa** (Format → Angka → Teks biasa).
 | Kolom | Contoh | Keterangan |
 |---|---|---|
 | `slug` | `raka-nadia` | Alamat undangan: `domainanda.com/raka-nadia`. Huruf kecil, pakai tanda `-`, tanpa spasi |
-| `template` | `AD002` | Kode SKU tema (lihat `config.js` → `sku`: AD001 Analog Story · AD002 Boarding Pass · AD003 Cinema Premiere · AD004 Japandi · AD005 Café Menu · AD006 Arabesque · AD007 Celestial · AD008 Nusantara · AD009 Prambanan · AD010 Taman Istana · AD011 Lembah Wisteria). Nama folder (`01-boarding-pass`) juga masih bisa. |
+| `template` | `AD002` | Kode SKU tema = kode variasi di Shopee. **Pernikahan:** AD001 Analog Story · AD002 Boarding Pass · AD003 Cinema Premiere · AD004 Japandi · AD005 Café Menu · AD006 Arabesque · AD007 Celestial · AD008 Nusantara · AD009 Prambanan · AD010 Taman Istana · AD011 Lembah Wisteria · AD012 Danau Kembang Api. **Syukuran Rumah Baru:** AD013 Rumah Baru · AD014 Rumah Hangat · AD015 Cahaya Rumah · AD016 Kunci Rumah · AD017 Griya Anyar · AD018 Cetak Biru (arti kolom lihat bagian *Syukuran Rumah Baru* di bawah). Nama folder (`01-boarding-pass`) juga masih bisa. |
 | `status` | `aktif` / `draft` | `draft` = belum bisa dibuka (untuk dicek dulu) |
 | `aktif_sampai` | `2027-05-14` | Setelah tanggal ini undangan otomatis berakhir |
 | `pria_nama`, `wanita_nama` | `Raka Pradipta, S.T.` | Nama lengkap + gelar |
@@ -36,6 +36,29 @@ Format kolom tanggal sebagai **Teks biasa** (Format → Angka → Teks biasa).
 
 Sheet **"Klien"** dan **"Ucapan"** dibuat otomatis dengan fungsi `siapkanSheet()` — lihat `docs/panduan-google-sheets.md`.
 
+## Syukuran Rumah Baru (AD013–AD018): arti kolom
+
+Tema syukuran memakai kolom yang sama dengan pernikahan, hanya artinya berbeda. Arahkan kursor ke judul kolom
+di Sheets untuk melihat catatan ini juga.
+
+| Kolom | Isi untuk syukuran | Contoh |
+|---|---|---|
+| `template` | AD013 … AD018 (sesuai variasi yang dibeli) | `AD018 · Syukuran · Cetak Biru` |
+| `pria_nama`, `pria_panggilan` | Bapak / tuan rumah 1 (tampil "Bp. …") | `Dimas Prasetyo`, `Dimas` |
+| `wanita_nama`, `wanita_panggilan` | Ibu / tuan rumah 2 (boleh kosong bila tuan rumah 1 orang) | `Laras Ayuningtyas`, `Laras` |
+| `pria_ortu`, `wanita_ortu`, `*_ig` | kosongkan | |
+| `akad_judul`, `akad_mulai` … `akad_maps` | acara utama | `Syukuran & Doa Bersama`, `2027-06-12 15:45` |
+| `resepsi_*` | acara kedua (opsional; kosongkan `resepsi_mulai` bila tidak ada) | `Ramah Tamah & Makan Malam` |
+| `foto_sampul` | foto rumah (opsional: tanpa foto tetap tampil ilustrasi) | |
+| `foto_berdua` | foto keluarga (opsional) | |
+| `jamuan` | daftar hidangan, dipisah `|` | `Nasi Tumpeng|Sate Ayam|Es Buah` |
+| `cerita` | perjalanan membangun rumah: `tahun|judul|isi` | `2025|Batu Pertama|…` |
+| `kutipan` | doa / ayat | `QS. Al-Mu'minun: 29` |
+| `musik` | `rumah-baru` (bawaan) atau link sendiri | |
+| `rekening`, `alamat_kado` | opsional, sama seperti pernikahan | |
+
+Jam acara otomatis diberi keterangan waktu salat (mis. 15:45 → *Ba'da Ashar*) di tema yang mendukung.
+
 ## Tampilan undangan
 
 Semua undangan & demo tampil **per halaman (slide) yang berjalan otomatis**: ±3 detik per halaman
@@ -51,7 +74,7 @@ Kolom foto (`pria_foto`, `wanita_foto`, `foto_sampul`, `foto_berdua`, `galeri`) 
 menjadi gambar/audio. Link langsung lain (Cloudinary, dll.) dan alamat pendek file di situs (`/assets/music/cipaa.mp3`,
 `/demo-data/img-private/bp-01.jpg`) juga bisa.
 
-## Baris demo katalog (ad001 … ad011)
+## Baris demo katalog (ad001 … ad018)
 
 Demo per produk juga berupa baris di sheet Klien: slug = kode SKU huruf kecil (`ad011`), template = SKU (`AD011`),
 `aktif_sampai` = `2099-12-31`. Link demo: `…/aksaradigitalco/ad011`. Foto, musik, nama & ucapan contoh cukup diubah di Sheets.
@@ -65,12 +88,12 @@ Jalankan `pasangPilihan()` sekali dari editor Apps Script (juga otomatis di `sia
 
 | Kolom Klien | Pilihan | Wajib dari daftar? |
 |---|---|---|
-| `template` | `AD001 · Analog Story` … `AD011 · Lembah Wisteria` | ya |
+| `template` | `AD001 · Analog Story` … `AD012 · Danau Kembang Api`, `AD013 · Syukuran · Rumah Baru` … `AD018 · Syukuran · Cetak Biru` | ya |
 | `status` | `aktif`, `draft` | ya |
 | `zona_waktu` | `WIB`, `WITA`, `WIT` | ya |
 | `tanpa_foto` | `ya`, `tidak` | ya |
 | `musik` | nama musik bawaan (`cipaa`, `srie-wedding`, …) | tidak — boleh tempel link Google Drive |
-| `akad_judul`, `resepsi_judul` | Akad Nikah, Pemberkatan Nikah, Resepsi Pernikahan, Ngunduh Mantu, … | tidak — boleh ketik sendiri |
+| `akad_judul`, `resepsi_judul` | Akad Nikah, Pemberkatan Nikah, Resepsi Pernikahan, Ngunduh Mantu, …, Syukuran & Doa Bersama, Pengajian, Ramah Tamah, Open House | tidak — boleh ketik sendiri |
 | `_paket` | Dengan Foto, Tanpa Foto, DEMO | tidak |
 
 - Daftar pilihan ada di tab **Pilihan** dan boleh ditambah sendiri (mis. tema baru `AD012 · Nama Tema`, musik baru) —

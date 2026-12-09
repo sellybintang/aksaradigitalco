@@ -87,3 +87,20 @@ Coba kirim ucapan → muncul baris baru di tab **Ucapan**.
   Versi: Versi baru → Terapkan**. Tanpa ini, website tetap memakai kode lama. URL tidak berubah.
 - **Undangan berakhir otomatis** setelah tanggal `aktif_sampai` — tamu melihat pesan "Undangan telah berakhir".
 - **Fungsi `tesKlien`** di editor: jalankan untuk melihat data yang dikirim ke website (menu **Eksekusi / Log**).
+
+---
+
+## Memperbarui Sheets setelah ada tema baru
+
+Lakukan setiap kali ada tema/kode SKU baru (mis. AD013–AD018 Syukuran Rumah Baru), setelah perubahan di-push:
+
+1. Google Sheets → **Ekstensi → Apps Script**. Hapus isi `Code.gs`, tempel isi terbaru `apps-script/Code.gs`, **Simpan**.
+2. Pilih fungsi **`imporDemo`** → **▶ Jalankan**. Hasilnya:
+   - dropdown kolom `template` berisi kode baru (mis. `AD018 · Syukuran · Cetak Biru`), musik & judul acara baru ikut;
+   - baris demo `ad013` … dst. ditambahkan (baris yang sudah ada tidak ditimpa);
+   - catatan di judul kolom diperbarui (arahkan kursor ke judul kolom untuk membaca arti kolom).
+3. **Tidak perlu deploy ulang** Web App — kecuali bagian `doGet`/`doPost` berubah. Kalau ragu:
+   **Terapkan → Kelola deployment → ✏ Edit → Versi: Versi baru → Terapkan** (URL `/exec` tetap sama).
+
+Arti kolom untuk undangan syukuran (pria = Bapak, wanita = Ibu, akad = acara utama, …): `docs/kolom-sheets.md`.
+Pesan permintaan data ke pembeli (pernikahan & syukuran): `docs/template-data-pembeli.md`.
