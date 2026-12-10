@@ -1,0 +1,146 @@
+{
+  "nama": "Kubah Biru",
+  "tagline": "Undangan khitanan islami: kubah & menara masjid, ubin geometris bintang delapan, biru tua & perak",
+  "demo": "demo-kubah-biru",
+  "slugAwal": "khitan",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Khitanan",
+  "menu": {
+    "Mempelai": "Putra Kami",
+    "Ucapan": "Doa"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#0d1f4a",
+    "bg2": "#1d3f8f",
+    "kertas": "#fbfcff",
+    "aksen": "#d6b56a",
+    "teks": "#fbfcff",
+    "teksRedup": "rgba(238,243,251,.78)"
+  },
+  "font": {
+    "judul": "'Marcellus', Georgia, serif",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Marcellus&family=Nunito:wght@300;400;600;700;800&family=Amiri:wght@400;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Putra Kami"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "rsvp",
+        "RSVP & Doa"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Profil si jagoan & nama Ayah-Ibu",
+      "Doa untuk ananda (QS. Al-Furqan: 74)",
+      "Acara, waktu Ba'da Dzuhur & Lihat Lokasi",
+      "Hitung mundur hari khitanan",
+      "RSVP & doa dari tamu",
+      "Kado / amplop digital (opsional)",
+      "Musik latar islami"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Profil Si Jagoan",
+      "RSVP",
+      "Doa Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Doa",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama si jagoan, nama orang tua, jadwal & alamat acara lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu atau shalawat pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si jagoan & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan khitanan siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk kerabat, tetangga & teman sekolah, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si jagoan"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Doa",
+        "Daftar kehadiran & doa tamu untuk si jagoan kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan khitanan siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Khitanan Sunatan Islami Tema Kubah Biru Website Nama Tamu RSVP Maps",
+    "pembuka": "Islami & gagah: ubin bintang delapan tersusun satu per satu di atas kubah masjid, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": true,
+    "catatan": "foto si jagoan boleh tidak dikirim, undangan tetap cantik dengan ilustrasi anak berpeci seperti pada gambar."
+  }
+}

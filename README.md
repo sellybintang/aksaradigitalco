@@ -53,6 +53,12 @@ Nama folder lama (`01-boarding-pass`) tetap bisa dipakai. Versi tanpa foto: kolo
 | AD028 | Aqiqah · Mihrab Emas | `40-mihrab-emas` | `/demo-mihrab-emas` |
 | AD029 | Aqiqah · Balon Udara | `41-balon-udara` | `/demo-balon-udara` |
 | AD030 | Aqiqah · Buku Dongeng | `42-buku-dongeng` | `/demo-buku-dongeng` |
+| AD031 | Khitanan · Jagoan Cilik | `43-jagoan-cilik` | `/demo-jagoan-cilik` |
+| AD032 | Khitanan · Kubah Biru | `44-kubah-biru` | `/demo-kubah-biru` |
+| AD033 | Khitanan · Sisingaan | `45-sisingaan` | `/demo-sisingaan` |
+| AD034 | Khitanan · Petualang Cilik | `46-petualang-cilik` | `/demo-petualang-cilik` |
+| AD035 | Khitanan · Astronot Cilik | `47-astronot-cilik` | `/demo-astronot-cilik` |
+| AD036 | Khitanan · Kirab Kencana | `48-kirab-kencana` | `/demo-kirab-kencana` |
 | – | Simpanan (belum dijual): Vinyl Record, Art Gallery, Editorial, Atlas | `04`, `06`, `12`, `20` | `/demo-vinyl-record` dll. |
 
 Foto demo ada di `demo-data/img-private/` dan ikut di-commit (dipakai demo online).

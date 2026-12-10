@@ -1,0 +1,147 @@
+{
+  "nama": "Jagoan Cilik",
+  "tagline": "Undangan khitanan bergaya komik pahlawan cilik: panel berwarna, titik halftone & balon kata yang ceria",
+  "demo": "demo-jagoan-cilik",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Khitanan",
+  "slugAwal": "khitan",
+  "menu": {
+    "Mempelai": "Sang Jagoan",
+    "Ucapan": "Doa",
+    "Hadiah": "Kado"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#1d4fb8",
+    "bg2": "#e8343a",
+    "kertas": "#fff4d6",
+    "aksen": "#ffd23f",
+    "teks": "#fff8e6",
+    "teksRedup": "rgba(255,248,230,.82)"
+  },
+  "font": {
+    "judul": "'Bangers', 'Impact', sans-serif",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Bangers&family=Nunito:wght@500;600;700;800;900&family=Amiri&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Sang Jagoan"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "rsvp",
+        "RSVP & Doa"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Profil & arti nama si jagoan",
+      "Hitung mundur hari khitanan",
+      "RSVP & doa dari tamu",
+      "Detail acara + Denah Lokasi (Google Maps)",
+      "Ringkasan menu jamuan tasyakuran",
+      "Amplop / kado digital (opsional)",
+      "Musik latar yang ceria"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Profil Si Jagoan",
+      "RSVP",
+      "Doa Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Doa",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama si jagoan, nama orang tua, jadwal & alamat acara lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu atau shalawat pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si jagoan & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan khitanan siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk kerabat, tetangga & teman sekolah, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si jagoan"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & doa tamu untuk si jagoan kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan khitanan siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Khitanan Sunatan Anak Tema Jagoan Cilik Website Nama Tamu RSVP Maps",
+    "pembuka": "Ceria & penuh semangat: si jagoan tampil sebagai pahlawan cilik berjubah di halaman komik berwarna, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto si jagoan boleh tidak dikirim, undangan tetap seru dengan ilustrasi pahlawan cilik seperti pada gambar."
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "demo-petualang-cilik",
+  "template": "46-petualang-cilik",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Muhammad Zidan Pratama",
+  "anak_panggilan": "Zidan",
+  "anak_lahir": "",
+  "anak_keterangan": "Putra pertama · 9 tahun",
+  "anak_arti": "Zidan: tumbuh dan bertambah dalam kebaikan · Pratama: yang pertama. Semoga menjadi anak sulung yang terus bertumbuh dalam iman, ilmu, dan akhlak, serta menjadi teladan bagi adik-adiknya.",
+  "anak_foto": "",
+  "pria_nama": "Bayu Prasetyo",
+  "pria_panggilan": "Bayu",
+  "wanita_nama": "Rina Kartika",
+  "wanita_panggilan": "Rina",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Tasyakuran Khitanan",
+  "akad_mulai": "2027-03-14 09:00",
+  "akad_selesai": "2027-03-14 11:30",
+  "akad_tempat": "Kediaman Bapak Bayu Prasetyo",
+  "akad_alamat": "Jl. Simpang Borobudur No. 8, Lowokwaru, Kota Malang",
+  "resepsi_judul": "Ramah Tamah & Main Bersama",
+  "resepsi_mulai": "2027-03-14 11:30",
+  "resepsi_selesai": "2027-03-14 14:00",
+  "resepsi_tempat": "Kediaman Bapak Bayu Prasetyo",
+  "resepsi_alamat": "Jl. Simpang Borobudur No. 8, Lowokwaru, Kota Malang",
+  "kutipan": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyenang hati kami, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+  "kutipan_sumber": "QS. Al-Furqan: 74",
+  "cerita": "Musim Hujan 2017|Penjelajah Kecil Lahir|Allah menitipkan Zidan kepada kami di pagi yang sejuk. Sejak bisa merangkak, semua sudut rumah ia jelajahi.\nUsia 8 Tahun|Juara Pramuka Siaga|Zidan paling semangat berkemah & membaca peta. Kompas kecil pemberian kakek selalu ada di tasnya.\nAwal 2027|Siap Dikhitan!|Dengan gagah Zidan berkata, \"Ini petualangan besarku, Bun!\" Alhamdulillah, khitanan berjalan lancar.",
+  "jamuan": "Nasi Liwet Komplit|Ayam Goreng Kremes|Rawon Daging|Bakso Malang|Aneka Kue Basah|Es Teler Segar",
+  "rekening": "BRI|0123456789012|Bayu Prasetyo",
+  "alamat_kado": "",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Mbah Kakung & Mbah Uti",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah cucuku Zidan, penjelajah kebanggaan Mbah! Semoga jadi anak saleh, sehat selalu, dan berbakti kepada ayah & bunda."
+    },
+    {
+      "nama": "Om Fajar & Tante Laras",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat ya Zidan, sudah berani menuntaskan petualangan besar! Semoga lekas pulih dan makin rajin shalatnya."
+    },
+    {
+      "nama": "Kak Pembina Pramuka Gugus Depan",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas khitanan Ananda Zidan. Semoga tumbuh menjadi anak yang taat, tangguh, dan kelak menjadi pemimpin yang amanah."
+    }
+  ]
+}
