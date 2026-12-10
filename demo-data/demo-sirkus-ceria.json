@@ -1,0 +1,53 @@
+{
+  "slug": "demo-sirkus-ceria",
+  "template": "51-sirkus-ceria",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Naira Azzahra Putri",
+  "anak_panggilan": "Naira",
+  "anak_usia": "6",
+  "anak_lahir": "",
+  "anak_keterangan": "Putri pertama",
+  "anak_arti": "Naira: cahaya yang bersinar · Azzahra: bunga yang mekar. Semoga Naira tumbuh ceria, menyinari orang-orang di sekitarnya, dan selalu mekar penuh semangat.",
+  "anak_foto": "",
+  "pria_nama": "Arif Wicaksono",
+  "pria_panggilan": "Arif",
+  "wanita_nama": "Laras Anjani",
+  "wanita_panggilan": "Laras",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Pesta Ulang Tahun",
+  "akad_mulai": "2027-03-14 15:00",
+  "akad_selesai": "2027-03-14 17:30",
+  "akad_tempat": "Taman Kopi Kenari",
+  "akad_alamat": "Jl. Pandanaran No. 88, Mugassari, Semarang Selatan, Kota Semarang",
+  "resepsi_judul": "Tiup Lilin & Potong Kue",
+  "resepsi_mulai": "2027-03-14 16:30",
+  "resepsi_selesai": "2027-03-14 17:00",
+  "resepsi_tempat": "Taman Kopi Kenari",
+  "resepsi_alamat": "Jl. Pandanaran No. 88, Mugassari, Semarang Selatan, Kota Semarang",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "Maret 2021|Halo, Dunia!|Seorang bayi mungil bernama Naira hadir dan langsung jadi bintang di rumah kami. Tangis pertamanya terdengar seperti terompet pembuka pertunjukan.\nUsia 4 Tahun|Penari Cilik|Naira mulai ikut kelas menari. Setiap sore ruang tamu berubah jadi panggung, dan kami jadi penonton paling setia.\nMaret 2027|Enam Tahun, Hore!|Sekarang Naira sudah kelas satu, pintar membaca, dan siap merayakan ulang tahun keenam bersama teman-teman.",
+  "jamuan": "Nasi Kuning Mini & Ayam Goreng|Spaghetti Bolognese|Sosis & Nugget Bakar|Popcorn Karamel & Gulali|Puding Cokelat|Kue Ulang Tahun Sirkus",
+  "rekening": "BCA|1234567890|Laras Anjani",
+  "alamat_kado": "",
+  "musik": "/assets/music/ultah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Eyang Putri Semarang",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat ulang tahun cucu Eyang yang cantik! Semoga Naira sehat selalu, makin pintar, dan selalu jadi anak yang ceria."
+    },
+    {
+      "nama": "Tante Dinda & Om Bayu",
+      "kehadiran": "Hadir",
+      "ucapan": "Happy birthday, Naira! Sudah enam tahun, makin besar dan makin lucu. Kado spesialnya nanti dibawa ke pesta ya!"
+    },
+    {
+      "nama": "Kirana (teman sekelas)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat ulang tahun Naira! Semoga panjang umur dan kita main bersama terus di sekolah."
+    }
+  ]
+}

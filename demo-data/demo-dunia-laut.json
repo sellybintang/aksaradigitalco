@@ -1,0 +1,54 @@
+{
+  "slug": "demo-dunia-laut",
+  "template": "53-dunia-laut",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "zona_waktu": "WITA",
+  "anak_nama": "Alesha Kirana Putri",
+  "anak_panggilan": "Alesha",
+  "anak_usia": "7",
+  "anak_lahir": "",
+  "anak_keterangan": "Putri pertama · pencinta ikan & lautan",
+  "anak_arti": "Alesha: yang dilindungi · Kirana: cahaya yang indah · Putri: anak perempuan. Semoga selalu terjaga dan menjadi cahaya indah bagi keluarga.",
+  "anak_foto": "",
+  "pria_nama": "Fajar Ramadhan",
+  "pria_panggilan": "Fajar",
+  "wanita_nama": "Nurul Hidayati",
+  "wanita_panggilan": "Nurul",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Pesta Ulang Tahun",
+  "akad_mulai": "2027-04-17 15:00",
+  "akad_selesai": "2027-04-17 16:30",
+  "akad_tempat": "Kafe Bahari Losari",
+  "akad_alamat": "Jl. Penghibur No. 21, Losari, Ujung Pandang, Kota Makassar",
+  "resepsi_judul": "Tiup Lilin & Potong Kue",
+  "resepsi_mulai": "2027-04-17 16:30",
+  "resepsi_selesai": "2027-04-17 17:30",
+  "resepsi_tempat": "Kafe Bahari Losari",
+  "resepsi_alamat": "Jl. Penghibur No. 21, Losari, Ujung Pandang, Kota Makassar",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "April 2020|Mutiara Kecil Hadir|Hari paling bahagia: Alesha lahir dan langsung membuat seisi rumah tersenyum.\nUsia 4 Tahun|Kenal Lautan|Pertama kali melihat penyu di akuarium, Alesha tidak mau pulang dan menamai semua ikan satu per satu.\nApril 2027|Siap Menyelam!|Sekarang Alesha sudah 7 tahun dan ingin merayakannya bersama semua teman di pesta dunia laut!",
+  "jamuan": "Kue Ulang Tahun Laut Biru|Nasi Kuning Mini|Ayam Goreng Krispi|Mi Goreng Spesial|Puding & Cupcake Warna-warni|Es Kelapa Muda",
+  "rekening": "BCA|1234567890|Fajar Ramadhan",
+  "alamat_kado": "",
+  "musik": "/assets/music/ultah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Nenek & Kakek",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat ulang tahun ke-7, cucu Nenek! Semoga Alesha sehat selalu, makin pintar, dan jadi anak yang baik hati."
+    },
+    {
+      "nama": "Tante Rina & Kak Dafa",
+      "kehadiran": "Hadir",
+      "ucapan": "Happy birthday, Alesha! Semoga pestanya seru dan kadonya banyak. Sampai jumpa di pesta dunia laut ya!"
+    },
+    {
+      "nama": "Bu Guru Sari (SD Pelita)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat ulang tahun, Alesha! Semoga tumbuh jadi anak yang ceria, berani, dan selalu suka belajar hal baru."
+    }
+  ]
+}

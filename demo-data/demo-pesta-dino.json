@@ -1,0 +1,53 @@
+{
+  "slug": "demo-pesta-dino",
+  "template": "49-pesta-dino",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Rafa Aditya Pratama",
+  "anak_panggilan": "Rafa",
+  "anak_usia": "4",
+  "anak_lahir": "",
+  "anak_keterangan": "Putra pertama · pencinta dinosaurus",
+  "anak_arti": "Rafa: yang membawa kebahagiaan · Aditya: matahari · Pratama: yang pertama. Semoga selalu menjadi sumber kebahagiaan yang menerangi keluarga.",
+  "anak_foto": "",
+  "pria_nama": "Dimas Pratama",
+  "pria_panggilan": "Dimas",
+  "wanita_nama": "Anisa Rahmawati",
+  "wanita_panggilan": "Anisa",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Pesta Ulang Tahun",
+  "akad_mulai": "2027-03-13 15:00",
+  "akad_selesai": "2027-03-13 16:30",
+  "akad_tempat": "Taman Bermain Kafe Rimba Ceria",
+  "akad_alamat": "Jl. Dago Atas No. 88, Coblong, Kota Bandung",
+  "resepsi_judul": "Tiup Lilin & Potong Kue",
+  "resepsi_mulai": "2027-03-13 16:30",
+  "resepsi_selesai": "2027-03-13 17:30",
+  "resepsi_tempat": "Taman Bermain Kafe Rimba Ceria",
+  "resepsi_alamat": "Jl. Dago Atas No. 88, Coblong, Kota Bandung",
+  "kutipan": "Tumbuhlah sehat, ceria, dan penuh rasa ingin tahu, Nak. Semoga setiap tahunmu dipenuhi tawa, sahabat baik, dan petualangan seru.",
+  "kutipan_sumber": "Ayah & Bunda",
+  "cerita": "Maret 2023|Telur Kecil Menetas|Hari paling bahagia: Rafa lahir dan langsung menggenggam jari Ayah dengan erat.\nUsia 2 Tahun|Kenal Dinosaurus|Buku dino pertama dari Bunda jadi bacaan favorit sebelum tidur. Kata pertama setelah \"Ayah\" adalah \"Rawr!\".\nMaret 2027|Siap Berpesta!|Sekarang Rafa sudah 4 tahun dan ingin merayakannya bersama semua teman di pesta dino!",
+  "jamuan": "Kue Ulang Tahun Dino|Nasi Kuning Mini|Ayam Goreng Krispi|Spageti Bolognese|Puding & Cupcake Warna-warni|Es Buah Segar",
+  "rekening": "BCA|1234567890|Dimas Pratama",
+  "alamat_kado": "",
+  "musik": "/assets/music/ultah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Eyang Kakung & Eyang Uti",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat ulang tahun ke-4, cucu Eyang! Semoga Rafa sehat selalu, makin pintar, dan jadi anak yang baik hati."
+    },
+    {
+      "nama": "Tante Sari & Kak Nadia",
+      "kehadiran": "Hadir",
+      "ucapan": "Happy birthday, Rafa! Rawr! Semoga pestanya seru dan kado dinonya banyak. Sampai jumpa di pesta ya!"
+    },
+    {
+      "nama": "Bu Guru Lina (TK Pelangi)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat ulang tahun, Rafa! Semoga tumbuh jadi anak yang ceria, berani, dan selalu suka belajar hal baru."
+    }
+  ]
+}

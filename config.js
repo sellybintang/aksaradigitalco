@@ -49,6 +49,12 @@ window.UNDANGAN_CONFIG = {
     AD034: '46-petualang-cilik',     // Khitanan, peta harta karun & kompas petualangan
     AD035: '47-astronot-cilik',      // Khitanan, luar angkasa, roket & planet
     AD036: '48-kirab-kencana',       // Khitanan, adat Jawa, kirab pengantin sunat & batik parang
+    AD037: '49-pesta-dino',          // Ulang Tahun Anak, dinosaurus lucu, hutan & gunung berapi
+    AD038: '50-kastil-peri',         // Ulang Tahun Anak, kastil pastel, peri & kilau bintang
+    AD039: '51-sirkus-ceria',        // Ulang Tahun Anak, tenda sirkus, balon & konfeti
+    AD040: '52-kereta-pesta',        // Ulang Tahun Anak, kereta mainan membawa kue & kado
+    AD041: '53-dunia-laut',          // Ulang Tahun Anak, bawah laut, ikan, gurita & gelembung
+    AD042: '54-es-krim-manis',       // Ulang Tahun Anak, kedai es krim pastel & taburan warna-warni
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -57,6 +63,17 @@ window.UNDANGAN_CONFIG = {
     // produk gabungan per jenis acara (1 produk Shopee, variasi = tema/SKU): node tools/render-mockups.js bundel syukuran
     // basis = tema yang teks katalog & warnanya dipakai untuk gambar Nama Tamu / Fitur / Cara Order / Fasilitas
     bundel: {
+      // Ulang Tahun Anak (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel ultah
+      ultah: {
+        nama: 'Ulang Tahun Anak',
+        themes: ['49-pesta-dino', '50-kastil-peri', '51-sirkus-ceria', '52-kereta-pesta', '53-dunia-laut', '54-es-krim-manis'],
+        basis: '51-sirkus-ceria',
+        tamu: ['50-kastil-peri', '52-kereta-pesta'],
+        fitur: [['53-dunia-laut', 'events'], ['54-es-krim-manis', 'cover'], ['49-pesta-dino', 'couple']],
+        order: '49-pesta-dino',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'ultah-kayla',
+      },
       // Khitanan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel khitan
       khitan: {
         nama: 'Khitanan',

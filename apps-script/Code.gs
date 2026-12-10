@@ -40,6 +40,9 @@ const TEMA = [
   ['AD031', '43-jagoan-cilik', 'Jagoan Cilik', 'khitan'], ['AD032', '44-kubah-biru', 'Kubah Biru', 'khitan'],
   ['AD033', '45-sisingaan', 'Sisingaan', 'khitan'], ['AD034', '46-petualang-cilik', 'Petualang Cilik', 'khitan'],
   ['AD035', '47-astronot-cilik', 'Astronot Cilik', 'khitan'], ['AD036', '48-kirab-kencana', 'Kirab Kencana', 'khitan'],
+  ['AD037', '49-pesta-dino', 'Pesta Dino', 'ultah'], ['AD038', '50-kastil-peri', 'Kastil Peri', 'ultah'],
+  ['AD039', '51-sirkus-ceria', 'Sirkus Ceria', 'ultah'], ['AD040', '52-kereta-pesta', 'Kereta Pesta', 'ultah'],
+  ['AD041', '53-dunia-laut', 'Dunia Laut', 'ultah'], ['AD042', '54-es-krim-manis', 'Es Krim Manis', 'ultah'],
 ];
 const label_ = (t) => t[0] + ' · ' + t[2];
 const temaDari_ = (v) => { const s = String(v || '').trim().toLowerCase(); return TEMA.find((x) => s === x[0].toLowerCase() || s === x[1] || s.indexOf(x[0].toLowerCase() + ' ') === 0); };
@@ -189,6 +192,43 @@ const TOPIK = {
       acara1_judul: 'Tasyakuran Khitanan', acara1_mulai: '2027-07-04 09:00', acara1_tempat: 'Kediaman Bp. Hendra', acara1_alamat: 'Jl. Anggrek No. 5, Bekasi',
       kutipan: 'Ya Tuhan kami, anugerahkanlah kepada kami pasangan dan keturunan sebagai penyenang hati kami.', kutipan_sumber: 'QS. Al-Furqan: 74',
       musik: 'aqiqah', _no_pesanan: 'CONTOH-004', _catatan: 'Baris contoh — boleh dihapus',
+    },
+  },
+  ultah: {
+    sheet: 'Ulang Tahun', nama: 'Ulang Tahun Anak', warna: '#f6e6ef',
+    kolom: ['slug', 'template', 'status', 'aktif_sampai',
+      'anak_nama', 'anak_panggilan', 'anak_usia', 'anak_keterangan', 'anak_arti', 'foto_anak',
+      'ayah_nama', 'ayah_panggilan', 'ayah_foto', 'ibu_nama', 'ibu_panggilan', 'ibu_foto']
+      .concat(acara_('acara1'), acara_('acara2'), ['zona_waktu',
+        'kutipan', 'kutipan_sumber', 'jamuan', 'cerita', 'galeri', 'foto_keluarga', 'musik', 'rekening', 'alamat_kado', 'kredit_foto']),
+    peta: {
+      foto_anak: ['foto_sampul', 'anak_foto'],
+      ayah_nama: 'pria_nama', ayah_panggilan: 'pria_panggilan', ayah_foto: 'pria_foto',
+      ibu_nama: 'wanita_nama', ibu_panggilan: 'wanita_panggilan', ibu_foto: 'wanita_foto',
+      acara1_judul: 'akad_judul', acara1_mulai: 'akad_mulai', acara1_selesai: 'akad_selesai', acara1_tempat: 'akad_tempat', acara1_alamat: 'akad_alamat', acara1_maps: 'akad_maps',
+      acara2_judul: 'resepsi_judul', acara2_mulai: 'resepsi_mulai', acara2_selesai: 'resepsi_selesai', acara2_tempat: 'resepsi_tempat', acara2_alamat: 'resepsi_alamat', acara2_maps: 'resepsi_maps',
+      foto_keluarga: 'foto_berdua',
+    },
+    judul: ['Pesta Ulang Tahun', 'Birthday Party', 'Syukuran Ulang Tahun', 'Tiup Lilin & Potong Kue', 'Doa Bersama', 'Main & Makan Bersama'],
+    musik: ['ultah'],
+    catatan: {
+      anak_nama: 'Nama lengkap si kecil yang berulang tahun.', anak_panggilan: 'Panggilan si kecil.',
+      anak_usia: 'Ulang tahun ke berapa, angka saja (mis. 5). Tampil besar di undangan.',
+      anak_keterangan: 'Opsional, mis. Putri pertama · TK B.', anak_arti: 'Opsional: harapan / doa untuk si kecil.',
+      foto_anak: 'Foto si kecil (opsional, kosong = ilustrasi).',
+      ayah_nama: 'Nama Ayah.', ibu_nama: 'Nama Ibu.',
+      acara1_judul: 'Acara utama, mis. Pesta Ulang Tahun.', acara2_judul: 'Acara kedua (opsional). Kosongkan acara2_mulai bila tidak ada.',
+      kutipan: 'Opsional: doa / kata-kata untuk si kecil.', jamuan: 'Opsional: menu & kue, pisahkan dengan |.',
+      cerita: 'Opsional, satu baris per momen: waktu|judul|cerita.',
+      rekening: 'Opsional, tampil sebagai "Kado untuk Si Kecil". Satu baris per rekening: BANK|nomor|atas nama.',
+      foto_keluarga: 'Foto keluarga (opsional).',
+    },
+    contoh: {
+      slug: 'ultah-kayla', template: 'AD038', status: 'draft', aktif_sampai: '2027-12-31',
+      anak_nama: 'Kayla Putri Andini', anak_panggilan: 'Kayla', anak_usia: '5', anak_keterangan: 'Putri pertama',
+      ayah_nama: 'Rendi Pratama', ayah_panggilan: 'Rendi', ibu_nama: 'Andini Lestari', ibu_panggilan: 'Andini',
+      acara1_judul: 'Pesta Ulang Tahun', acara1_mulai: '2027-08-15 15:00', acara1_tempat: 'Kediaman Bp. Rendi', acara1_alamat: 'Jl. Flamboyan No. 3, Depok',
+      musik: 'ultah', _no_pesanan: 'CONTOH-005', _catatan: 'Baris contoh — boleh dihapus',
     },
   },
 };

@@ -1,0 +1,53 @@
+{
+  "slug": "demo-kereta-pesta",
+  "template": "52-kereta-pesta",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Arkana Bima Saputra",
+  "anak_panggilan": "Arka",
+  "anak_usia": "3",
+  "anak_lahir": "",
+  "anak_keterangan": "Putra kedua · masinis cilik pencinta kereta",
+  "anak_arti": "Arkana: matahari yang bersinar · Bima: kuat dan berani · Saputra: putra yang baik. Semoga tumbuh kuat, berani, dan selalu menyinari orang-orang di sekitarnya.",
+  "anak_foto": "",
+  "pria_nama": "Yoga Saputra",
+  "pria_panggilan": "Yoga",
+  "wanita_nama": "Ratna Kusumawati",
+  "wanita_panggilan": "Ratna",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Pesta Ulang Tahun",
+  "akad_mulai": "2027-05-22 15:30",
+  "akad_selesai": "2027-05-22 17:00",
+  "akad_tempat": "Kafe Stasiun Mainan",
+  "akad_alamat": "Jl. Kaliurang Km 7 No. 21, Sinduharjo, Ngaglik, Sleman, Yogyakarta",
+  "resepsi_judul": "Tiup Lilin & Potong Kue",
+  "resepsi_mulai": "2027-05-22 17:00",
+  "resepsi_selesai": "2027-05-22 17:45",
+  "resepsi_tempat": "Kafe Stasiun Mainan",
+  "resepsi_alamat": "Jl. Kaliurang Km 7 No. 21, Sinduharjo, Ngaglik, Sleman, Yogyakarta",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "Mei 2024|Penumpang Baru Tiba|Hari paling membahagiakan: Arka lahir dan langsung jadi penumpang kesayangan keluarga kecil kami.\nUsia 2 Tahun|Kereta Kayu Pertama|Hadiah kereta kayu dari Eyang langsung jadi mainan favorit. Setiap pagi Arka berseru \"Tuut tuut!\" keliling rumah.\nMei 2027|Siap Berangkat Berpesta!|Sekarang Arka sudah 3 tahun dan ingin merayakannya bersama teman-teman di stasiun pesta!",
+  "jamuan": "Kue Ulang Tahun Kereta|Nasi Goreng Mini|Ayam Goreng Krispi|Sosis & Nugget Bakar|Puding & Cupcake Warna-warni|Es Jeruk Segar",
+  "rekening": "BCA|0987654321|Yoga Saputra",
+  "alamat_kado": "",
+  "musik": "/assets/music/ultah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Eyang Kakung & Eyang Putri",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat ulang tahun ke-3, cucu Eyang! Semoga Arka sehat selalu, makin pintar, dan jadi anak yang baik hati."
+    },
+    {
+      "nama": "Om Bayu & Tante Dewi",
+      "kehadiran": "Hadir",
+      "ucapan": "Happy birthday, masinis cilik! Tuut tuut! Semoga pestanya seru dan keretanya penuh kado. Sampai jumpa di stasiun pesta!"
+    },
+    {
+      "nama": "Bu Guru Ani (PAUD Ceria)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat ulang tahun, Arka! Semoga tumbuh jadi anak yang ceria, berani, dan selalu semangat belajar hal baru."
+    }
+  ]
+}

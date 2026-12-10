@@ -1,0 +1,53 @@
+{
+  "slug": "demo-kastil-peri",
+  "template": "50-kastil-peri",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Kayla Putri Andini",
+  "anak_panggilan": "Kayla",
+  "anak_usia": "5",
+  "anak_lahir": "",
+  "anak_keterangan": "Putri pertama · TK B",
+  "anak_arti": "Kayla: mahkota kebanggaan · Putri: anak perempuan · Andini: yang cantik dan mulia. Semoga Kayla tumbuh menjadi anak yang ceria, baik hati, dan selalu bersinar seperti bintang.",
+  "anak_foto": "",
+  "pria_nama": "Rendi Pratama",
+  "pria_panggilan": "Rendi",
+  "wanita_nama": "Andini Lestari",
+  "wanita_panggilan": "Andini",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Pesta Ulang Tahun",
+  "akad_mulai": "2027-03-14 15:00",
+  "akad_selesai": "2027-03-14 17:00",
+  "akad_tempat": "Kediaman Bapak Rendi Pratama",
+  "akad_alamat": "Jl. Anggrek Bulan No. 8, Perumahan Taman Melati, Sukmajaya, Depok",
+  "resepsi_judul": "Tiup Lilin & Potong Kue",
+  "resepsi_mulai": "2027-03-14 16:30",
+  "resepsi_selesai": "2027-03-14 17:00",
+  "resepsi_tempat": "Kediaman Bapak Rendi Pratama",
+  "resepsi_alamat": "Jl. Anggrek Bulan No. 8, Perumahan Taman Melati, Sukmajaya, Depok",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "Maret 2022|Peri Kecil Datang|Di suatu pagi yang cerah, Kayla hadir dan membuat rumah kami penuh tawa. Tangisnya pertama kali terdengar seperti lagu paling indah.\nUsia 3 Tahun|Penari Cilik|Kayla mulai suka menari berputar-putar memakai gaun kesayangannya, sambil bernyanyi lagu favoritnya.\nMaret 2027|Hore, 5 Tahun!|Kini Kayla sudah duduk di TK B, pandai membaca, dan siap merayakan ulang tahunnya bersama teman-teman.",
+  "jamuan": "Kue Ulang Tahun Tiga Tingkat|Nasi Kuning Mini|Spaghetti Bolognese|Sosis & Nugget Goreng|Puding Stroberi|Es Krim & Aneka Jus Buah",
+  "rekening": "BCA|7012345678|Andini Lestari",
+  "alamat_kado": "",
+  "musik": "/assets/music/ultah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Oma & Opa Bekasi",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat ulang tahun ke-5, cucu Oma yang cantik! Semoga Kayla sehat selalu, makin pintar, dan jadi anak yang baik hati."
+    },
+    {
+      "nama": "Tante Mira & Om Bayu",
+      "kehadiran": "Hadir",
+      "ucapan": "Happy birthday, Kayla sayang! Semoga harimu seindah kastil peri dan semua mimpimu jadi kenyataan."
+    },
+    {
+      "nama": "Bunda Nisa (Wali Kelas TK B)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat ulang tahun, Kayla! Terus semangat belajar dan bermain bersama teman-teman ya. Bunda bangga padamu."
+    }
+  ]
+}
