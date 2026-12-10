@@ -1,0 +1,147 @@
+{
+  "nama": "Es Krim Manis",
+  "tagline": "Undangan ulang tahun anak bergaya kedai es krim retro: kanopi bergaris, es krim cone bertumpuk, sundae, es loli & taburan meses warna-warni",
+  "demo": "demo-es-krim-manis",
+  "musik": "/assets/music/ultah.mp3",
+  "acara": "Pesta Ulang Tahun",
+  "slugAwal": "ultah",
+  "menu": {
+    "Mempelai": "Si Kecil",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kado"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#5a3423",
+    "bg2": "#f06a8f",
+    "kertas": "#fff6e4",
+    "aksen": "#f7a8c0",
+    "teks": "#fff6e4",
+    "teksRedup": "rgba(255,246,228,.84)"
+  },
+  "font": {
+    "judul": "'Shrikhand', 'Georgia', cursive",
+    "label": "'Baloo 2', 'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Shrikhand&family=Baloo+2:wght@400;500;600;700;800&family=Gochi+Hand&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Si Kecil"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "rsvp",
+        "Pesan Tempat"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Angka usia besar & profil si kecil",
+      "Hitung mundur di papan menu kapur",
+      "RSVP \"Pesan Tempat\" & ucapan tamu",
+      "Detail acara + Denah Lokasi (Google Maps)",
+      "Daftar menu es krim & kue pesta",
+      "Amplop / kado digital (opsional)",
+      "Musik latar yang ceria"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Usia Si Kecil",
+      "RSVP",
+      "Ucapan Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Ucapan",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama & usia si kecil, nama orang tua, jadwal & alamat pesta lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu ulang tahun atau lagu favorit si kecil, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si kecil & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan ulang tahun siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk teman sekolah, tetangga & keluarga, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si kecil"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & ucapan tamu untuk si kecil kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan ulang tahun siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Ulang Tahun Anak Tema Es Krim Manis Website Birthday Nama Tamu RSVP Maps",
+    "pembuka": "Semanis kedai es krim: si kecil tampil di atas es krim cone bertumpuk dengan lilin angka usianya, tamu memesan tempat lewat RSVP, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto si kecil boleh tidak dikirim, undangan tetap manis dengan ilustrasi es krim cone, sundae & es loli seperti pada gambar."
+  }
+}

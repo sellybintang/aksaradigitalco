@@ -8,6 +8,7 @@ Data klien dipisah **per topik**, satu tab per topik, dengan nama kolom yang ses
 | **Syukuran** | Syukuran Rumah Baru | AD013–AD018 |
 | **Aqiqah** | Aqiqah & Kelahiran | AD025–AD030 |
 | **Khitanan** | Khitanan / Sunatan | AD031–AD036 |
+| **Ulang Tahun** | Ulang Tahun Anak | AD037–AD042 |
 
 Slug (alamat link) harus unik di semua tab. Website tidak perlu tahu tab mana: Apps Script mencari slug di semua tab
 dan menerjemahkan kolomnya (`TOPIK[..].peta` di `apps-script/Code.gs`). Topik baru = tambah satu entri `TOPIK` + temanya di `TEMA`.
@@ -148,6 +149,22 @@ Jalankan `pasangPilihan()` sekali dari editor Apps Script (juga otomatis di `sia
 | `jamuan`, `cerita`, `galeri`, `foto_keluarga` | opsional | |
 | `musik` | musik bawaan (sementara `aqiqah`) atau link sendiri | |
 | `rekening`, `alamat_kado` | opsional: tampil sebagai "Kado untuk Si Jagoan" | |
+
+## Tab "Ulang Tahun" — Ulang Tahun Anak (AD037–AD042)
+
+| Kolom | Isi | Contoh |
+|---|---|---|
+| `slug`, `template`, `status`, `aktif_sampai` | sama seperti pernikahan | `ultah-kayla`, `AD038 · Kastil Peri` |
+| `anak_nama`, `anak_panggilan` | nama si kecil yang berulang tahun | `Kayla Putri Andini`, `Kayla` |
+| `anak_usia` | ulang tahun ke berapa, angka saja (tampil besar) | `5` |
+| `anak_keterangan`, `anak_arti` | opsional: anak ke- / kelas, harapan untuk si kecil | `Putri pertama` |
+| `foto_anak` | opsional: foto si kecil (kosong → ilustrasi) | |
+| `ayah_*`, `ibu_*` | nama, panggilan, foto orang tua | `Rendi Pratama`, `Andini Lestari` |
+| `acara1_*`, `acara2_*` | acara utama & kedua (opsional) | `Pesta Ulang Tahun` |
+| `zona_waktu`, `kutipan`, `kutipan_sumber` | opsional: doa / kata-kata | |
+| `jamuan`, `cerita`, `galeri`, `foto_keluarga` | opsional | |
+| `musik` | musik bawaan (sementara `aqiqah`) atau link sendiri | |
+| `rekening`, `alamat_kado` | opsional: tampil sebagai "Kado untuk Si Kecil" | |
 
 ## Memindahkan baris lama
 

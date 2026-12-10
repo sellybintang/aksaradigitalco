@@ -52,3 +52,8 @@ Tambahan:
 
 Musik bawaan tema Aqiqah & Kelahiran (AD025–AD030): "Default Aqiqah" (`src/default_aqiqah.mp3`), disediakan pemilik toko (9-12-2026).
 Pengolahan: volume diratakan `loudnorm=I=-16:TP=-1.5:LRA=11`, 128 kbps, durasi 38 detik (diputar berulang).
+
+## `ultah.mp3`
+
+Musik bawaan tema Ulang Tahun Anak (AD037–AD042): "Default Ultah" (`src/default_ultah.mp3`), disediakan pemilik toko (10-12-2026).
+Pengolahan: volume diratakan `loudnorm=I=-16:TP=-1.5:LRA=11`, 128 kbps, durasi 28 detik (diputar berulang).

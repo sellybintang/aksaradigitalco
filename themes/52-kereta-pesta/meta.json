@@ -1,0 +1,147 @@
+{
+  "nama": "Kereta Pesta",
+  "tagline": "Undangan ulang tahun anak bertema kereta mainan: lokomotif uap lucu menarik gerbong kue, kado & balon di atas rel yang berkelok di antara bukit",
+  "demo": "demo-kereta-pesta",
+  "musik": "/assets/music/ultah.mp3",
+  "acara": "Pesta Ulang Tahun",
+  "slugAwal": "ultah",
+  "menu": {
+    "Mempelai": "Si Kecil",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#bfe8fb",
+    "bg2": "#2c5fd4",
+    "kertas": "#fff7e6",
+    "aksen": "#e8433a",
+    "teks": "#2a2f4f",
+    "teksRedup": "rgba(42,47,79,.78)"
+  },
+  "font": {
+    "judul": "'Titan One', 'Nunito', sans-serif",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Titan+One&family=Nunito:wght@500;600;700;800;900&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Si Kecil"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "rsvp",
+        "RSVP & Ucapan"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Angka usia besar & profil si kecil",
+      "Papan keberangkatan hitung mundur",
+      "RSVP & ucapan dari tamu",
+      "Karcis acara + Denah Lokasi (Maps)",
+      "Daftar hidangan & kue pesta",
+      "Amplop / kado digital (opsional)",
+      "Musik latar yang ceria"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Usia Si Kecil",
+      "RSVP",
+      "Ucapan Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Ucapan",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama & usia si kecil, nama orang tua, jadwal & alamat pesta lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu ulang tahun atau lagu favorit si kecil, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si kecil & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan ulang tahun siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk teman sekolah, tetangga & keluarga, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si kecil"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & ucapan tamu untuk si kecil kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan ulang tahun siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Ulang Tahun Anak Tema Kereta Api Mainan Website Birthday Nama Tamu RSVP Maps",
+    "pembuka": "Tuut tuut! Kereta mainan membawa kue, kado & angka usia si kecil, acara tampil sebagai karcis per stasiun, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto si kecil boleh tidak dikirim, undangan tetap seru dengan ilustrasi kereta mainan & papan stasiun seperti pada gambar."
+  }
+}

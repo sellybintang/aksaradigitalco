@@ -105,7 +105,7 @@
       giftAddress: r.alamat_kado || '',
       dishes: split(r.jamuan, /[\r\n|]+/),   // opsional: daftar hidangan/jamuan (dipakai tema syukuran)
       // Aqiqah / kelahiran: data anak (pria_* = Ayah, wanita_* = Ibu). Kosong di undangan pernikahan & syukuran.
-      child: { name: r.anak_nama || '', nick: r.anak_panggilan || (r.anak_nama || '').split(' ')[0], born: r.anak_lahir || '', info: r.anak_keterangan || '', meaning: r.anak_arti || '', photo: media(r.anak_foto) },
+      child: { name: r.anak_nama || '', nick: r.anak_panggilan || (r.anak_nama || '').split(' ')[0], born: r.anak_lahir || '', info: r.anak_keterangan || '', meaning: r.anak_arti || '', age: r.anak_usia || '', photo: media(r.anak_foto) },
       cover: media(r.foto_sampul), couplephoto: media(r.foto_berdua), music: /^(-|tidak|tanpa)$/i.test(String(r.musik || '').trim()) ? '' : media(r.musik, 'audio'),
       noMusic: /^(-|tidak|tanpa)$/i.test(String(r.musik || '').trim()),   // "-" / "tidak" = tanpa musik
       photoCredit: r.kredit_foto || '',

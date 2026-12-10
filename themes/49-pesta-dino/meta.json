@@ -1,0 +1,147 @@
+{
+  "nama": "Pesta Dino",
+  "tagline": "Undangan ulang tahun anak bertema dinosaurus kartun: dino kecil bertopi pesta, daun hutan, gunung api mungil & kue berlilin",
+  "demo": "demo-pesta-dino",
+  "musik": "/assets/music/ultah.mp3",
+  "acara": "Pesta Ulang Tahun",
+  "slugAwal": "ultah",
+  "menu": {
+    "Mempelai": "Si Kecil",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kado"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#2f9e44",
+    "bg2": "#2ec4b6",
+    "kertas": "#fff8e4",
+    "aksen": "#ffd43b",
+    "teks": "#fffdf5",
+    "teksRedup": "rgba(255,253,245,.82)"
+  },
+  "font": {
+    "judul": "'Fredoka', 'Baloo 2', sans-serif",
+    "label": "'Baloo 2', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Baloo+2:wght@500;600;700;800&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Si Kecil"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "rsvp",
+        "RSVP & Ucapan"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Profil si kecil & usia ulang tahunnya",
+      "Hitung mundur hari pesta",
+      "RSVP & ucapan dari tamu",
+      "Detail acara + Denah Lokasi (Google Maps)",
+      "Menu jamuan & kue pesta",
+      "Amplop / kado digital (opsional)",
+      "Musik latar yang ceria"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Profil Si Kecil",
+      "RSVP",
+      "Ucapan Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Ucapan",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama & usia si kecil, nama orang tua, jadwal & alamat pesta lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu ulang tahun atau lagu favorit si kecil, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si kecil & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan ulang tahun siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk teman sekolah, tetangga & keluarga, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si kecil"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & ucapan tamu untuk si kecil kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan ulang tahun siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Ulang Tahun Anak Tema Dinosaurus Pesta Dino Website Nama Tamu RSVP Maps",
+    "pembuka": "Seru & penuh warna: telur dino menetas saat undangan dibuka, dino kecil bertopi pesta menyambut tamu, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto si kecil boleh tidak dikirim, undangan tetap seru dengan ilustrasi dino kecil seperti pada gambar."
+  }
+}

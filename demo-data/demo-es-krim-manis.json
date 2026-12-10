@@ -1,0 +1,53 @@
+{
+  "slug": "demo-es-krim-manis",
+  "template": "54-es-krim-manis",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Zahra Aulia Ramadhani",
+  "anak_panggilan": "Zahra",
+  "anak_usia": "6",
+  "anak_lahir": "",
+  "anak_keterangan": "Putri pertama · penggemar es krim stroberi",
+  "anak_arti": "Zahra: bunga yang cerah · Aulia: yang terkasih · Ramadhani: lahir di bulan penuh berkah. Semoga tumbuh mekar, ceria, dan selalu disayangi banyak orang.",
+  "anak_foto": "",
+  "pria_nama": "Arif Ramadhan",
+  "pria_panggilan": "Arif",
+  "wanita_nama": "Dewi Lestari",
+  "wanita_panggilan": "Dewi",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Pesta Ulang Tahun",
+  "akad_mulai": "2027-05-22 15:30",
+  "akad_selesai": "2027-05-22 17:00",
+  "akad_tempat": "Kedai Es Krim Manis Sekali",
+  "akad_alamat": "Jl. Raya Darmo Permai No. 21, Dukuh Pakis, Kota Surabaya",
+  "resepsi_judul": "Tiup Lilin & Potong Kue",
+  "resepsi_mulai": "2027-05-22 17:00",
+  "resepsi_selesai": "2027-05-22 17:45",
+  "resepsi_tempat": "Kedai Es Krim Manis Sekali",
+  "resepsi_alamat": "Jl. Raya Darmo Permai No. 21, Dukuh Pakis, Kota Surabaya",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "Mei 2021|Si Mungil Datang|Hari paling manis untuk Ayah & Bunda: Zahra lahir dengan pipi merah muda seperti es krim stroberi.\nUsia 3 Tahun|Suapan Pertama|Es krim vanila pertama di taman kota. Zahra tertawa sampai belepotan, lalu minta tambah satu sendok lagi.\nMei 2027|Siap Berpesta!|Sekarang Zahra sudah 6 tahun dan ingin merayakannya bersama semua teman dengan es krim warna-warni!",
+  "jamuan": "Es Krim 3 Rasa (Stroberi, Mint, Cokelat)|Kue Ulang Tahun Stroberi|Sundae Taburan Meses|Es Loli Buah|Nasi Ayam Mini|Jus Stroberi Segar",
+  "rekening": "BCA|1234567890|Dewi Lestari",
+  "alamat_kado": "",
+  "musik": "/assets/music/ultah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Kakek & Nenek Surabaya",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat ulang tahun ke-6, cucu Nenek tersayang! Semoga Zahra sehat selalu, makin pintar, dan hatinya semanis es krim."
+    },
+    {
+      "nama": "Tante Rina & Kak Salsa",
+      "kehadiran": "Hadir",
+      "ucapan": "Happy birthday, Zahra! Semoga pestanya seru dan es krimnya tidak cepat meleleh. Sampai jumpa di kedai ya!"
+    },
+    {
+      "nama": "Bu Guru Maya (TK Ceria)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat ulang tahun, Zahra! Semoga selalu ceria, rajin belajar, dan suka berbagi dengan teman-teman."
+    }
+  ]
+}
