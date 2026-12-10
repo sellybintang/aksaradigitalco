@@ -7,6 +7,7 @@ Data klien dipisah **per topik**, satu tab per topik, dengan nama kolom yang ses
 | **Klien** | Pernikahan | AD001–AD012, AD019–AD024 |
 | **Syukuran** | Syukuran Rumah Baru | AD013–AD018 |
 | **Aqiqah** | Aqiqah & Kelahiran | AD025–AD030 |
+| **Khitanan** | Khitanan / Sunatan | AD031–AD036 |
 
 Slug (alamat link) harus unik di semua tab. Website tidak perlu tahu tab mana: Apps Script mencari slug di semua tab
 dan menerjemahkan kolomnya (`TOPIK[..].peta` di `apps-script/Code.gs`). Topik baru = tambah satu entri `TOPIK` + temanya di `TEMA`.
@@ -131,6 +132,22 @@ Jalankan `pasangPilihan()` sekali dari editor Apps Script (juga otomatis di `sia
 | `cerita`, `galeri`, `foto_keluarga` | opsional | |
 | `musik` | `aqiqah` (bawaan) atau link sendiri | |
 | `rekening`, `alamat_kado` | opsional: tampil sebagai "Kado untuk Si Kecil" | `BSI|7123456789|Fajar Ramadhan` |
+
+## Tab "Khitanan" — Khitanan / Sunatan (AD031–AD036)
+
+| Kolom | Isi | Contoh |
+|---|---|---|
+| `slug`, `template`, `status`, `aktif_sampai` | sama seperti pernikahan | `khitan-raffa`, `AD031 · Jagoan Cilik` |
+| `anak_nama`, `anak_panggilan` | nama si jagoan | `Muhammad Raffa Alfarizi`, `Raffa` |
+| `anak_keterangan` | opsional: anak ke-, usia, kelas | `Putra kedua · 8 tahun` |
+| `anak_arti` | opsional: arti / doa di balik nama | |
+| `foto_anak` | opsional: foto si jagoan (kosong → ilustrasi) | |
+| `ayah_*`, `ibu_*` | nama, panggilan, foto orang tua | `Hendra Saputra`, `Wulan Sari` |
+| `acara1_*`, `acara2_*` | acara utama & kedua (opsional) | `Tasyakuran Khitanan`, `Ramah Tamah` |
+| `zona_waktu`, `kutipan`, `kutipan_sumber` | doa / ayat | `QS. Al-Furqan: 74` |
+| `jamuan`, `cerita`, `galeri`, `foto_keluarga` | opsional | |
+| `musik` | musik bawaan (sementara `aqiqah`) atau link sendiri | |
+| `rekening`, `alamat_kado` | opsional: tampil sebagai "Kado untuk Si Jagoan" | |
 
 ## Memindahkan baris lama
 

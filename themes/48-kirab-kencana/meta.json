@@ -1,0 +1,147 @@
+{
+  "nama": "Kirab Kencana",
+  "tagline": "Undangan khitanan adat Jawa: kirab pengantin sunat berkuda di bawah payung emas, gunungan & batik parang",
+  "demo": "demo-kirab-kencana",
+  "slugAwal": "khitan",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Khitanan",
+  "menu": {
+    "Mempelai": "Pengantin Sunat",
+    "Ucapan": "Doa",
+    "Hadiah": "Kado"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#2c1a0e",
+    "bg2": "#6b3f1f",
+    "kertas": "#f5ead4",
+    "aksen": "#c9a24f",
+    "teks": "#f5ead4",
+    "teksRedup": "rgba(245,234,212,.8)"
+  },
+  "font": {
+    "judul": "'Cinzel', Georgia, serif",
+    "label": "'Lato', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Lato:wght@400;700;900&family=Amiri&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Pengantin Sunat"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "rsvp",
+        "RSVP & Doa"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Profil pengantin sunat & orang tua",
+      "Hitung mundur hari khitanan",
+      "RSVP & doa restu dari tamu",
+      "Jadwal kirab & Petunjuk Lokasi",
+      "Ringkasan hidangan kenduri",
+      "Amplop / kado digital (opsional)",
+      "Musik latar yang syahdu"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Adat Jawa",
+      "RSVP",
+      "Doa Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Doa",
+      "Petunjuk Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama pengantin sunat, nama orang tua, jadwal kirab & alamat acara lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai shalawat, gendhing Jawa atau lagu pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data pengantin sunat & teks boleh direvisi sampai pas sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan khitanan siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk eyang, pakde-bude, tetangga & teman sekolah, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si jagoan"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & doa restu tamu untuk si jagoan kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan khitanan siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Khitanan Sunatan Adat Jawa Tema Kirab Kencana Website Nama Tamu RSVP Maps",
+    "pembuka": "Anggun & khidmat: pengantin sunat berbeskap dan blangkon dikirab berkuda di bawah payung emas, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto si jagoan boleh tidak dikirim, undangan tetap anggun dengan ilustrasi kirab berkuda seperti pada gambar."
+  }
+}

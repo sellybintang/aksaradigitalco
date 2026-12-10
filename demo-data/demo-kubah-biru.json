@@ -1,0 +1,52 @@
+{
+  "slug": "demo-kubah-biru",
+  "template": "44-kubah-biru",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Muhammad Raffa Alfarizi",
+  "anak_panggilan": "Raffa",
+  "anak_lahir": "",
+  "anak_keterangan": "Putra pertama · 10 tahun",
+  "anak_arti": "Muhammad: yang terpuji · Raffa: yang mengangkat derajat · Alfarizi: sang ksatria. Semoga tumbuh menjadi pribadi yang terpuji akhlaknya, berani membela kebenaran, dan mengharumkan nama keluarga.",
+  "anak_foto": "",
+  "pria_nama": "Hendra Wijaya",
+  "pria_panggilan": "Hendra",
+  "wanita_nama": "Siti Nurhaliza",
+  "wanita_panggilan": "Siti",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Walimatul Khitan",
+  "akad_mulai": "2027-07-11 13:00",
+  "akad_selesai": "2027-07-11 15:00",
+  "akad_tempat": "Kediaman Bapak Hendra Wijaya",
+  "akad_alamat": "Jl. Cempaka Putih No. 21, Kel. Sukamaju, Kec. Cilodong, Depok",
+  "resepsi_judul": "Ramah Tamah",
+  "resepsi_mulai": "2027-07-11 15:30",
+  "resepsi_selesai": "2027-07-11 18:00",
+  "resepsi_tempat": "Kediaman Bapak Hendra Wijaya",
+  "resepsi_alamat": "Jl. Cempaka Putih No. 21, Kel. Sukamaju, Kec. Cilodong, Depok",
+  "kutipan": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyenang hati, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+  "kutipan_sumber": "QS. Al-Furqan: 74",
+  "cerita": "2017|Hadiah dari Allah|Raffa hadir sebagai putra pertama, pelengkap kebahagiaan keluarga kecil kami.\n2023|Khatam Iqra'|Dengan sabar belajar mengaji setiap sore, Raffa menuntaskan Iqra' dan mulai membaca Al-Qur'an.\n2027|Siap Jadi Jagoan|Dengan berani Raffa sendiri yang meminta dikhitan, sebagai langkah menjadi muslim yang taat.",
+  "jamuan": "Nasi Kuning Tumpeng|Ayam Bakakak|Sate Ayam|Gulai Kambing|Aneka Kue Basah|Es Buah",
+  "rekening": "BSI|7219876543|Hendra Wijaya",
+  "alamat_kado": "",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Kakek & Nenek Sukabumi",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat ya cucu kakek, Raffa sudah jadi jagoan. Semoga cepat pulih, menjadi anak saleh yang rajin salat dan berbakti kepada orang tua."
+    },
+    {
+      "nama": "Om Dimas & Tante Rara",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallahu fiik, Raffa! Semoga khitanannya lancar, lekas sembuh, dan tumbuh menjadi pemuda yang kuat iman dan ilmunya."
+    },
+    {
+      "nama": "Keluarga Pak RT Bambang",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas khitanan ananda Raffa. Semoga menjadi penyejuk hati keluarga dan selalu dalam lindungan Allah SWT."
+    }
+  ]
+}

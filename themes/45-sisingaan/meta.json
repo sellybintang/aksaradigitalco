@@ -1,0 +1,146 @@
+{
+  "nama": "Sisingaan",
+  "tagline": "Undangan khitanan adat Sunda: arak-arakan sisingaan, umbul-umbul berkibar & awan mega mendung",
+  "demo": "demo-sisingaan",
+  "slugAwal": "khitan",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Khitanan",
+  "menu": {
+    "Mempelai": "Pengantin Sunat",
+    "Ucapan": "Doa"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#5a1420",
+    "bg2": "#8e1b26",
+    "kertas": "#fbf1dc",
+    "aksen": "#e3ad45",
+    "teks": "#fbf1dc",
+    "teksRedup": "rgba(251,241,220,.8)"
+  },
+  "font": {
+    "judul": "'Yeseva One', Georgia, serif",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Yeseva+One&family=Nunito:wght@500;600;700;800&family=Amiri&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pembuka"
+      ],
+      [
+        "couple",
+        "Pengantin Sunat"
+      ],
+      [
+        "events",
+        "Acara"
+      ],
+      [
+        "rsvp",
+        "RSVP & Doa"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Profil si jagoan & nama orang tua",
+      "Hitung mundur hari khitanan",
+      "RSVP & doa dari tamu",
+      "Jadwal arak-arakan & Denah Lokasi",
+      "Ringkasan menu jamuan syukuran",
+      "Amplop / kado digital (opsional)",
+      "Musik latar yang ceria"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Adat Sunda",
+      "RSVP",
+      "Doa Tamu",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Doa",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama si jagoan, nama orang tua, jadwal & alamat acara lewat chat Shopee.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu, shalawat atau musik Sunda pilihan keluarga, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Data si jagoan & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan khitanan siap dibagikan"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk kerabat, tetangga & teman sekolah, berapa pun jumlahnya"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama si jagoan"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap RSVP & Ucapan",
+        "Daftar kehadiran & doa tamu untuk si jagoan kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan khitanan siap kirim, tinggal salin & tempel"
+      ]
+    ],
+    "judul": "Undangan Digital Khitanan Sunatan Adat Sunda Tema Sisingaan Website Nama Tamu RSVP Maps",
+    "pembuka": "Meriah & penuh doa: si jagoan diarak di atas sisingaan diiringi umbul-umbul, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto si jagoan boleh tidak dikirim, undangan tetap meriah dengan ilustrasi sisingaan seperti pada gambar."
+  }
+}

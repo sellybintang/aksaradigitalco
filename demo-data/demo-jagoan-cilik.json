@@ -1,0 +1,52 @@
+{
+  "slug": "demo-jagoan-cilik",
+  "template": "43-jagoan-cilik",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Muhammad Alif Ramadhan",
+  "anak_panggilan": "Alif",
+  "anak_lahir": "",
+  "anak_keterangan": "Putra kedua · 8 tahun",
+  "anak_arti": "Alif: huruf pertama, yang terdepan · Ramadhan: bulan penuh berkah. Semoga tumbuh menjadi anak yang selalu terdepan dalam kebaikan dan membawa berkah bagi keluarga.",
+  "anak_foto": "",
+  "pria_nama": "Hendra Saputra",
+  "pria_panggilan": "Hendra",
+  "wanita_nama": "Nurul Aini",
+  "wanita_panggilan": "Nurul",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Tasyakuran Khitanan",
+  "akad_mulai": "2027-02-07 09:00",
+  "akad_selesai": "2027-02-07 11:00",
+  "akad_tempat": "Kediaman Bapak Hendra Saputra",
+  "akad_alamat": "Jl. Kenanga No. 21, Perumahan Griya Asri, Cibinong, Kabupaten Bogor",
+  "resepsi_judul": "Ramah Tamah & Hiburan Anak",
+  "resepsi_mulai": "2027-02-07 11:00",
+  "resepsi_selesai": "2027-02-07 14:00",
+  "resepsi_tempat": "Kediaman Bapak Hendra Saputra",
+  "resepsi_alamat": "Jl. Kenanga No. 21, Perumahan Griya Asri, Cibinong, Kabupaten Bogor",
+  "kutipan": "Ya Tuhan kami, anugerahkanlah kepada kami pasangan kami dan keturunan kami sebagai penyenang hati kami, dan jadikanlah kami pemimpin bagi orang-orang yang bertakwa.",
+  "kutipan_sumber": "QS. Al-Furqan: 74",
+  "cerita": "Bulan Ramadhan 2018|Jagoan Kecil Lahir|Di sepuluh malam terakhir Ramadhan, Allah menitipkan Alif kepada kami. Tangisnya yang kencang jadi tanda ia jagoan sejak awal.\nUsia 7 Tahun|Hafal Juz Amma|Setiap ba'da Maghrib Alif setia mengaji bersama kakaknya, hingga juz terakhir Al-Qur'an pun ia hafal.\nAwal 2027|Siap Dikhitan!|Dengan berani Alif sendiri yang berkata, \"Aku sudah siap, Yah!\" Alhamdulillah, khitanan berjalan lancar.",
+  "jamuan": "Nasi Tumpeng Kuning|Ayam Bakar Madu|Sate Ayam|Sayur Lodeh & Kerupuk|Aneka Jajanan Pasar|Es Buah Segar",
+  "rekening": "BCA|1234567890|Hendra Saputra",
+  "alamat_kado": "",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Kakek & Nenek Cibinong",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah cucuku Alif, jagoan Kakek! Semoga menjadi anak saleh, sehat selalu, dan berbakti kepada ayah & ibu."
+    },
+    {
+      "nama": "Om Rizal & Tante Dewi",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat ya Alif, sudah jadi anak hebat dan pemberani! Semoga lekas pulih dan makin rajin ibadahnya."
+    },
+    {
+      "nama": "Keluarga Pak RT Sulaiman",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas khitanan Ananda Alif. Semoga menjadi anak yang taat, cerdas, dan kelak menjadi pemimpin yang amanah."
+    }
+  ]
+}

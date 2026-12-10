@@ -1,0 +1,52 @@
+{
+  "slug": "demo-sisingaan",
+  "template": "45-sisingaan",
+  "status": "aktif",
+  "aktif_sampai": "2099-12-31",
+  "anak_nama": "Fathan Ramadhan Hidayat",
+  "anak_panggilan": "Fathan",
+  "anak_lahir": "",
+  "anak_keterangan": "Putra bungsu · 7 tahun",
+  "anak_arti": "Fathan: kemenangan · Ramadhan: bulan penuh berkah · Hidayat: petunjuk. Semoga menjadi anak saleh yang selalu dibimbing di jalan kebaikan.",
+  "anak_foto": "",
+  "pria_nama": "Asep Saepul Hidayat",
+  "pria_panggilan": "Asep",
+  "wanita_nama": "Euis Nurhayati",
+  "wanita_panggilan": "Euis",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Arak-arakan Sisingaan",
+  "akad_mulai": "2027-07-11 07:30",
+  "akad_selesai": "2027-07-11 09:30",
+  "akad_tempat": "Berangkat dari Kediaman Bapak Asep Saepul Hidayat",
+  "akad_alamat": "Jl. Otto Iskandardinata No. 21, Karanganyar, Kec. Subang, Kab. Subang, Jawa Barat",
+  "resepsi_judul": "Tasyakuran Khitanan",
+  "resepsi_mulai": "2027-07-11 10:00",
+  "resepsi_selesai": "2027-07-11 14:00",
+  "resepsi_tempat": "Kediaman Bapak Asep Saepul Hidayat",
+  "resepsi_alamat": "Jl. Otto Iskandardinata No. 21, Karanganyar, Kec. Subang, Kab. Subang, Jawa Barat",
+  "kutipan": "Wahai anakku, dirikanlah salat dan suruhlah (manusia) berbuat yang makruf dan cegahlah (mereka) dari yang mungkar, serta bersabarlah terhadap apa yang menimpamu.",
+  "kutipan_sumber": "QS. Luqman: 17",
+  "cerita": "Usia 5 Tahun|Mulai Mengaji|Setiap sore Fathan berangkat ke madrasah dekat rumah, belajar huruf hijaiyah bersama teman-temannya.\nAwal 2027|Khatam Iqra|Alhamdulillah, Fathan menuntaskan Iqra jilid 6 dan mulai membaca Al-Qur'an.\n11 Juli 2027|Siap Dikhitan|Dengan berani Fathan memilih sendiri hari khitanannya, tanda ia siap melangkah menjadi anak yang lebih dewasa.",
+  "jamuan": "Nasi Liwet Sunda|Ayam Bakakak|Pepes Ikan Mas|Sambal Dadak & Lalapan|Bajigur & Bandrek|Aneka Kue Basah",
+  "rekening": "Bank BJB|0012345678901|Asep Saepul Hidayat",
+  "alamat_kado": "",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Aki & Nini Subang",
+      "kehadiran": "Hadir",
+      "ucapan": "Wilujeng, incu Aki! Semoga Fathan jadi anak saleh, cepat pulih, sehat selalu, dan berbakti ka sepuh."
+    },
+    {
+      "nama": "Uwa Dedi & Keluarga",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah, Fathan jagoan! Semoga khitanannya lancar, menjadi anak yang taat beribadah dan membanggakan Apa & Ambu."
+    },
+    {
+      "nama": "Ustadzah Neng",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat ya Fathan, murid Ibu yang rajin mengaji. Semoga Allah memberkahi dan menjadikanmu penyejuk hati orang tua."
+    }
+  ]
+}

@@ -43,6 +43,12 @@ window.UNDANGAN_CONFIG = {
     AD028: '40-mihrab-emas',         // Aqiqah & Kelahiran, islami, lengkung mihrab hijau zamrud & emas
     AD029: '41-balon-udara',         // Aqiqah & Kelahiran, langit biru, awan & balon udara
     AD030: '42-buku-dongeng',        // Aqiqah & Kelahiran, buku cerita bergambar krayon
+    AD031: '43-jagoan-cilik',        // Khitanan, komik pahlawan cilik (titik halftone & balon kata)
+    AD032: '44-kubah-biru',          // Khitanan, islami biru & perak, kubah & ubin geometris
+    AD033: '45-sisingaan',           // Khitanan, adat Sunda, arak-arakan sisingaan & mega mendung
+    AD034: '46-petualang-cilik',     // Khitanan, peta harta karun & kompas petualangan
+    AD035: '47-astronot-cilik',      // Khitanan, luar angkasa, roket & planet
+    AD036: '48-kirab-kencana',       // Khitanan, adat Jawa, kirab pengantin sunat & batik parang
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -51,6 +57,17 @@ window.UNDANGAN_CONFIG = {
     // produk gabungan per jenis acara (1 produk Shopee, variasi = tema/SKU): node tools/render-mockups.js bundel syukuran
     // basis = tema yang teks katalog & warnanya dipakai untuk gambar Nama Tamu / Fitur / Cara Order / Fasilitas
     bundel: {
+      // Khitanan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel khitan
+      khitan: {
+        nama: 'Khitanan',
+        themes: ['43-jagoan-cilik', '44-kubah-biru', '45-sisingaan', '46-petualang-cilik', '47-astronot-cilik', '48-kirab-kencana'],
+        basis: '43-jagoan-cilik',
+        tamu: ['44-kubah-biru', '48-kirab-kencana'],
+        fitur: [['47-astronot-cilik', 'events'], ['45-sisingaan', 'cover'], ['46-petualang-cilik', 'couple']],
+        order: '43-jagoan-cilik',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'khitan-alif',
+      },
       // Aqiqah & Kelahiran (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel aqiqah
       aqiqah: {
         nama: 'Aqiqah & Kelahiran',
