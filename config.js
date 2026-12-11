@@ -55,6 +55,12 @@ window.UNDANGAN_CONFIG = {
     AD040: '52-kereta-pesta',        // Ulang Tahun Anak, kereta mainan membawa kue & kado
     AD041: '53-dunia-laut',          // Ulang Tahun Anak, bawah laut, ikan, gurita & gelembung
     AD042: '54-es-krim-manis',       // Ulang Tahun Anak, kedai es krim pastel & taburan warna-warni
+    AD043: '55-cincin-kencana',      // Lamaran, elegan champagne & emas, kotak cincin beludru
+    AD044: '56-seserahan',           // Lamaran, adat nusantara, baki seserahan, janur & batik
+    AD045: '57-taman-mawar',         // Lamaran, romantis pastel, mawar cat air & buket bunga
+    AD046: '58-khitbah',             // Lamaran, islami (khitbah), hijau zamrud & emas, lengkung & lentera
+    AD047: '59-save-the-date',       // Lamaran, modern minimalis, tiket & kalender "Save the Date"
+    AD048: '60-siger-sunda',         // Lamaran, adat Sunda (neundeun omong / seserahan), siger & kain songket
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -63,6 +69,18 @@ window.UNDANGAN_CONFIG = {
     // produk gabungan per jenis acara (1 produk Shopee, variasi = tema/SKU): node tools/render-mockups.js bundel syukuran
     // basis = tema yang teks katalog & warnanya dipakai untuk gambar Nama Tamu / Fitur / Cara Order / Fasilitas
     bundel: {
+      // Lamaran / Tunangan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel lamaran
+      lamaran: {
+        nama: 'Lamaran',
+        themes: ['55-cincin-kencana', '56-seserahan', '57-taman-mawar', '58-khitbah', '59-save-the-date', '60-siger-sunda'],
+        basis: '55-cincin-kencana',
+        tamu: ['57-taman-mawar', '60-siger-sunda'],
+        fitur: [['58-khitbah', 'events'], ['59-save-the-date', 'cover'], ['56-seserahan', 'couple']],
+        order: '58-khitbah',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'lamaran-bima-salsa',
+        daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Profil kedua calon & orang tua', 'Hitung mundur menuju hari lamaran', 'Acara lamaran & ramah tamah + Maps', 'RSVP & ucapan doa restu dari tamu', 'Tanda kasih / amplop digital (opsional)', 'Tetap cantik walau tanpa foto'],
+      },
       // Ulang Tahun Anak (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel ultah
       ultah: {
         nama: 'Ulang Tahun Anak',

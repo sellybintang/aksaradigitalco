@@ -1,0 +1,70 @@
+{
+  "nama": "Taman Mawar",
+  "tagline": "Undangan lamaran romantis di taman mawar: buket mawar cat air berpita, gapura bunga, kelopak melayang & kartu catatan tulisan tangan",
+  "demo": "demo-taman-mawar",
+  "musik": "/assets/music/default-wedding.mp3",
+  "acara": "Lamaran",
+  "pasangan": true,
+  "slugAwal": "lamaran",
+  "menu": {
+    "Mempelai": "Kedua Calon",
+    "Hadiah": "Tanda Kasih"
+  },
+  "warna": {
+    "bg": "#6e3f4a",
+    "bg2": "#b9727c",
+    "kertas": "#fdf8f3",
+    "aksen": "#f3c3bd",
+    "teks": "#fff7f3",
+    "teksRedup": "rgba(255,247,243,.78)"
+  },
+  "font": {
+    "judul": "'Great Vibes', 'Cormorant Garamond', cursive",
+    "serif": "'Cormorant Garamond', Georgia, serif",
+    "label": "'Jost', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "hero", "couple", "countdown", "events", "story", "gallery", "rsvp"],
+    "tampilan": [
+      ["cover", "Gapura Mawar"],
+      ["hero", "Pembuka"],
+      ["countdown", "Karangan Bunga"],
+      ["events", "Acara"]
+    ],
+    "fitur": ["events", "cover", "countdown"]
+  },
+  "video": {
+    "sampul": 4200
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Profil kedua calon & orang tua",
+      "Hitung mundur dalam karangan mawar",
+      "RSVP & ucapan doa dari tamu",
+      "Kartu acara + Denah Lokasi (Maps)",
+      "Galeri foto & kisah singkat",
+      "Tanda kasih / amplop digital (opsional)",
+      "Musik latar romantis"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Hitung Mundur", "RSVP", "Ucapan Tamu", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama kedua calon, nama orang tua, jadwal & alamat acara lamaran (plus foto bila ada) lewat chat Shopee.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu romantis favorit kalian, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Data & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan lamaran siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk keluarga, sahabat & kerabat, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama kalian berdua"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & doa tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan lamaran siap kirim, tinggal salin & tempel"]
+    ],
+    "judul": "Undangan Digital Lamaran Tunangan Tema Taman Mawar Romantis Pastel Bunga Cat Air Website Nama Tamu RSVP Maps",
+    "pembuka": "Lamaran bernuansa taman mawar: foto kalian dibingkai gapura bunga dengan kartu catatan \"Kami akan bertunangan\", kuncup mawar mekar menjadi buket saat undangan dibuka, dan setiap tamu disapa dengan namanya sendiri.",
+    "catatan": "foto boleh tidak dikirim: gapura & bingkai akan berisi inisial kedua calon dengan latar cat air, dan pembuka menampilkan buket mawar berpita."
+  }
+}

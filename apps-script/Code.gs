@@ -7,6 +7,8 @@
  *   "Syukuran" : Syukuran Rumah Baru (bapak_* / ibu_* / acara1_* / acara2_* / foto_rumah …)
  *   "Aqiqah"   : Aqiqah & Kelahiran (anak_* / ayah_* / ibu_* / acara1_* / acara2_* / foto_bayi …)
  *   "Khitanan" : Khitanan / Sunatan (anak_* / ayah_* / ibu_* / acara1_* / acara2_* / foto_anak …)
+ *   "Ulang Tahun" : Ulang Tahun Anak (anak_* + anak_usia / ayah_* / ibu_* / acara1_* / acara2_* …)
+ *   "Lamaran"  : Lamaran / Tunangan (pria_* / wanita_* / acara1_* / acara2_* …)
  * Website tetap menerima format yang sama: tiap tab diterjemahkan lewat TOPIK[..].peta.
  * Sheet "Ucapan" : waktu | slug | nama | kehadiran | jumlah | ucapan  (diisi otomatis dari RSVP, semua topik)
  *
@@ -43,6 +45,9 @@ const TEMA = [
   ['AD037', '49-pesta-dino', 'Pesta Dino', 'ultah'], ['AD038', '50-kastil-peri', 'Kastil Peri', 'ultah'],
   ['AD039', '51-sirkus-ceria', 'Sirkus Ceria', 'ultah'], ['AD040', '52-kereta-pesta', 'Kereta Pesta', 'ultah'],
   ['AD041', '53-dunia-laut', 'Dunia Laut', 'ultah'], ['AD042', '54-es-krim-manis', 'Es Krim Manis', 'ultah'],
+  ['AD043', '55-cincin-kencana', 'Cincin Kencana', 'lamaran'], ['AD044', '56-seserahan', 'Seserahan', 'lamaran'],
+  ['AD045', '57-taman-mawar', 'Taman Mawar', 'lamaran'], ['AD046', '58-khitbah', 'Khitbah', 'lamaran'],
+  ['AD047', '59-save-the-date', 'Save the Date', 'lamaran'], ['AD048', '60-siger-sunda', 'Siger Sunda', 'lamaran'],
 ];
 const label_ = (t) => t[0] + ' · ' + t[2];
 const temaDari_ = (v) => { const s = String(v || '').trim().toLowerCase(); return TEMA.find((x) => s === x[0].toLowerCase() || s === x[1] || s.indexOf(x[0].toLowerCase() + ' ') === 0); };
@@ -229,6 +234,36 @@ const TOPIK = {
       ayah_nama: 'Rendi Pratama', ayah_panggilan: 'Rendi', ibu_nama: 'Andini Lestari', ibu_panggilan: 'Andini',
       acara1_judul: 'Pesta Ulang Tahun', acara1_mulai: '2027-08-15 15:00', acara1_tempat: 'Kediaman Bp. Rendi', acara1_alamat: 'Jl. Flamboyan No. 3, Depok',
       musik: 'ultah', _no_pesanan: 'CONTOH-005', _catatan: 'Baris contoh — boleh dihapus',
+    },
+  },
+  lamaran: {
+    sheet: 'Lamaran', nama: 'Lamaran / Tunangan', warna: '#f4e9e1',
+    kolom: ['slug', 'template', 'status', 'aktif_sampai',
+      'pria_nama', 'pria_panggilan', 'pria_ortu', 'pria_foto', 'pria_ig',
+      'wanita_nama', 'wanita_panggilan', 'wanita_ortu', 'wanita_foto', 'wanita_ig']
+      .concat(acara_('acara1'), acara_('acara2'), ['zona_waktu',
+        'kutipan', 'kutipan_sumber', 'cerita', 'galeri', 'foto_sampul', 'foto_berdua', 'musik',
+        'rekening', 'alamat_kado', 'kredit_foto']),
+    peta: {
+      acara1_judul: 'akad_judul', acara1_mulai: 'akad_mulai', acara1_selesai: 'akad_selesai', acara1_tempat: 'akad_tempat', acara1_alamat: 'akad_alamat', acara1_maps: 'akad_maps',
+      acara2_judul: 'resepsi_judul', acara2_mulai: 'resepsi_mulai', acara2_selesai: 'resepsi_selesai', acara2_tempat: 'resepsi_tempat', acara2_alamat: 'resepsi_alamat', acara2_maps: 'resepsi_maps',
+    },
+    judul: ['Lamaran', 'Acara Lamaran', 'Tukar Cincin', 'Pertunangan', 'Khitbah', 'Seserahan', 'Silaturahmi Keluarga', 'Ramah Tamah'],
+    musik: MUSIK_NIKAH,
+    catatan: {
+      pria_nama: 'Nama lengkap pria + gelar.', pria_ortu: 'Putra dari Bapak … & Ibu ….',
+      wanita_nama: 'Nama lengkap wanita + gelar.', wanita_ortu: 'Putri dari Bapak … & Ibu ….',
+      acara1_judul: 'Acara utama, mis. Lamaran / Tukar Cincin.', acara2_judul: 'Acara kedua (opsional), mis. Ramah Tamah. Kosongkan acara2_mulai bila tidak ada.',
+      foto_sampul: 'Foto sampul (opsional, boleh link Google Drive).', foto_berdua: 'Foto berdua (opsional).',
+      cerita: 'Opsional, satu baris per kisah: tahun|judul|cerita.',
+      rekening: 'Opsional, tampil sebagai "Tanda Kasih". Satu baris per rekening: BANK|nomor|atas nama.',
+    },
+    contoh: {
+      slug: 'lamaran-bima-salsa', template: 'AD043', status: 'draft', aktif_sampai: '2027-12-31',
+      pria_nama: 'Bima Arya Nugraha, S.Kom.', pria_panggilan: 'Bima', pria_ortu: 'Bapak Darmawan & Ibu Ratna',
+      wanita_nama: 'Salsabila Putri, S.Psi.', wanita_panggilan: 'Salsa', wanita_ortu: 'Bapak Hasan & Ibu Fitri',
+      acara1_judul: 'Lamaran', acara1_mulai: '2027-03-20 10:00', acara1_tempat: 'Kediaman Bp. Hasan', acara1_alamat: 'Jl. Teratai No. 12, Malang',
+      musik: 'default-wedding', _no_pesanan: 'CONTOH-006', _catatan: 'Baris contoh — boleh dihapus',
     },
   },
 };

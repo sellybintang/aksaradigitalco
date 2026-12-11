@@ -1,0 +1,67 @@
+{
+  "nama": "Seserahan",
+  "tagline": "Undangan lamaran adat nusantara: baki seserahan berselubung batik, kotak hantaran berpita emas, hiasan janur & untaian melati dalam warna sage, terakota & krem",
+  "demo": "demo-seserahan",
+  "musik": "/assets/music/default-wedding.mp3",
+  "acara": "Lamaran",
+  "pasangan": true,
+  "slugAwal": "lamaran",
+  "menu": {
+    "Mempelai": "Kedua Calon",
+    "Hadiah": "Tanda Kasih"
+  },
+  "warna": {
+    "bg": "#56654a",
+    "bg2": "#b5603e",
+    "kertas": "#fbf7ee",
+    "aksen": "#c49a48",
+    "teks": "#fbf6ea",
+    "teksRedup": "rgba(251,246,234,.78)"
+  },
+  "font": {
+    "judul": "'Marcellus', 'Cormorant Garamond', serif",
+    "label": "'Jost', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Marcellus&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&family=Jost:wght@300;400;500;600&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "hantaran", "countdown", "story", "rsvp", "gift"],
+    "tampilan": [
+      ["cover", "Pembuka"],
+      ["couple", "Kedua Calon"],
+      ["hantaran", "Baki Seserahan"],
+      ["events", "Acara"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Profil kedua calon & orang tua",
+      "Ilustrasi baki seserahan bermakna",
+      "Hitung mundur hari lamaran",
+      "RSVP & ucapan doa restu",
+      "Denah lokasi & simpan ke kalender",
+      "Tanda kasih / amplop digital (opsional)",
+      "Musik latar"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Kedua Calon", "RSVP", "Ucapan", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama kedua calon, nama orang tua, jadwal & alamat acara lamaran (foto opsional) lewat chat Shopee.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu pilihan Anda untuk acara lamaran, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Data kedua calon & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan lamaran siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk keluarga besar, kerabat & tetangga, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama kedua calon"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & doa restu tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan lamaran siap kirim, tinggal salin & tempel"]
+    ],
+    "judul": "Undangan Digital Lamaran Tunangan Adat Jawa Seserahan Batik Janur Melati Sage Terakota Website Nama Tamu RSVP Maps",
+    "pembuka": "Sugeng rawuh! Dua baki seserahan berselubung batik meluncur masuk, kainnya terangkat menyingkap kotak cincin & surat undangan, lalu kelopak melati berguguran. Hiasan janur, ronce melati & motif kawung dalam warna sage, terakota & krem, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi baki seserahan, janur & melati, serta bingkai inisial kedua calon."
+  }
+}

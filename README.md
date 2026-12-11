@@ -65,6 +65,12 @@ Nama folder lama (`01-boarding-pass`) tetap bisa dipakai. Versi tanpa foto: kolo
 | AD040 | Ulang Tahun Anak · Kereta Pesta | `52-kereta-pesta` | `/demo-kereta-pesta` |
 | AD041 | Ulang Tahun Anak · Dunia Laut | `53-dunia-laut` | `/demo-dunia-laut` |
 | AD042 | Ulang Tahun Anak · Es Krim Manis | `54-es-krim-manis` | `/demo-es-krim-manis` |
+| AD043 | Lamaran · Cincin Kencana | `55-cincin-kencana` | `/demo-cincin-kencana` |
+| AD044 | Lamaran · Seserahan | `56-seserahan` | `/demo-seserahan` |
+| AD045 | Lamaran · Taman Mawar | `57-taman-mawar` | `/demo-taman-mawar` |
+| AD046 | Lamaran · Khitbah | `58-khitbah` | `/demo-khitbah` |
+| AD047 | Lamaran · Save the Date | `59-save-the-date` | `/demo-save-the-date` |
+| AD048 | Lamaran · Siger Sunda | `60-siger-sunda` | `/demo-siger-sunda` |
 | – | Simpanan (belum dijual): Vinyl Record, Art Gallery, Editorial, Atlas | `04`, `06`, `12`, `20` | `/demo-vinyl-record` dll. |
 
 Foto demo ada di `demo-data/img-private/` dan ikut di-commit (dipakai demo online).

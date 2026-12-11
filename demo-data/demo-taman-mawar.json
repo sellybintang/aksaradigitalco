@@ -1,0 +1,51 @@
+{
+  "slug": "demo-taman-mawar",
+  "template": "57-taman-mawar",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "pria_nama": "Arsyad Maulana Putra, S.E.",
+  "pria_panggilan": "Arsyad",
+  "pria_ortu": "Bapak Yusuf Hidayat & Ibu Ratna Dewi",
+  "pria_ig": "arsyad.contoh",
+  "wanita_nama": "Kirana Putri Anindya, S.Ds.",
+  "wanita_panggilan": "Kirana",
+  "wanita_ortu": "Bapak Bambang Sutrisno & Ibu Wulan Sari",
+  "wanita_ig": "kirana.contoh",
+  "akad_judul": "Lamaran & Tukar Cincin",
+  "akad_mulai": "2027-03-13 10:00",
+  "akad_selesai": "2027-03-13 12:00",
+  "akad_tempat": "Kediaman Keluarga Bapak Bambang Sutrisno",
+  "akad_alamat": "Jl. Kenanga No. 21, Bogor",
+  "resepsi_judul": "Ramah Tamah",
+  "resepsi_mulai": "2027-03-13 12:30",
+  "resepsi_selesai": "2027-03-13 14:30",
+  "resepsi_tempat": "Taman Kenanga Garden Resto",
+  "resepsi_alamat": "Jl. Pajajaran No. 88, Bogor",
+  "kutipan": "Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu pasangan hidup dari jenismu sendiri, supaya kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.",
+  "kutipan_sumber": "QS. Ar-Rum: 21",
+  "cerita": "2022|Pertama Bertemu|Berkenalan di sebuah pameran bunga, berawal dari obrolan tentang mawar favorit.\n2024|Saling Mengenal|Dua tahun berbagi cerita, kami belajar saling memahami dan menguatkan.\n2027|Melangkah Bersama|Dengan restu kedua keluarga, kami memantapkan niat lewat acara lamaran.",
+  "foto_sampul": "/demo-data/img-private/ar-sampul.jpg",
+  "foto_berdua": "/demo-data/img-private/ar-hero.jpg",
+  "galeri": "/demo-data/img-private/ar-01.jpg, /demo-data/img-private/ar-02.jpg, /demo-data/img-private/ar-03.jpg, /demo-data/img-private/ar-04.jpg, /demo-data/img-private/ar-05.jpg, /demo-data/img-private/ar-06.jpg",
+  "kredit_foto": "@syrltaa_",
+  "musik": "/assets/music/default-wedding.mp3",
+  "rekening": "BCA|1234567890|Arsyad Maulana Putra\nBNI|0987654321|Kirana Putri Anindya",
+  "alamat_kado": "Jl. Kenanga No. 21, Bogor 16129",
+  "_ucapan": [
+    {
+      "nama": "Tante Mira",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat untuk Arsyad & Kirana! Semoga lancar sampai hari H, dimudahkan segala urusannya."
+    },
+    {
+      "nama": "Nadia & Fikri",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Ikut bahagia! Semoga niat baik kalian dimudahkan dan kedua keluarga makin erat."
+    },
+    {
+      "nama": "Om Hendra",
+      "kehadiran": "Tidak Hadir",
+      "ucapan": "Mohon maaf belum bisa hadir. Doa terbaik, semoga lancar hingga hari bahagia nanti."
+    }
+  ]
+}

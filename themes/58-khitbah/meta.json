@@ -1,0 +1,97 @@
+{
+  "nama": "Khitbah",
+  "tagline": "Undangan lamaran islami yang tenang: jendela lengkung runcing gading dalam dinding ubin bintang delapan hijau zamrud, lentera gantung bercahaya, bulan sabit & sulur arabesk emas",
+  "demo": "demo-khitbah",
+  "musik": "/assets/music/default-wedding.mp3",
+  "acara": "Lamaran",
+  "pasangan": true,
+  "slugAwal": "lamaran",
+  "menu": {
+    "Mempelai": "Kedua Calon",
+    "Hadiah": "Tanda Kasih"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#ebe5d4",
+    "bg2": "#0f4f4b",
+    "kertas": "#faf6ec",
+    "aksen": "#a9853f",
+    "teks": "#0d3a37",
+    "teksRedup": "rgba(13,58,55,.74)"
+  },
+  "font": {
+    "judul": "'Amiri', Georgia, serif",
+    "label": "'Manrope', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Manrope:wght@300;400;500;600&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "hero",
+      "couple",
+      "countdown",
+      "events",
+      "story",
+      "rsvp",
+      "gift"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Pintu Lengkung"
+      ],
+      [
+        "couple",
+        "Kedua Calon"
+      ],
+      [
+        "countdown",
+        "Hitung Mundur"
+      ],
+      [
+        "events",
+        "Acara"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "couple"
+    ]
+  },
+  "video": {
+    "sampul": 5200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Lamaran Islami Khitbah Hijau Emas Lengkung Lentera Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Khitbah yang tenang & anggun: di sampul, jendela lengkung runcing berwarna gading dibingkai dinding ubin bintang delapan hijau zamrud, dengan tiga lentera gantung yang berpendar. Saat dibuka, pintu lengkung berkisi emas menutup, lentera turun & menyala satu per satu, lalu pintu terbuka memperlihatkan nama berdua di dalam cahaya. Lengkap dengan Bismillah, salam & penutup Jazakumullahu khairan.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Pintu lengkung terbuka dengan lentera menyala",
+      "Bismillah, salam & doa restu islami",
+      "Hitung mundur dalam ubin bintang delapan",
+      "RSVP & ucapan doa restu dari tamu",
+      "Acara khitbah & ramah tamah (opsional) + Maps",
+      "Tanda kasih / amplop digital (opsional)",
+      "Musik latar yang syahdu"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "RSVP",
+      "Ucapan Tamu",
+      "Galeri",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Ucapan",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama kedua calon & orang tua, jadwal & alamat acara khitbah, serta foto (opsional) lewat chat.",
+    "catatan": "foto boleh tidak dikirim: bingkai lengkung akan berisi monogram inisial berdua dengan bulan sabit di atas ubin bintang delapan."
+  }
+}
