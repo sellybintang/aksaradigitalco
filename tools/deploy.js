@@ -13,7 +13,9 @@ const DIST = path.join(ROOT, '.dist');
 const PROJECT = process.env.CF_PROJECT || 'aksaradigitalco';
 const IKUT = ['index.html', 'config.js', 'core', 'themes', 'assets', 'demo-data',
   // produk digital: hanya halaman aplikasinya (isi topik ada di Apps Script, bukan di repo)
-  'produk-ai/parenting-islami/index.html'];
+  'produk-ai/parenting-islami/index.html',
+  'produk-ai/teman-pengantin/index.html', 'produk-ai/teman-pengantin/app.js', 'produk-ai/teman-pengantin/app.css',
+  'produk-ai/teman-pengantin-islami/index.html'];
 // folder sumber/olahan yang tidak perlu dipublikasi
 const LEWATI = (rel) => /(^|\/)src(\/|$)/.test(rel) || /(^|\/)(Thumbs\.db|\.DS_Store)$/.test(rel) || /\.(psd|ai|wav)$/i.test(rel);
 
