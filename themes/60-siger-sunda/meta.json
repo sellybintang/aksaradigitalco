@@ -1,0 +1,67 @@
+{
+  "nama": "Siger Sunda",
+  "tagline": "Undangan lamaran adat Sunda: siger emas bergaris halus, kain songket belah ketupat & pucuk rebung, mega mendung, angklung bambu & ronce melati dalam warna marun tua, emas, krem & hijau tua",
+  "demo": "demo-siger-sunda",
+  "musik": "/assets/music/default-wedding.mp3",
+  "acara": "Lamaran",
+  "pasangan": true,
+  "slugAwal": "lamaran",
+  "menu": {
+    "Mempelai": "Kedua Calon",
+    "Hadiah": "Tanda Kasih"
+  },
+  "warna": {
+    "bg": "#3d0b18",
+    "bg2": "#244a3a",
+    "kertas": "#f7efdf",
+    "aksen": "#d4ae5c",
+    "teks": "#fbf1dc",
+    "teksRedup": "rgba(251,241,220,.78)"
+  },
+  "font": {
+    "judul": "'Cinzel', Georgia, serif",
+    "label": "'Lora', Georgia, serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Pinyon+Script&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "adat", "countdown", "story", "rsvp", "wishes"],
+    "tampilan": [
+      ["cover", "Pembuka"],
+      ["couple", "Kedua Calon"],
+      ["adat", "Adat Sunda"],
+      ["events", "Acara"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "katalog": {
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Profil kedua calon & orang tua",
+      "Ilustrasi siger emas & tata cara adat Sunda",
+      "Hitung mundur hari lamaran",
+      "RSVP & ucapan doa restu",
+      "Denah lokasi & simpan ke kalender",
+      "Tanda kasih / amplop digital (opsional)",
+      "Musik latar"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Adat Sunda", "Kedua Calon", "RSVP", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama kedua calon, nama orang tua, jadwal & alamat acara lamaran (foto opsional) lewat chat Shopee.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu pilihan Anda (degung, kacapi suling, dll.) tanpa biaya tambahan"],
+      ["Bebas Revisi", "Data kedua calon & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan lamaran siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk keluarga besar, kerabat & tetangga, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama kedua calon"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & doa restu tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan lamaran siap kirim, tinggal salin & tempel"]
+    ],
+    "judul": "Undangan Digital Lamaran Tunangan Adat Sunda Siger Songket Mega Mendung Marun Emas Website Nama Tamu RSVP Maps",
+    "pembuka": "Wilujeng sumping! Tirai kain songket tergulung ke atas, siger emas tergambar garis demi garis lalu berkilau, dan nama kedua calon muncul diiringi kuntum melati yang melayang. Mega mendung, angklung & pucuk rebung dalam marun tua, emas & hijau tua, dan setiap tamu disapa dengan namanya sendiri.",
+    "badda": false,
+    "catatan": "foto boleh tidak dikirim: undangan tetap lengkap dengan siger emas, medalion inisial kedua calon, songket & ornamen adat Sunda."
+  }
+}

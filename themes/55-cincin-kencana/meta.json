@@ -1,0 +1,59 @@
+{
+  "nama": "Cincin Kencana",
+  "tagline": "Undangan lamaran elegan: kotak cincin beludru merah anggur bermonogram emas yang terbuka, cincin berlian berkilau & ornamen garis emas di atas warna sampanye",
+  "demo": "demo-cincin-kencana",
+  "musik": "/assets/music/default-wedding.mp3",
+  "acara": "Lamaran",
+  "pasangan": true,
+  "slugAwal": "lamaran",
+  "menu": {
+    "Mempelai": "Kedua Calon",
+    "Hadiah": "Tanda Kasih"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#f3e8d6",
+    "bg2": "#c9a86a",
+    "kertas": "#fffdf8",
+    "aksen": "#b8914a",
+    "teks": "#3b2a22",
+    "teksRedup": "rgba(59,42,34,.72)"
+  },
+  "font": {
+    "judul": "'Cormorant Garamond', Georgia, serif",
+    "label": "'Jost', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500;600&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "hero", "couple", "countdown", "events", "story", "rsvp", "gift"],
+    "tampilan": [
+      ["cover", "Kotak Cincin"],
+      ["couple", "Kedua Calon"],
+      ["countdown", "Hitung Mundur"],
+      ["events", "Acara"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 4600
+  },
+  "katalog": {
+    "judul": "Undangan Digital Lamaran Tunangan Elegan Champagne Emas Kotak Cincin Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Lamaran yang elegan & berkelas: di sampul, kotak cincin beludru merah anggur bermonogram inisial emas; saat dibuka, tutupnya terangkat, cincin berlian menangkap cahaya dan berkilau, lalu undangan muncul lengkap dengan nama tamu. Warna sampanye, ivory & emas foil dengan ornamen garis emas yang halus.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Kotak cincin bermonogram inisial berdua",
+      "Hitung mundur angka emas",
+      "RSVP & ucapan doa restu dari tamu",
+      "Kartu acara berbingkai emas + Maps",
+      "Acara lamaran & ramah tamah (opsional)",
+      "Tanda kasih / amplop digital (opsional)",
+      "Musik latar yang syahdu"
+    ],
+    "pill": ["Nama Tamu Otomatis", "RSVP", "Ucapan Tamu", "Galeri", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama kedua calon & orang tua, jadwal & alamat acara lamaran, serta foto (opsional) lewat chat.",
+    "catatan": "foto boleh tidak dikirim: bingkai foto akan berisi monogram inisial berdua dengan ilustrasi dua cincin emas."
+  }
+}

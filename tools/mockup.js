@@ -28,7 +28,7 @@
     // contoh link mengikuti nama panggilan mempelai di data demo
     try { const d = await (await fetch(`/demo-data/${m.demo}.json`)).json(); const k = (x) => String(x || '').toLowerCase().replace(/[^a-z0-9]+/g, '');
       if (d.anak_panggilan) m.slugContoh = (m.slugAwal || 'aqiqah') + '-' + k(d.anak_panggilan);   // aqiqah/khitan/ultah: link memakai nama si kecil (meta.slugAwal)
-      else if (d.pria_panggilan && d.wanita_panggilan) m.slugContoh = k(d.pria_panggilan) + '-' + k(d.wanita_panggilan); } catch (e) { /* pakai bawaan */ }
+      else if (d.pria_panggilan && d.wanita_panggilan) m.slugContoh = (m.slugAwal ? m.slugAwal + '-' : '') + k(d.pria_panggilan) + '-' + k(d.wanita_panggilan); } catch (e) { /* pakai bawaan */ }   // lamaran: meta.slugAwal = 'lamaran'
     return m;
   };
 
@@ -275,6 +275,7 @@
       // gambar gabungan: judul kecil = nama bundel, ponsel memakai tema yang berbeda-beda
       meta.nama = BUN.nama;
       if (BUN.slug) meta.slugContoh = BUN.slug;
+      if (BUN.daftarFitur) meta.katalog = Object.assign({}, meta.katalog, { fitur: BUN.daftarFitur });   // daftar fitur umum bundel (bukan khas tema basis)
       const ids = { tamu0: BUN.tamu[0], tamu1: BUN.tamu[1], fitur0: BUN.fitur[0][0], fitur1: BUN.fitur[1][0], fitur2: BUN.fitur[2][0], order: BUN.order };
       const cache = {};
       for (const id of new Set(Object.values(ids))) cache[id] = await getMeta(id);

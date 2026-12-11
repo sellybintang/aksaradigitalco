@@ -9,6 +9,7 @@ Data klien dipisah **per topik**, satu tab per topik, dengan nama kolom yang ses
 | **Aqiqah** | Aqiqah & Kelahiran | AD025–AD030 |
 | **Khitanan** | Khitanan / Sunatan | AD031–AD036 |
 | **Ulang Tahun** | Ulang Tahun Anak | AD037–AD042 |
+| **Lamaran** | Lamaran / Tunangan | AD043–AD048 |
 
 Slug (alamat link) harus unik di semua tab. Website tidak perlu tahu tab mana: Apps Script mencari slug di semua tab
 dan menerjemahkan kolomnya (`TOPIK[..].peta` di `apps-script/Code.gs`). Topik baru = tambah satu entri `TOPIK` + temanya di `TEMA`.
@@ -165,6 +166,18 @@ Jalankan `pasangPilihan()` sekali dari editor Apps Script (juga otomatis di `sia
 | `jamuan`, `cerita`, `galeri`, `foto_keluarga` | opsional | |
 | `musik` | musik bawaan (sementara `aqiqah`) atau link sendiri | |
 | `rekening`, `alamat_kado` | opsional: tampil sebagai "Kado untuk Si Kecil" | |
+
+## Tab "Lamaran" — Lamaran / Tunangan (AD043–AD048)
+
+| Kolom | Isi | Contoh |
+|---|---|---|
+| `slug`, `template`, `status`, `aktif_sampai` | sama seperti pernikahan | `lamaran-bima-salsa`, `AD043 · Cincin Kencana` |
+| `pria_*`, `wanita_*` | nama, panggilan, orang tua, foto, IG (sama seperti pernikahan) | `Bima Arya Nugraha`, `Salsabila Putri` |
+| `acara1_*`, `acara2_*` | acara utama & kedua (opsional) | `Lamaran`, `Ramah Tamah` |
+| `zona_waktu`, `kutipan`, `kutipan_sumber` | opsional | |
+| `cerita`, `galeri`, `foto_sampul`, `foto_berdua` | opsional | |
+| `musik` | musik pernikahan bawaan atau link sendiri | `default-wedding` |
+| `rekening`, `alamat_kado` | opsional: tampil sebagai "Tanda Kasih" | |
 
 ## Memindahkan baris lama
 

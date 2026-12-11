@@ -509,9 +509,10 @@
       // tombol peta di demo tetap tampil seperti dulu (link dibuat dari alamat bila kolom maps kosong)
       d.events.forEach((e) => { if (!e.maps && (e.place || e.address)) e.maps = h.mapsUrl(e); });
     } else if (!d.noMusic && !d.music) d.music = media(meta.musik || CFG.musikDefault || '', 'audio');
-    // Judul tab: pernikahan (bawaan) atau acara lain dari meta.json "acara", mis. "Syukuran Rumah Baru"
+    // Judul tab: pernikahan (bawaan) atau acara lain dari meta.json "acara", mis. "Syukuran Rumah Baru".
+    // meta.pasangan = true (lamaran): "Lamaran · Bima & Salsa" (tanpa "Keluarga").
     const names = [d.groom.nick, d.bride.nick].filter(Boolean).join(' & ');
-    document.title = meta.acara && d.child.name ? `${meta.acara} · ${d.child.name}` : meta.acara ? `${meta.acara} · Keluarga ${names}` : `The Wedding of ${names}`;
+    document.title = meta.acara && d.child.name ? `${meta.acara} · ${d.child.name}` : meta.acara && meta.pasangan ? `${meta.acara} · ${names}` : meta.acara ? `${meta.acara} · Keluarga ${names}` : `The Wedding of ${names}`;
     document.body.dataset.theme = theme;
     app.innerHTML = Theme.render(d, h);
     setupMusic(app, d);

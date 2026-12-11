@@ -1,0 +1,59 @@
+{
+  "nama": "Save the Date",
+  "tagline": "Undangan lamaran modern & playful bergaya editorial: lembar kalender sobek dengan tanggal dilingkari spidol, cap karet \"SAVE THE DATE\", tiket sobek & strip foto photobooth dalam warna off-white, hitam & merah tomat",
+  "demo": "demo-save-the-date",
+  "musik": "/assets/music/default-wedding.mp3",
+  "acara": "Lamaran",
+  "pasangan": true,
+  "slugAwal": "lamaran",
+  "menu": {
+    "Mempelai": "Kedua Calon",
+    "Hadiah": "Tanda Kasih"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#f4f1ea",
+    "bg2": "#151515",
+    "kertas": "#fffdf8",
+    "aksen": "#e8442b",
+    "teks": "#151515",
+    "teksRedup": "rgba(21,21,21,.7)"
+  },
+  "font": {
+    "judul": "'Bricolage Grotesque', 'Archivo', sans-serif",
+    "label": "'Archivo', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,300..800&family=Archivo:wght@400;500;600;700&family=Caveat:wght@600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "hero", "couple", "countdown", "events", "story", "rsvp", "gift"],
+    "tampilan": [
+      ["cover", "Kalender Sobek"],
+      ["hero", "Kami Bertunangan"],
+      ["countdown", "Angka Flip"],
+      ["events", "Acara"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 4200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Lamaran Tunangan Modern Minimalis Save the Date Kalender Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Lamaran yang modern, santai & beda dari yang lain: di sampul, lembar kalender sobek dengan tanggal acara dilingkari spidol merah dan cap \"SAVE THE DATE\". Saat dibuka, lembar kalender membalik cepat hari demi hari lalu berhenti tepat di tanggal kalian, spidol melingkarinya dan cap dihentakkan — undangan muncul lengkap dengan nama tamu. Gaya editorial ala majalah: off-white, hitam pekat & aksen merah tomat.",
+    "fitur": [
+      "Nama tamu otomatis di tiket sobek",
+      "Kalender sobek dengan tanggal dilingkari spidol",
+      "Hitung mundur angka flip besar",
+      "RSVP & ucapan doa restu dari tamu",
+      "Kartu acara berkalender bulanan + Maps",
+      "Acara lamaran & ramah tamah (opsional)",
+      "Tanda kasih / amplop digital (opsional)",
+      "Musik latar yang manis"
+    ],
+    "pill": ["Nama Tamu Otomatis", "RSVP", "Ucapan Tamu", "Galeri", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama kedua calon & orang tua, jadwal & alamat acara lamaran, serta foto (opsional) lewat chat.",
+    "catatan": "foto boleh tidak dikirim: strip foto akan berisi ilustrasi cincin, inisial berdua & tulisan \"Yes!\", foto calon diganti huruf awal besar."
+  }
+}
