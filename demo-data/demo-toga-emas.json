@@ -1,0 +1,56 @@
+{
+  "slug": "demo-toga-emas",
+  "template": "61-toga-emas",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Alya Kirana Salsabila",
+  "anak_panggilan": "Alya",
+  "anak_gelar": "S.Ars.",
+  "anak_jurusan": "Program Studi Arsitektur",
+  "anak_kampus": "Universitas Cendekia Nusantara",
+  "anak_angkatan": "2027",
+  "anak_keterangan": "Cum Laude · IPK 3,86",
+  "anak_arti": "Terima kasih untuk Ayah, Ibu, para dosen, dan sahabat yang setia menemani setiap malam di studio. Gelar ini bukan akhir, melainkan awal untuk terus belajar dan merancang ruang yang memberi manfaat bagi banyak orang.",
+  "anak_foto": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "pria_nama": "Hendra Wijaya",
+  "wanita_nama": "Ratih Purnamasari",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Syukuran Wisuda",
+  "akad_mulai": "2027-09-25 11:00",
+  "akad_selesai": "2027-09-25 14:00",
+  "akad_tempat": "Kediaman Keluarga Wijaya",
+  "akad_alamat": "Jl. Cempaka Putih No. 18, Sukasari, Kota Bandung, Jawa Barat",
+  "resepsi_judul": "Makan Malam Keluarga",
+  "resepsi_mulai": "2027-09-25 18:30",
+  "resepsi_selesai": "2027-09-25 20:30",
+  "resepsi_tempat": "Rumah Makan Taman Sari",
+  "resepsi_alamat": "Jl. Setiabudi No. 77, Ledeng, Kota Bandung, Jawa Barat",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "2023|Mahasiswa Baru|Hari pertama di kampus dengan maket pertama yang masih miring. Rasa penasaran pada ruang dan bangunan membawa Alya ke studio arsitektur.\n2025|Studio & Kerja Praktik|Malam-malam panjang di studio, lomba desain bersama tim, dan kerja praktik di konsultan arsitektur yang membuka banyak pelajaran.\n2027|Kuncir Emas Berpindah|Tugas akhir rampung dengan predikat Cum Laude. Saatnya memindahkan kuncir toga dan bersyukur bersama orang-orang tercinta.",
+  "galeri": "",
+  "jamuan": "Nasi Liwet Sunda|Ayam Bakar Madu|Sate Maranggi|Karedok & Lalapan|Es Teler Segar|Aneka Kue Tampah",
+  "rekening": "BCA|1234567890|Hendra Wijaya",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Om Dimas & Tante Sari",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, Alya! Bangga sekali dengan predikat Cum Laude-nya. Semoga ilmunya berkah dan karier arsitekturnya gemilang."
+    },
+    {
+      "nama": "Bu Laras (Dosen Pembimbing)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas kelulusannya, Alya. Terus jaga rasa ingin tahu dan ketekunan seperti saat mengerjakan tugas akhir. Sukses selalu!"
+    },
+    {
+      "nama": "Nadya & Geng Studio",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, partner begadang di studio! Akhirnya kuncirnya pindah juga. Semoga mimpi-mimpimu terwujud satu per satu."
+    }
+  ]
+}

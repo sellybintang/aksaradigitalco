@@ -1,0 +1,56 @@
+{
+  "slug": "demo-wisuda-santri",
+  "template": "66-wisuda-santri",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Khadijah Nurul Izzah",
+  "anak_panggilan": "Izzah",
+  "anak_gelar": "",
+  "anak_jurusan": "Program Tahfidz",
+  "anak_kampus": "Pondok Pesantren Darul Ilmi",
+  "anak_angkatan": "2027",
+  "anak_keterangan": "Hafidzah 30 Juz · Mumtaz",
+  "anak_arti": "Alhamdulillah, atas izin Allah hafalan 30 juz ini rampung. Terima kasih untuk Abi dan Umi yang tak pernah lelah mendoakan, para ustadzah yang sabar menyimak setiap setoran, dan sahabat-sahabat seperjuangan di asrama. Semoga Al-Qur'an menjadi cahaya dan penolong kita semua.",
+  "anak_foto": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "pria_nama": "Ahmad Fauzi Hasan",
+  "wanita_nama": "Siti Rahmawati",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Haflah Akhirussanah & Wisuda Tahfidz",
+  "akad_mulai": "2027-06-19 08:00",
+  "akad_selesai": "2027-06-19 12:00",
+  "akad_tempat": "Aula Pondok Pesantren Darul Ilmi",
+  "akad_alamat": "Jl. Raya Pesantren No. 45, Cibeber, Kabupaten Cianjur, Jawa Barat",
+  "resepsi_judul": "Tasyakuran Keluarga",
+  "resepsi_mulai": "2027-06-20 10:00",
+  "resepsi_selesai": "2027-06-20 13:00",
+  "resepsi_tempat": "Kediaman Keluarga Bapak Ahmad Fauzi",
+  "resepsi_alamat": "Jl. Melati No. 12, Sukamulya, Kota Bogor, Jawa Barat",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "2021|Santriwati Baru|Hari pertama di asrama dengan mushaf kecil pemberian Umi. Rindu rumah perlahan berganti semangat untuk menghafal ayat demi ayat.\n2024|Juz demi Juz|Setoran setiap subuh dan murajaah setiap malam. Ada hari yang berat, tetapi para ustadzah dan sahabat selalu menguatkan.\n2027|Khatam 30 Juz|Ujian tasmi' 30 juz selesai dengan predikat Mumtaz. Saatnya bersyukur dan berbagi kebahagiaan bersama keluarga tercinta.",
+  "galeri": "",
+  "jamuan": "Nasi Kebuli Kambing|Ayam Bakar Madu|Gulai Sayur Nangka|Kurma & Buah Segar|Es Buah Selasih|Aneka Kue Basah",
+  "rekening": "BSI|7123456789|Ahmad Fauzi Hasan",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Ustadzah Maryam (Pembimbing Tahfidz)",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah, selamat atas kelulusannya, Izzah. Jaga terus hafalanmu dengan murajaah, semoga menjadi hafidzah yang mutqin dan Al-Qur'an menjadi syafaat di akhirat kelak."
+    },
+    {
+      "nama": "Om Rizal & Tante Nisa",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas kelulusannya, Izzah! Bangga sekali dengan hafalan 30 juz dan predikat Mumtaz-nya. Semoga ilmunya berkah dan menjadi kebanggaan Abi & Umi."
+    },
+    {
+      "nama": "Aisyah & Teman Sekamar",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, sahabat setoran subuh! Masya Allah, akhirnya khatam juga. Semoga kita tetap istiqamah dan bisa berkumpul lagi di surga-Nya."
+    }
+  ]
+}

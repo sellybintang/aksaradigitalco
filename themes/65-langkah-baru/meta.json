@@ -1,0 +1,69 @@
+{
+  "nama": "Langkah Baru",
+  "tagline": "Undangan syukuran wisuda minimalis bergaya majalah: kertas gading & pasir, tinta arang & aksen terakota, satu garis line-art yang berkelok dari titik START melewati garis finis menuju jalan di depan",
+  "demo": "demo-langkah-baru",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Syukuran Wisuda",
+  "slugAwal": "wisuda",
+  "menu": {
+    "Mempelai": "Wisudawan",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#f6f2eb",
+    "bg2": "#fffdf9",
+    "kertas": "#fffdf9",
+    "aksen": "#c0582f",
+    "teks": "#22201d",
+    "teksRedup": "rgba(34,32,29,.68)"
+  },
+  "font": {
+    "judul": "'Fraunces', Georgia, serif",
+    "label": "'Manrope', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,200..600;1,9..144,300..500&family=Manrope:wght@300;400;500;600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Titik Start"],
+      ["couple", "Wisudawan"],
+      ["countdown", "Garis Finis"],
+      ["story", "Jejak Langkah"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 4800
+  },
+  "katalog": {
+    "judul": "Undangan Digital Wisuda Syukuran Kelulusan Minimalis Modern Elegan Editorial S1 S2 Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Syukuran wisuda yang minimalis & berkelas ala majalah: saat undangan dibuka, sebuah garis menggambar dirinya dari titik START, menembus pita finis yang sobek terbelah, nama wisudawan diketik dalam huruf besar, lalu garis terus melaju menuju \"langkah berikutnya\". Satu garis tak terputus menuntun tamu melewati setiap bagian bernomor 01, 02, 03, hingga jalan di depan.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Animasi garis START → pita finis sobek",
+      "Nama + gelar, prodi, kampus & predikat",
+      "Hitung mundur angka tipis bergaya majalah",
+      "Jejak perjalanan kuliah sebagai tonggak",
+      "RSVP & ucapan selamat dari tamu",
+      "Lembar acara + Denah Lokasi (Maps)",
+      "Kado wisuda / amplop digital (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Gelar & Predikat", "RSVP", "Ucapan Tamu", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama lengkap & gelar, prodi, kampus, tahun wisuda, predikat (opsional), jadwal & alamat syukuran lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu favorit wisudawan, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, gelar & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan syukuran wisuda siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk keluarga, rekan kerja, dosen & sahabat, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama wisudawan"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & ucapan selamat dari tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan syukuran wisuda siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto wisuda boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi garis, topi toga line-art & inisial nama seperti pada gambar."
+  }
+}

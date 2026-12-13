@@ -1,0 +1,75 @@
+{
+  "nama": "Wisuda Cilik",
+  "tagline": "Undangan syukuran wisuda TK / SD bergaya gambar krayon: pelangi, anak bertoga mini, bintang prestasi, balok ABC & pensil warna di atas kertas gambar",
+  "demo": "demo-wisuda-cilik",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Syukuran Wisuda",
+  "slugAwal": "wisuda",
+  "menu": {
+    "Mempelai": "Wisudawan",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fff8e8",
+    "bg2": "#3f8fd2",
+    "kertas": "#fff8e8",
+    "aksen": "#ef5b4c",
+    "teks": "#4a3428",
+    "teksRedup": "rgba(74,52,40,.78)"
+  },
+  "font": {
+    "judul": "'Baloo 2', 'Fredoka', sans-serif",
+    "label": "'Baloo 2', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Patrick+Hand&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Pembuka"],
+      ["couple", "Wisudawan"],
+      ["events", "Acara"],
+      ["rsvp", "RSVP & Ucapan"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 4800
+  },
+  "katalog": {
+    "judul": "Undangan Digital Wisuda TK SD Syukuran Kelulusan Anak Lucu Krayon Pelangi Toga Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Hore, si kecil lulus! Saat undangan dibuka, lima batang krayon menggambar pelangi melintasi layar, lalu topi toga mini jatuh tepat di kepala si kecil dan bintang-bintang emas meletup keluar. Gaya gambar krayon di kertas gambar, balok ABC, tas sekolah & bintang prestasi, dan setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Animasi krayon menggambar pelangi & toga jatuh",
+      "Profil si kecil: kelas, sekolah & prestasi",
+      "Hitung mundur balok huruf ABC",
+      "RSVP & ucapan selamat dari tamu",
+      "Kartu acara + Denah Lokasi (Maps)",
+      "Kado wisuda / amplop digital (opsional)",
+      "Musik latar yang ceria"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Kelas & Sekolah", "RSVP", "Ucapan Tamu", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama si kecil, kelas & sekolah, nama ayah & ibu, jadwal & alamat syukuran lewat chat.",
+    "keunggulan": [
+      ["jam", "Aktif 1 Tahun"],
+      ["revisi", "Bebas Revisi"],
+      ["tamu", "Nama Tamu Otomatis"],
+      ["kilat", "Proses Cepat"]
+    ],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu anak favorit si kecil, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, kelas & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan wisuda siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk keluarga, guru & teman sekelas, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama si kecil"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & ucapan selamat dari tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan syukuran wisuda siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto si kecil boleh tidak dikirim: undangan memakai gambar krayon anak bertoga seperti pada gambar."
+  }
+}

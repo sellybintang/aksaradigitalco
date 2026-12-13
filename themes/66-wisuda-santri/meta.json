@@ -1,0 +1,69 @@
+{
+  "nama": "Wisuda Santri",
+  "tagline": "Undangan wisuda islami untuk wisuda tahfidz, pesantren & madrasah: mushaf terbuka di atas rehal kayu, lentera keemasan yang melayang, bulan sabit & medali syamsah emas di atas hijau zamrud",
+  "demo": "demo-wisuda-santri",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Syukuran Wisuda",
+  "slugAwal": "wisuda",
+  "menu": {
+    "Mempelai": "Wisudawan",
+    "Hadiah": "Kado"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#0d3b30",
+    "bg2": "#c8a14e",
+    "kertas": "#fffaf0",
+    "aksen": "#e8cd8a",
+    "teks": "#f6edd8",
+    "teksRedup": "rgba(246,237,216,.8)"
+  },
+  "font": {
+    "judul": "'El Messiri', Georgia, serif",
+    "label": "'Mulish', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Amiri:ital,wght@0,400;0,700;1,400&family=Mulish:wght@300;400;500;600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "hero", "couple", "countdown", "events", "story", "rsvp", "gift"],
+    "tampilan": [
+      ["cover", "Mushaf & Rehal"],
+      ["hero", "Bismillah"],
+      ["couple", "Wisudawan"],
+      ["events", "Acara"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 6400
+  },
+  "katalog": {
+    "judul": "Undangan Digital Wisuda Santri Tahfidz Pesantren Islami Hijau Emas Mushaf Lentera Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Undangan wisuda yang islami & khidmat untuk wisuda tahfidz, pesantren, dan madrasah: dibuka dengan Bismillah, mushaf terbuka di atas rehal kayu bercahaya keemasan. Saat dibuka, rehal terbuka lebar dan halaman mushaf berbalik pelan, cahaya emas naik bersama lentera yang melayang, lalu nama wisudawan muncul di dalam medali syamsah emas. Prestasi seperti \"Hafidzah 30 Juz · Mumtaz\" tampil sebagai medali tersendiri.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Bismillah, salam pembuka & penutup islami",
+      "Nama, program (mis. Tahfidz) & pesantren",
+      "Medali prestasi (mis. Hafidz 30 Juz · Mumtaz)",
+      "Ayat tentang ilmu (QS. Al-Mujadilah: 11)",
+      "Hitung mundur & kartu acara + Maps",
+      "RSVP & ucapan doa dari tamu",
+      "Kado wisuda / amplop digital (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Islami", "Prestasi Tahfidz", "RSVP", "Ucapan Doa", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama lengkap santri/wisudawan, program (mis. Tahfidz), nama pesantren/madrasah, tahun wisuda, prestasi (opsional), nama orang tua, jadwal & alamat acara lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai nasyid / lantunan favorit, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, prestasi & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan wisuda siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk keluarga, asatidz & sahabat, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama wisudawan"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & doa dari tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan wisuda islami siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi mushaf di atas rehal, lentera & medali syamsah emas seperti pada gambar."
+  }
+}

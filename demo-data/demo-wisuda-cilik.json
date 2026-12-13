@@ -1,0 +1,53 @@
+{
+  "slug": "demo-wisuda-cilik",
+  "template": "64-wisuda-cilik",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Rafa Arkana Putra",
+  "anak_panggilan": "Rafa",
+  "anak_gelar": "",
+  "anak_jurusan": "TK B",
+  "anak_kampus": "TK Tunas Ceria",
+  "anak_angkatan": "2027",
+  "anak_keterangan": "Juara 1 Lomba Mewarnai",
+  "anak_arti": "Terima kasih Bu Guru dan semua yang sudah menyayangi Rafa selama di TK. Semoga Ananda tumbuh menjadi anak yang ceria, rajin belajar, dan selalu berani mencoba hal baru di sekolah dasar nanti.",
+  "anak_foto": "",
+  "pria_nama": "Bayu Pratama",
+  "wanita_nama": "Nadia Safitri",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Syukuran Wisuda",
+  "akad_mulai": "2027-06-19 10:00",
+  "akad_selesai": "2027-06-19 13:00",
+  "akad_tempat": "Kediaman Keluarga Bayu Pratama",
+  "akad_alamat": "Jl. Kenanga No. 12, Condongcatur, Depok, Sleman, Yogyakarta",
+  "resepsi_judul": "Pesta Kecil bareng Teman",
+  "resepsi_mulai": "2027-06-19 15:30",
+  "resepsi_selesai": "2027-06-19 17:30",
+  "resepsi_tempat": "Kedai Es Krim Pelangi",
+  "resepsi_alamat": "Jl. Kaliurang Km 5 No. 40, Caturtunggal, Depok, Sleman, Yogyakarta",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "2025|Hari Pertama Sekolah|Datang sambil memeluk tas dinosaurus dan sempat menangis di gerbang, tapi pulangnya sudah punya tiga teman baru.\n2026|Pentas Seni Pertama|Jadi pohon kelapa di pentas kelas dan hafal semua gerakan tari, meski topinya sempat miring.\n2027|Lulus TK B|Sudah lancar membaca, berhitung sampai seratus, dan siap memakai seragam merah putih!",
+  "jamuan": "Nasi Kuning Mini|Ayam Goreng Krispi|Sosis Bakar|Puding Pelangi|Kue Bintang|Es Jeruk Segar",
+  "rekening": "BCA|1234567890|Nadia Safitri",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Eyang Putri & Eyang Kakung",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, Rafa cucu Eyang! Sehat selalu, makin pintar, dan semangat masuk SD ya, Nak."
+    },
+    {
+      "nama": "Bu Sari (wali kelas TK B)",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, Rafa! Bu Guru bangga sekali. Jangan lupa terus menggambar dan tetap jadi anak yang baik hati, ya."
+    },
+    {
+      "nama": "Tante Mira & Kak Naya",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas kelulusannya, jagoan kecil! Sampai jumpa di pesta es krim, nanti Kak Naya bawakan krayon baru."
+    }
+  ]
+}

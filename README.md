@@ -71,6 +71,12 @@ Nama folder lama (`01-boarding-pass`) tetap bisa dipakai. Versi tanpa foto: kolo
 | AD046 | Lamaran · Khitbah | `58-khitbah` | `/demo-khitbah` |
 | AD047 | Lamaran · Save the Date | `59-save-the-date` | `/demo-save-the-date` |
 | AD048 | Lamaran · Siger Sunda | `60-siger-sunda` | `/demo-siger-sunda` |
+| AD049 | Wisuda · Toga Emas | `61-toga-emas` | `/demo-toga-emas` |
+| AD050 | Wisuda · Ijazah Klasik | `62-ijazah-klasik` | `/demo-ijazah-klasik` |
+| AD051 | Wisuda · Lempar Toga | `63-lempar-toga` | `/demo-lempar-toga` |
+| AD052 | Wisuda · Wisuda Cilik | `64-wisuda-cilik` | `/demo-wisuda-cilik` |
+| AD053 | Wisuda · Langkah Baru | `65-langkah-baru` | `/demo-langkah-baru` |
+| AD054 | Wisuda · Wisuda Santri | `66-wisuda-santri` | `/demo-wisuda-santri` |
 | – | Simpanan (belum dijual): Vinyl Record, Art Gallery, Editorial, Atlas | `04`, `06`, `12`, `20` | `/demo-vinyl-record` dll. |
 
 Foto demo ada di `demo-data/img-private/` dan ikut di-commit (dipakai demo online).
