@@ -1,0 +1,54 @@
+{
+  "slug": "demo-ijazah-klasik",
+  "template": "62-ijazah-klasik",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Dimas Arya Wicaksono",
+  "anak_panggilan": "Dimas",
+  "anak_gelar": "S.H.",
+  "anak_jurusan": "Ilmu Hukum",
+  "anak_kampus": "Universitas Widya Pustaka Nusantara",
+  "anak_angkatan": "2027",
+  "anak_keterangan": "Cum Laude · IPK 3,82",
+  "anak_arti": "Terima kasih untuk Bapak & Ibu yang tak pernah lelah mendoakan, untuk para dosen yang sabar membimbing, dan untuk sahabat yang menemani begadang di perpustakaan. Gelar ini milik kita bersama. Semoga ilmu yang didapat menjadi bekal untuk bermanfaat bagi banyak orang.",
+  "anak_foto": "",
+  "pria_nama": "Hendro Wicaksono",
+  "wanita_nama": "Sri Lestari",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Syukuran Wisuda",
+  "akad_mulai": "2027-09-18 11:00",
+  "akad_selesai": "2027-09-18 13:30",
+  "akad_tempat": "Kediaman Keluarga Wicaksono",
+  "akad_alamat": "Jl. Perpustakaan No. 12, Kotabaru, Gondokusuman, Yogyakarta",
+  "resepsi_judul": "Ramah Tamah & Foto Bersama",
+  "resepsi_mulai": "2027-09-18 13:30",
+  "resepsi_selesai": "2027-09-18 15:30",
+  "resepsi_tempat": "Kediaman Keluarga Wicaksono",
+  "resepsi_alamat": "Jl. Perpustakaan No. 12, Kotabaru, Gondokusuman, Yogyakarta",
+  "kutipan": "Pendidikan adalah senjata paling ampuh yang dapat kamu gunakan untuk mengubah dunia.",
+  "kutipan_sumber": "Nelson Mandela",
+  "cerita": "2023|Mahasiswa Baru|Pertama kali menginjakkan kaki di kampus dengan ransel penuh harapan dan buku tebal Pengantar Ilmu Hukum.\n2025|Malam-Malam di Perpustakaan|Tumpukan kitab undang-undang, diskusi kelompok, dan magang di lembaga bantuan hukum yang membuka mata.\n2027|Toga & Gelar Sarjana|Skripsi selesai, sidang terlewati, dan akhirnya tali toga dipindahkan. Puji syukur, resmi menyandang gelar S.H.",
+  "jamuan": "Nasi Liwet Komplit|Ayam Bakar Madu|Sate Lilit & Sate Ayam|Sop Galantin|Aneka Kue Basah|Es Teh Jahe & Wedang Uwuh",
+  "galeri": "",
+  "rekening": "BNI|0123456789|Dimas Arya Wicaksono",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Pakde Joko & Bude Rini",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, Dimas! Bangga sekali dengan predikat cum laude-nya. Semoga ilmunya berkah dan segera menjadi praktisi hukum yang jujur."
+    },
+    {
+      "nama": "Sekar (teman seangkatan)",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, Pak Sarjana Hukum! Terima kasih sudah jadi partner begadang di perpustakaan. Sukses untuk langkah berikutnya!"
+    },
+    {
+      "nama": "Bu Ratna, Dosen Pembimbing",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas kelulusannya, Dimas. Teruslah belajar dan jaga integritas. Semoga syukurannya lancar dan penuh kebahagiaan."
+    }
+  ]
+}

@@ -1,0 +1,75 @@
+{
+  "nama": "Lempar Toga",
+  "tagline": "Undangan syukuran wisuda yang ceria & kekinian: topi toga beterbangan di langit biru kobalt, konfeti, polaroid berselotip & stiker \"Akhirnya Lulus!\"",
+  "demo": "demo-lempar-toga",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Syukuran Wisuda",
+  "slugAwal": "wisuda",
+  "menu": {
+    "Mempelai": "Wisudawan",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kado"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#2547e6",
+    "bg2": "#5a78ff",
+    "kertas": "#fbfaf6",
+    "aksen": "#ff6b57",
+    "teks": "#ffffff",
+    "teksRedup": "rgba(255,255,255,.8)"
+  },
+  "font": {
+    "judul": "'Outfit', system-ui, sans-serif",
+    "label": "'Outfit', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Caveat:wght@600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Pembuka"],
+      ["couple", "Wisudawan"],
+      ["events", "Acara"],
+      ["rsvp", "RSVP & Ucapan"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 4200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Wisuda Syukuran Kelulusan Ceria Modern Topi Toga Konfeti Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Akhirnya lulus! Saat undangan dibuka, puluhan topi toga dilempar ke udara sambil berputar, konfeti meledak, lalu stiker \"Akhirnya Lulus!\" muncul. Polaroid berselotip, stiker Class of, warna biru kobalt-kuning-koral yang ceria, dan setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Animasi lempar toga & ledakan konfeti",
+      "Profil wisudawan: gelar, jurusan & kampus",
+      "Hitung mundur warna-warni",
+      "RSVP & ucapan selamat dari tamu",
+      "Kartu acara + Denah Lokasi (Maps)",
+      "Kado wisuda / amplop digital (opsional)",
+      "Musik latar yang ceria"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Gelar & Jurusan", "RSVP", "Ucapan Tamu", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama & gelar wisudawan, jurusan, kampus/sekolah, jadwal & alamat syukuran lewat chat.",
+    "keunggulan": [
+      ["jam", "Aktif 1 Tahun"],
+      ["revisi", "Bebas Revisi"],
+      ["tamu", "Nama Tamu Otomatis"],
+      ["kilat", "Proses Cepat"]
+    ],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu favorit wisudawan, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, gelar & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan wisuda siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk keluarga, teman kuliah & sahabat, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama wisudawan"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & ucapan selamat dari tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan syukuran wisuda siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto wisuda boleh tidak dikirim: polaroid akan berisi ilustrasi topi toga & inisial nama seperti pada gambar."
+  }
+}

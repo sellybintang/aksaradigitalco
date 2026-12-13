@@ -9,6 +9,7 @@
  *   "Khitanan" : Khitanan / Sunatan (anak_* / ayah_* / ibu_* / acara1_* / acara2_* / foto_anak …)
  *   "Ulang Tahun" : Ulang Tahun Anak (anak_* + anak_usia / ayah_* / ibu_* / acara1_* / acara2_* …)
  *   "Lamaran"  : Lamaran / Tunangan (pria_* / wanita_* / acara1_* / acara2_* …)
+ *   "Wisuda"   : Wisuda / Syukuran Kelulusan (wisudawan_* / gelar / jurusan / kampus / ayah_* / ibu_* / acara1_* …)
  * Website tetap menerima format yang sama: tiap tab diterjemahkan lewat TOPIK[..].peta.
  * Sheet "Ucapan" : waktu | slug | nama | kehadiran | jumlah | ucapan  (diisi otomatis dari RSVP, semua topik)
  *
@@ -48,6 +49,9 @@ const TEMA = [
   ['AD043', '55-cincin-kencana', 'Cincin Kencana', 'lamaran'], ['AD044', '56-seserahan', 'Seserahan', 'lamaran'],
   ['AD045', '57-taman-mawar', 'Taman Mawar', 'lamaran'], ['AD046', '58-khitbah', 'Khitbah', 'lamaran'],
   ['AD047', '59-save-the-date', 'Save the Date', 'lamaran'], ['AD048', '60-siger-sunda', 'Siger Sunda', 'lamaran'],
+  ['AD049', '61-toga-emas', 'Toga Emas', 'wisuda'], ['AD050', '62-ijazah-klasik', 'Ijazah Klasik', 'wisuda'],
+  ['AD051', '63-lempar-toga', 'Lempar Toga', 'wisuda'], ['AD052', '64-wisuda-cilik', 'Wisuda Cilik', 'wisuda'],
+  ['AD053', '65-langkah-baru', 'Langkah Baru', 'wisuda'], ['AD054', '66-wisuda-santri', 'Wisuda Santri', 'wisuda'],
 ];
 const label_ = (t) => t[0] + ' · ' + t[2];
 const temaDari_ = (v) => { const s = String(v || '').trim().toLowerCase(); return TEMA.find((x) => s === x[0].toLowerCase() || s === x[1] || s.indexOf(x[0].toLowerCase() + ' ') === 0); };
@@ -264,6 +268,44 @@ const TOPIK = {
       wanita_nama: 'Salsabila Putri, S.Psi.', wanita_panggilan: 'Salsa', wanita_ortu: 'Bapak Hasan & Ibu Fitri',
       acara1_judul: 'Lamaran', acara1_mulai: '2027-03-20 10:00', acara1_tempat: 'Kediaman Bp. Hasan', acara1_alamat: 'Jl. Teratai No. 12, Malang',
       musik: 'default-wedding', _no_pesanan: 'CONTOH-006', _catatan: 'Baris contoh — boleh dihapus',
+    },
+  },
+  wisuda: {
+    sheet: 'Wisuda', nama: 'Wisuda / Syukuran Kelulusan', warna: '#e6ebf4',
+    kolom: ['slug', 'template', 'status', 'aktif_sampai',
+      'wisudawan_nama', 'wisudawan_panggilan', 'gelar', 'jurusan', 'kampus', 'tahun_lulus', 'prestasi', 'pesan', 'foto_wisudawan',
+      'ayah_nama', 'ibu_nama']
+      .concat(acara_('acara1'), acara_('acara2'), ['zona_waktu',
+        'kutipan', 'kutipan_sumber', 'jamuan', 'cerita', 'galeri', 'foto_keluarga', 'musik', 'rekening', 'alamat_kado', 'kredit_foto']),
+    peta: {
+      wisudawan_nama: 'anak_nama', wisudawan_panggilan: 'anak_panggilan', gelar: 'anak_gelar', jurusan: 'anak_jurusan',
+      kampus: 'anak_kampus', tahun_lulus: 'anak_angkatan', prestasi: 'anak_keterangan', pesan: 'anak_arti',
+      foto_wisudawan: ['foto_sampul', 'anak_foto'],
+      ayah_nama: 'pria_nama', ibu_nama: 'wanita_nama',
+      acara1_judul: 'akad_judul', acara1_mulai: 'akad_mulai', acara1_selesai: 'akad_selesai', acara1_tempat: 'akad_tempat', acara1_alamat: 'akad_alamat', acara1_maps: 'akad_maps',
+      acara2_judul: 'resepsi_judul', acara2_mulai: 'resepsi_mulai', acara2_selesai: 'resepsi_selesai', acara2_tempat: 'resepsi_tempat', acara2_alamat: 'resepsi_alamat', acara2_maps: 'resepsi_maps',
+      foto_keluarga: 'foto_berdua',
+    },
+    judul: ['Syukuran Wisuda', 'Syukuran Kelulusan', 'Tasyakuran Wisuda', 'Wisuda Tahfidz', 'Pelepasan Siswa', 'Prosesi Wisuda', 'Graduation Party', 'Doa Bersama', 'Makan Bersama'],
+    musik: ['rumah-baru', 'undangan-digital', 'default-wedding'],
+    catatan: {
+      wisudawan_nama: 'Nama lengkap wisudawan/wisudawati (tanpa gelar).', wisudawan_panggilan: 'Nama panggilan.',
+      gelar: 'Gelar, mis. S.Kom. / S.Pd. / A.Md. (kosongkan untuk SMA/SD).', jurusan: 'Program studi / jurusan.',
+      kampus: 'Nama kampus / sekolah.', tahun_lulus: 'Tahun lulus / angkatan, mis. 2027.',
+      prestasi: 'Opsional, mis. Cum Laude · IPK 3,85.', pesan: 'Opsional: ucapan terima kasih / harapan dari wisudawan.',
+      foto_wisudawan: 'Foto wisuda (opsional, kosong = ilustrasi).',
+      ayah_nama: 'Opsional: nama Ayah (tampil "putra/putri dari …").', ibu_nama: 'Opsional: nama Ibu.',
+      acara1_judul: 'Acara utama, mis. Syukuran Wisuda.', acara2_judul: 'Acara kedua (opsional). Kosongkan acara2_mulai bila tidak ada.',
+      jamuan: 'Opsional: menu, pisahkan dengan |.', cerita: 'Opsional, satu baris per momen: tahun|judul|cerita.',
+      rekening: 'Opsional, tampil sebagai "Kado Wisuda". Satu baris per rekening: BANK|nomor|atas nama.',
+      foto_keluarga: 'Foto bersama keluarga (opsional).',
+    },
+    contoh: {
+      slug: 'wisuda-nadia', template: 'AD049', status: 'draft', aktif_sampai: '2027-12-31',
+      wisudawan_nama: 'Nadia Putri Maharani', wisudawan_panggilan: 'Nadia', gelar: 'S.Kom.', jurusan: 'Teknik Informatika', kampus: 'Universitas Nusantara', tahun_lulus: '2027',
+      prestasi: 'Cum Laude', ayah_nama: 'Budi Santoso', ibu_nama: 'Rina Wulandari',
+      acara1_judul: 'Syukuran Wisuda', acara1_mulai: '2027-09-18 16:00', acara1_tempat: 'Kediaman Bp. Budi', acara1_alamat: 'Jl. Cempaka No. 7, Semarang',
+      musik: 'rumah-baru', _no_pesanan: 'CONTOH-007', _catatan: 'Baris contoh — boleh dihapus',
     },
   },
 };

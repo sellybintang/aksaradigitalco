@@ -1,0 +1,69 @@
+{
+  "nama": "Toga Emas",
+  "tagline": "Undangan syukuran wisuda elegan: topi toga biru tengah malam dengan kuncir emas yang berpindah dari kanan ke kiri, karangan laurel emas melingkari nama & segel prestasi Cum Laude",
+  "demo": "demo-toga-emas",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Syukuran Wisuda",
+  "slugAwal": "wisuda",
+  "menu": {
+    "Mempelai": "Wisudawan",
+    "Hadiah": "Kado"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#0f1d3d",
+    "bg2": "#c9a24a",
+    "kertas": "#fffcf4",
+    "aksen": "#e8cd8a",
+    "teks": "#f6edd8",
+    "teksRedup": "rgba(246,237,216,.78)"
+  },
+  "font": {
+    "judul": "'Playfair Display', Georgia, serif",
+    "label": "'Montserrat', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=Montserrat:wght@300;400;500;600&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "hero", "couple", "countdown", "events", "story", "rsvp", "gift"],
+    "tampilan": [
+      ["cover", "Topi Toga"],
+      ["couple", "Wisudawan"],
+      ["countdown", "Hitung Mundur"],
+      ["events", "Acara"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 5200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Wisuda Syukuran Kelulusan Elegan Navy Emas Topi Toga Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Syukuran wisuda yang elegan & bergengsi: di sampul, topi toga biru tengah malam dengan kuncir emas; saat dibuka, kuncir berpindah dari kanan ke kiri seperti ritual wisuda, karangan laurel emas tumbuh melingkari nama, kilau emas berjatuhan, lalu undangan muncul lengkap dengan nama tamu. Gelar, program studi & prestasi (mis. Cum Laude) tampil sebagai segel emas.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Nama lengkap + gelar, prodi & kampus",
+      "Segel emas prestasi (Cum Laude / IPK)",
+      "Hitung mundur angka emas dalam laurel",
+      "RSVP & ucapan selamat dari tamu",
+      "Kartu acara berbingkai emas + Maps",
+      "Kado wisuda / amplop digital (opsional)",
+      "Musik latar yang syahdu"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Gelar & Prestasi", "RSVP", "Ucapan Tamu", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama lengkap & gelar, prodi, kampus, tahun wisuda, prestasi (opsional), nama orang tua, jadwal & alamat syukuran lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu favorit wisudawan, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, gelar & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan syukuran wisuda siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk keluarga, dosen & sahabat, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama wisudawan"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & ucapan selamat dari tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan syukuran wisuda siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto wisuda boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi topi toga, laurel emas & inisial nama seperti pada gambar."
+  }
+}

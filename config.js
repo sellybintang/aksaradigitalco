@@ -61,6 +61,12 @@ window.UNDANGAN_CONFIG = {
     AD046: '58-khitbah',             // Lamaran, islami (khitbah), hijau zamrud & emas, lengkung & lentera
     AD047: '59-save-the-date',       // Lamaran, modern minimalis, tiket & kalender "Save the Date"
     AD048: '60-siger-sunda',         // Lamaran, adat Sunda (neundeun omong / seserahan), siger & kain songket
+    AD049: '61-toga-emas',           // Wisuda, elegan navy & emas, topi toga, tali kuncir & daun salam (laurel)
+    AD050: '62-ijazah-klasik',       // Wisuda, akademik klasik, gulungan ijazah, perkamen & segel lilin
+    AD051: '63-lempar-toga',         // Wisuda, ceria modern, topi toga beterbangan, konfeti & polaroid
+    AD052: '64-wisuda-cilik',        // Wisuda, TK/SD (wisuda cilik), krayon, pensil warna & bintang prestasi
+    AD053: '65-langkah-baru',        // Wisuda, minimalis editorial, garis start-finish & jalan setapak menuju masa depan
+    AD054: '66-wisuda-santri',       // Wisuda, islami (wisuda tahfidz / pesantren), hijau & emas, mushaf & lentera
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -70,6 +76,18 @@ window.UNDANGAN_CONFIG = {
     // basis = tema yang teks katalog & warnanya dipakai untuk gambar Nama Tamu / Fitur / Cara Order / Fasilitas
     bundel: {
       // Lamaran / Tunangan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel lamaran
+      // Wisuda / Syukuran Kelulusan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel wisuda
+      wisuda: {
+        nama: 'Wisuda',
+        themes: ['61-toga-emas', '62-ijazah-klasik', '63-lempar-toga', '64-wisuda-cilik', '65-langkah-baru', '66-wisuda-santri'],
+        basis: '61-toga-emas',
+        tamu: ['63-lempar-toga', '66-wisuda-santri'],
+        fitur: [['62-ijazah-klasik', 'events'], ['64-wisuda-cilik', 'cover'], ['65-langkah-baru', 'couple']],
+        order: '62-ijazah-klasik',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'wisuda-nadia',
+        daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Nama, gelar, jurusan & kampus', 'Hitung mundur menuju hari syukuran', 'Acara syukuran + Google Maps', 'RSVP & ucapan selamat dari tamu', 'Kado wisuda / amplop digital (opsional)', 'Tetap cantik walau tanpa foto'],
+      },
       lamaran: {
         nama: 'Lamaran',
         themes: ['55-cincin-kencana', '56-seserahan', '57-taman-mawar', '58-khitbah', '59-save-the-date', '60-siger-sunda'],

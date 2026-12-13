@@ -1,0 +1,53 @@
+{
+  "slug": "demo-lempar-toga",
+  "template": "63-lempar-toga",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Kirana Ayu Lestari",
+  "anak_panggilan": "Kirana",
+  "anak_gelar": "S.Ds.",
+  "anak_jurusan": "Desain Komunikasi Visual",
+  "anak_kampus": "Universitas Bina Cipta Mandala",
+  "anak_angkatan": "2027",
+  "anak_keterangan": "Lulusan Terbaik Prodi · IPK 3,86",
+  "anak_arti": "Terima kasih Ayah, Ibu, dan semua yang sudah mendoakan, menyemangati, dan menemani begadang selama empat tahun ini. Gelar ini untuk kalian. Semoga ilmu yang didapat bisa bermanfaat untuk banyak orang!",
+  "anak_foto": "",
+  "pria_nama": "Hendra Wijaya",
+  "wanita_nama": "Sri Rahayu",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Syukuran Wisuda",
+  "akad_mulai": "2027-09-18 11:00",
+  "akad_selesai": "2027-09-18 14:00",
+  "akad_tempat": "Kediaman Keluarga Hendra Wijaya",
+  "akad_alamat": "Jl. Melati Raya No. 27, Tlogosari Kulon, Pedurungan, Semarang",
+  "resepsi_judul": "Graduation Party bareng Teman",
+  "resepsi_mulai": "2027-09-18 16:00",
+  "resepsi_selesai": "2027-09-18 19:00",
+  "resepsi_tempat": "Kafe Ruang Temu",
+  "resepsi_alamat": "Jl. Pandanaran No. 88, Mugassari, Semarang Selatan, Semarang",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "2023|Mahasiswa Baru|Hari pertama ospek, bawa name tag kardus dan semangat empat puluh lima. Belum tahu kalau empat tahun ke depan bakal seseru ini.\n2025|Magang di Studio Desain|Proyek klien sungguhan pertama, belajar bikin brand dari nol, dan ketemu mentor yang luar biasa sabar.\n2027|Akhirnya Lulus!|Skripsi tentang ilustrasi buku anak selesai, sidang lancar, dan toga resmi dilempar ke udara!",
+  "jamuan": "Nasi Tumpeng Mini|Ayam Bakar Madu|Sate Ayam|Salad Buah Segar|Kue Kelulusan|Es Teh & Jus Mangga",
+  "rekening": "BNI|0812345678|Kirana Ayu Lestari",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Om Bambang & Tante Lusi",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, Kirana! Bangga sekali lulusan terbaik. Semoga cepat dapat pekerjaan impian dan karyanya makin dikenal banyak orang."
+    },
+    {
+      "nama": "Dinda (teman satu angkatan)",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, partner begadang! Akhirnya kita lulus juga. Sampai jumpa di graduation party, toganya jangan lupa dibawa!"
+    },
+    {
+      "nama": "Bu Ratna (dosen pembimbing)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas kelulusannya, Kirana. Terus berkarya dengan rendah hati, semoga sukses di langkah berikutnya."
+    }
+  ]
+}

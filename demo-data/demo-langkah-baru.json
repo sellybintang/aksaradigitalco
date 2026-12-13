@@ -1,0 +1,56 @@
+{
+  "slug": "demo-langkah-baru",
+  "template": "65-langkah-baru",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Rania Larasati Wibowo",
+  "anak_panggilan": "Rania",
+  "anak_gelar": "M.Ds.",
+  "anak_jurusan": "Magister Desain Komunikasi Visual",
+  "anak_kampus": "Universitas Cakrawala Mandiri",
+  "anak_angkatan": "2027",
+  "anak_keterangan": "Lulusan Terbaik · IPK 3,92",
+  "anak_arti": "Dua tahun membagi waktu antara kantor, kelas malam, dan riset. Terima kasih untuk Bapak, Ibu, para dosen, dan rekan kerja yang selalu memberi ruang. Garis finis ini hanyalah titik start untuk langkah berikutnya.",
+  "anak_foto": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "pria_nama": "Agus Wibowo",
+  "wanita_nama": "Sri Wulandari",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Syukuran Wisuda",
+  "akad_mulai": "2027-10-16 11:00",
+  "akad_selesai": "2027-10-16 14:00",
+  "akad_tempat": "Kediaman Keluarga Wibowo",
+  "akad_alamat": "Jl. Kaliurang Km 7 No. 21, Sinduadi, Mlati, Sleman, Yogyakarta",
+  "resepsi_judul": "Makan Malam Bersama Sahabat",
+  "resepsi_mulai": "2027-10-16 18:30",
+  "resepsi_selesai": "2027-10-16 21:00",
+  "resepsi_tempat": "Ruang Teras Kopi & Dapur",
+  "resepsi_alamat": "Jl. Prawirotaman No. 12, Mergangsan, Kota Yogyakarta",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "2025|Kembali ke Bangku Kuliah|Setelah lima tahun bekerja sebagai desainer, Rania memutuskan kuliah lagi lewat kelas malam sambil tetap berkantor.\n2026|Riset & Pameran|Penelitian tentang identitas visual UMKM lokal membawanya berpameran dan bertemu banyak pelaku usaha yang menginspirasi.\n2027|Garis Finis|Tesis rampung dengan predikat lulusan terbaik. Satu bab selesai, saatnya bersyukur dan melangkah ke bab berikutnya.",
+  "galeri": "",
+  "jamuan": "Nasi Liwet Ayam Suwir|Gudeg Krecek|Sate Klathak|Urap Sayur|Es Dawet Ireng|Klepon & Jajan Pasar",
+  "rekening": "BNI|0987654321|Rania Larasati Wibowo",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Mbak Dita & Tim Studio",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, Rania! Kuliah malam sambil pegang proyek kantor itu bukan main. Bangga sekali, semoga ilmunya makin bermanfaat."
+    },
+    {
+      "nama": "Pak Hadi (Dosen Pembimbing)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat atas kelulusannya, Rania. Tesismu rapi dan bermakna. Teruslah meneliti dan berkarya untuk desain Indonesia."
+    },
+    {
+      "nama": "Bude Ratna sekeluarga",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat atas kelulusannya, Nduk. Semoga gelar magisternya membawa berkah dan langkah-langkah berikutnya selalu dimudahkan."
+    }
+  ]
+}

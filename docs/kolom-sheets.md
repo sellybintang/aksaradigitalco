@@ -10,6 +10,7 @@ Data klien dipisah **per topik**, satu tab per topik, dengan nama kolom yang ses
 | **Khitanan** | Khitanan / Sunatan | AD031–AD036 |
 | **Ulang Tahun** | Ulang Tahun Anak | AD037–AD042 |
 | **Lamaran** | Lamaran / Tunangan | AD043–AD048 |
+| **Wisuda** | Wisuda / Syukuran Kelulusan | AD049–AD054 |
 
 Slug (alamat link) harus unik di semua tab. Website tidak perlu tahu tab mana: Apps Script mencari slug di semua tab
 dan menerjemahkan kolomnya (`TOPIK[..].peta` di `apps-script/Code.gs`). Topik baru = tambah satu entri `TOPIK` + temanya di `TEMA`.
@@ -178,6 +179,21 @@ Jalankan `pasangPilihan()` sekali dari editor Apps Script (juga otomatis di `sia
 | `cerita`, `galeri`, `foto_sampul`, `foto_berdua` | opsional | |
 | `musik` | musik pernikahan bawaan atau link sendiri | `default-wedding` |
 | `rekening`, `alamat_kado` | opsional: tampil sebagai "Tanda Kasih" | |
+
+## Tab "Wisuda" — Wisuda / Syukuran Kelulusan (AD049–AD054)
+
+| Kolom | Isi | Contoh |
+|---|---|---|
+| `slug`, `template`, `status`, `aktif_sampai` | sama seperti pernikahan | `wisuda-nadia`, `AD049 · Toga Emas` |
+| `wisudawan_nama`, `wisudawan_panggilan` | nama wisudawan/wisudawati | `Nadia Putri Maharani`, `Nadia` |
+| `gelar`, `jurusan`, `kampus`, `tahun_lulus` | gelar, prodi, kampus/sekolah, tahun | `S.Kom.`, `Teknik Informatika` |
+| `prestasi`, `pesan` | opsional: Cum Laude / IPK, ucapan terima kasih | `Cum Laude` |
+| `foto_wisudawan` | opsional: foto wisuda (kosong → ilustrasi) | |
+| `ayah_nama`, `ibu_nama` | opsional: orang tua | `Budi Santoso` |
+| `acara1_*`, `acara2_*` | acara utama & kedua (opsional) | `Syukuran Wisuda` |
+| `zona_waktu`, `kutipan`, `jamuan`, `cerita`, `galeri`, `foto_keluarga` | opsional | |
+| `musik` | musik bawaan (sementara) atau link sendiri | |
+| `rekening`, `alamat_kado` | opsional: tampil sebagai "Kado Wisuda" | |
 
 ## Memindahkan baris lama
 

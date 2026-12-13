@@ -1,0 +1,76 @@
+{
+  "nama": "Ijazah Klasik",
+  "tagline": "Undangan syukuran wisuda bergaya akademik klasik: gulungan ijazah berpita merah marun dengan segel lilin, bingkai piagam guilloche emas, pena bulu & tumpukan buku perpustakaan tua",
+  "demo": "demo-ijazah-klasik",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Syukuran Wisuda",
+  "slugAwal": "wisuda",
+  "menu": {
+    "Mempelai": "Wisudawan",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kado"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#4a0f1b",
+    "bg2": "#2f4a34",
+    "kertas": "#f8efd9",
+    "aksen": "#c9a456",
+    "teks": "#f6ead0",
+    "teksRedup": "rgba(246,234,208,.75)"
+  },
+  "font": {
+    "judul": "'Cinzel', 'EB Garamond', Georgia, serif",
+    "label": "'EB Garamond', Georgia, serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=EB+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=UnifrakturMaguntia&family=Pinyon+Script&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Gulungan Ijazah"],
+      ["couple", "Piagam Wisudawan"],
+      ["events", "Acara"],
+      ["rsvp", "Buku Tamu"]
+    ],
+    "fitur": ["couple", "cover", "events"]
+  },
+  "video": {
+    "sampul": 4800
+  },
+  "katalog": {
+    "judul": "Undangan Digital Syukuran Wisuda Klasik Gulungan Ijazah Segel Lilin Website Kelulusan Nama Tamu RSVP Maps",
+    "pembuka": "Syukuran wisuda bergaya akademik klasik: di sampul, gulungan ijazah berpita marun dengan segel lilin; saat dibuka, segel retak, gulungan terbentang dan pena bulu menuliskan nama wisudawan. Data kelulusan tampil seperti piagam berbingkai guilloche emas, acara berupa kartu katalog perpustakaan, dan setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Piagam wisudawan: nama, gelar, prodi & kampus",
+      "Animasi segel lilin retak & pena bulu menulis nama",
+      "Hitung mundur di punggung buku",
+      "RSVP & ucapan selamat dari tamu",
+      "Kartu acara + Denah Lokasi (Maps)",
+      "Perjalanan kuliah per bab & daftar hidangan",
+      "Kado wisuda / amplop digital (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Gelar & Prodi", "RSVP", "Ucapan Tamu", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama lengkap & gelar, prodi, kampus, tahun lulus, nama orang tua, jadwal & alamat syukuran lewat chat.",
+    "keunggulan": [
+      ["jam", "Aktif 1 Tahun"],
+      ["revisi", "Bebas Revisi"],
+      ["tamu", "Nama Tamu Otomatis"],
+      ["kilat", "Proses Cepat"]
+    ],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu favorit wisudawan sebagai musik latar, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, gelar, prodi & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan syukuran wisuda siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk keluarga, dosen, sahabat & tetangga, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama wisudawan"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & ucapan selamat dari tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan syukuran wisuda siap kirim, tinggal salin & tempel"]
+    ],
+    "badda": false,
+    "catatan": "foto wisuda boleh tidak dikirim: piagam tetap lengkap dengan medali monogram inisial berkalung daun salam seperti pada gambar."
+  }
+}
