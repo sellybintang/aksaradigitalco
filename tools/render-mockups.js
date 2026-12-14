@@ -54,6 +54,8 @@ else if (arg === 'bundel') {
     jobs.push({ dir: dir + '/varian', file: `${k ? k + '-' : ''}${t}.png`, url: `theme=${t}&layout=varian` }); });
 }
 else temaJobs([arg]);
+// HANYA=kipas → render hanya gambar yang nama filenya memuat kata itu (mis. foto utama bundel saja)
+if (process.env.HANYA) jobs.splice(0, jobs.length, ...jobs.filter((j) => j.file.includes(process.env.HANYA)));
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
