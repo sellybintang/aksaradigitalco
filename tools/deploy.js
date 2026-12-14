@@ -16,7 +16,8 @@ const IKUT = ['index.html', 'config.js', 'core', 'themes', 'assets', 'demo-data'
   'produk-ai/parenting-islami/index.html',
   'produk-ai/teman-pengantin/index.html', 'produk-ai/teman-pengantin/app.js', 'produk-ai/teman-pengantin/app.css',
   'produk-ai/teman-pengantin-islami/index.html',
-  'produk-ai/teman-guru/index.html', 'produk-ai/teman-guru/app.js', 'produk-ai/teman-guru/app.css'];
+  'produk-ai/teman-guru/index.html', 'produk-ai/teman-guru/app.js', 'produk-ai/teman-guru/app.css',
+  'produk-ai/teman-jualan/index.html', 'produk-ai/teman-jualan/app.js', 'produk-ai/teman-jualan/app.css'];
 // folder sumber/olahan yang tidak perlu dipublikasi
 const LEWATI = (rel) => /(^|\/)src(\/|$)/.test(rel) || /(^|\/)(Thumbs\.db|\.DS_Store)$/.test(rel) || /\.(psd|ai|wav)$/i.test(rel);
 
