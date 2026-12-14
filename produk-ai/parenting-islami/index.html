@@ -369,8 +369,8 @@ const STAGES=[
 
 /* Isi topik dikirim server setelah kode akses valid (apps-script/Topik.gs). */
 let TOPICS=null;
-/* URL Web App Google Apps Script (Deploy > Web app). Lihat apps-script/PANDUAN-PASANG.md */
-let API_URL='https://script.google.com/macros/s/AKfycbx9eKzo0c9TnSRq7D3FTk6iCf15kLuWCZq9QC2ksxt-SmEcsykrT0Lkcle5VtB4wOG2nA/exec';
+/* URL Web App server kode akses (produk-ai/server-kode/PANDUAN-PASANG.md). */
+let API_URL='https://script.google.com/macros/s/AKfycbz8sYxiMBdRqykggxPle4VE9pa66n0aGj19ybglmuHviHaE-Ugs_gBb0anXIZnqyL1m/exec';
 
 /* ===== Penyimpanan ===== */
 const $=s=>document.querySelector(s);
@@ -555,9 +555,11 @@ $('#copy').addEventListener('click',copy);
 document.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click',async()=>{await copy();window.open(b.dataset.open,'_blank','noopener')}));
 
 /* ===== Kode akses ===== */
-const DEV_KEY='aksara-teman-parenting-perangkat';
+// Satu ID per HP untuk semua produk AI Aksara (satu origin), agar bundel tidak cepat kena batas perangkat.
+const DEV_KEY='aksara-produk-ai-perangkat', DEV_LAMA=['aksara-teman-parenting-perangkat','aksara-teman-pengantin-perangkat'];
 function deviceId(){
-  let id=localStorage.getItem(DEV_KEY);
+  let id=localStorage.getItem(DEV_KEY)||DEV_LAMA.map(k=>localStorage.getItem(k)).find(Boolean);
+  if(id) localStorage.setItem(DEV_KEY,id);
   if(!id){id=(crypto.randomUUID?crypto.randomUUID():Date.now().toString(36)+'-'+Math.random().toString(36).slice(2,12));localStorage.setItem(DEV_KEY,id)}
   return id;
 }
@@ -569,7 +571,7 @@ function showLock(msg,kode){
 async function cobaKode(kode,auto){
   $('#lock').hidden=true; $('#loading').hidden=false; $('#stepper').hidden=true;
   try{
-    const url=API_URL+'?aksi=masuk&kode='+encodeURIComponent(kode)+'&perangkat='+encodeURIComponent(deviceId());
+    const url=API_URL+'?aksi=masuk&produk=parenting-islami&kode='+encodeURIComponent(kode)+'&perangkat='+encodeURIComponent(deviceId());
     const res=await (await fetch(url)).json();
     if(res.ok){
       TOPICS=res.topik; db.kode=kode; save();
@@ -586,14 +588,16 @@ async function cobaKode(kode,auto){
 }
 $('#kode').addEventListener('input',e=>{
   const raw=e.target.value.toUpperCase().replace(/[^A-Z0-9]/g,'');
-  const body=raw.startsWith('TPI')?raw.slice(3):raw;
-  const parts=['TPI',body.slice(0,4),body.slice(4,8)].filter(Boolean);
+  let pre='TPI', body=raw;
+  if(/^(AKS|TPI|PGN|PGI)/.test(raw)){pre=raw.slice(0,3);body=raw.slice(3)}
+  else if(/^(A|AK|T|TP|P|PG)$/.test(raw)){e.target.value=raw;return}
+  const parts=[pre,body.slice(0,4),body.slice(4,8)].filter(Boolean);
   e.target.value=raw?parts.join('-'):'';
 });
 $('#lockForm').addEventListener('submit',e=>{
   e.preventDefault();
   const k=$('#kode').value.trim().toUpperCase();
-  if(!/^TPI-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(k)){showLock('Kode terdiri dari 8 huruf/angka, contoh: TPI-AB12-CD34',k);return}
+  if(!/^[A-Z]{3}-[A-Z0-9]{4}-[A-Z0-9]{4}$/.test(k)){showLock('Kode terdiri dari 8 huruf/angka, contoh: TPI-AB12-CD34',k);return}
   cobaKode(k,false);
 });
 $('#keluar').addEventListener('click',()=>{
