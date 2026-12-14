@@ -88,7 +88,9 @@
     return {
     utama: () => {
       const cols = [0, 1, 2, 3].map((c) => `<div class="col" style="--y:${[-150, 40, -70, 120][c]}px">${screen(meta, meta.layar.kolase[c * 2], .46)}${screen(meta, meta.layar.kolase[c * 2 + 1], .46)}</div>`).join('');
-      const UNG = K.keunggulan || KAT.keunggulan || [['jam', 'Aktif ' + KAT.aktif], ['revisi', KAT.revisi], ['kilat', 'Proses Cepat']];
+      const UNG0 = K.keunggulan || KAT.keunggulan || [['jam', 'Aktif ' + KAT.aktif], ['revisi', KAT.revisi], ['kilat', 'Proses Cepat']];
+      // chip "Cek Demo Gratis" selalu ada di foto utama per tema (disisipkan sebelum "Proses Cepat" / di akhir)
+      const UNG = UNG0.some(([k]) => k === 'demo') ? UNG0 : ((i) => (i < 0 ? [...UNG0, ['demo', 'Cek Demo Gratis']] : [...UNG0.slice(0, i), ['demo', 'Cek Demo Gratis'], ...UNG0.slice(i)]))(UNG0.findIndex(([k]) => k === 'kilat'));
       const LBL = K.label || KAT.label || PILL;
       const panjang = meta.nama.length > 11;
       return `
