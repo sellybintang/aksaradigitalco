@@ -1,0 +1,61 @@
+{
+  "slug": "demo-natal-tropis",
+  "template": "78-natal-tropis",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Persekutuan Pemuda Jemaat Bukit Moria Manado",
+  "anak_panggilan": "Pemuda Bukit Moria",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Natal 2027",
+  "anak_keterangan": "Bersinarlah Bagi Sesama",
+  "subtema": "Pemuda yang menjadi terang di tengah keluarga, gereja & masyarakat (Matius 5:14-16)",
+  "pengkhotbah": "Pdt. Frangky Rumengan, M.Th.",
+  "anak_arti": "Tahun ini pemuda Bukit Moria merayakan Natal di tepi pantai, tempat yang sederhana namun penuh syukur. Mari datang bersama keluarga dan teman-teman, beribadah, bernyanyi, lalu menikmati malam keakraban di bawah langit Natal. Kiranya terang Kristus menyala di hati kita dan menjadi berkat bagi sesama.",
+  "anak_foto": "",
+  "pria_nama": "Sdr. Kevin Lumowa",
+  "wanita_nama": "",
+  "narahubung": "Sdri. Grace Sumampouw · 0812-4410-2527",
+  "dress_code": "Kemeja / blus bermotif tropis atau putih, nuansa toska & coral",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Ibadah & Perayaan Natal Pemuda",
+  "akad_mulai": "2027-12-27 18:00",
+  "akad_selesai": "2027-12-27 20:00",
+  "akad_tempat": "Aula Serbaguna Pantai Kalasey",
+  "akad_alamat": "Jl. Raya Pantai Kalasey No. 8, Kalasey, Kec. Mandolang, Kab. Minahasa, Sulawesi Utara",
+  "resepsi_judul": "Malam Keakraban & BBQ",
+  "resepsi_mulai": "2027-12-27 20:00",
+  "resepsi_selesai": "2027-12-27 22:30",
+  "resepsi_tempat": "Halaman Pantai Aula Serbaguna Kalasey",
+  "resepsi_alamat": "Jl. Raya Pantai Kalasey No. 8, Kalasey, Kec. Mandolang, Kab. Minahasa, Sulawesi Utara",
+  "susunan_acara": "18.00|Pujian Pembuka & Panggilan Beribadah\n18.15|Penyalaan Lilin Natal oleh Pemuda\n18.25|Pembacaan Alkitab & Pujian Jemaat\n18.40|Khotbah Natal\n19.10|Persembahan Syukur\n19.20|Vocal Group & Drama Musikal Pemuda\n19.45|Doa Syafaat & Berkat",
+  "kutipan": "Kamu adalah terang dunia. Kota yang terletak di atas gunung tidak mungkin tersembunyi.",
+  "kutipan_sumber": "Matius 5:14",
+  "cerita": "Okt|Rapat Panitia di Tepi Pantai|Dari obrolan santai sambil makan pisang goroho, lahirlah ide merayakan Natal pemuda di tepi laut dengan tema \"Bersinarlah Bagi Sesama\".\nNov|Latihan Vocal Group & Drama|Setiap Sabtu malam pemuda berlatih lagu Natal dan drama musikal, sambil menyiapkan bingkisan kasih untuk lansia di jemaat.\nDes|Lampu-Lampu Mulai Menyala|Pohon kelapa di halaman aula dililit lampu kelap-kelip, panggung kecil dan api unggun siap. Saatnya merayakan kelahiran Sang Terang.",
+  "jamuan": "Ikan Bakar Rica & Dabu-Dabu|Ayam Bakar Woku|Nasi Jaha|Klappertaart|Es Kelapa Muda",
+  "galeri": "",
+  "rekening": "BNI|0274-1225-27|Grace Sumampouw",
+  "alamat_kado": "",
+  "musik": "/assets/music/natal.mp3",
+  "_ucapan": [
+    {
+      "nama": "Om & Tante Wowor",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat Natal, pemuda Bukit Moria! Bangga lihat semangat kalian. Kiranya terang Kristus terus menyala lewat pelayanan kalian. Tuhan Yesus memberkati."
+    },
+    {
+      "nama": "Komisi Pemuda Jemaat Efrata Tondano",
+      "kehadiran": "Hadir",
+      "ucapan": "Salam damai Natal, saudara-saudara! Kami datang satu rombongan, siap ikut bernyanyi dan BBQ bersama. Imanuel, Allah beserta kita!"
+    },
+    {
+      "nama": "Ivana Pangkerego",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat Natal dan selamat menyongsong tahun baru! Semoga sempat pulang dari Jakarta. Titip salam untuk semua teman pemuda, bersinarlah bagi sesama!"
+    }
+  ]
+}

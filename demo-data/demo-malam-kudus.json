@@ -1,0 +1,61 @@
+{
+  "slug": "demo-malam-kudus",
+  "template": "73-malam-kudus",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Jemaat Gereja Bukit Pengharapan Salatiga",
+  "anak_panggilan": "Bukit Pengharapan",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Natal 2027",
+  "anak_keterangan": "Damai di Bumi",
+  "subtema": "Imanuel, Allah beserta kita: hidup sebagai pembawa damai bagi sesama",
+  "anak_arti": "Di tengah dunia yang sering riuh dan gelisah, Natal kembali mengingatkan kita bahwa Allah hadir membawa damai. Marilah kita datang bersama keluarga, menyembah Sang Juru Selamat yang lahir di palungan, dan berbagi sukacita dengan sesama. Kehadiran Bapak/Ibu/Saudara/i sangat kami nantikan.",
+  "anak_foto": "",
+  "pria_nama": "Bpk. Yohanes Kristiyanto",
+  "wanita_nama": "",
+  "narahubung": "Ibu Ruth · 0813-2900-2512",
+  "dress_code": "Nuansa putih & emas / batik",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Ibadah Malam Natal",
+  "akad_mulai": "2027-12-24 18:00",
+  "akad_selesai": "2027-12-24 20:00",
+  "akad_tempat": "Gedung Gereja Bukit Pengharapan",
+  "akad_alamat": "Jl. Kemiri Raya No. 17, Kel. Sidomulyo, Kec. Sidorejo, Kota Salatiga, Jawa Tengah",
+  "resepsi_judul": "Ramah Tamah",
+  "resepsi_mulai": "2027-12-24 20:00",
+  "resepsi_selesai": "2027-12-24 21:30",
+  "resepsi_tempat": "Aula Serbaguna Gereja",
+  "resepsi_alamat": "Jl. Kemiri Raya No. 17, Kel. Sidomulyo, Kec. Sidorejo, Kota Salatiga, Jawa Tengah",
+  "kutipan": "Kemuliaan bagi Allah di tempat yang mahatinggi dan damai sejahtera di bumi di antara manusia yang berkenan kepada-Nya.",
+  "kutipan_sumber": "Lukas 2:14",
+  "pengkhotbah": "Pdt. Samuel Hadiprasetyo, M.Th.",
+  "susunan_acara": "18.00|Prosesi Lilin & Panggilan Beribadah\n18.10|Pujian Pembuka & Votum\n18.25|Pembacaan Kitab Suci: Lukas 2:1–20\n18.40|Paduan Suara Jemaat\n18.55|Khotbah Natal\n19.30|Penyalaan Lilin Natal & Kidung \"Malam Kudus\"\n19.45|Persembahan & Doa Syafaat\n19.55|Berkat & Salam Damai Natal",
+  "cerita": "1962|Persekutuan Kecil Dimulai|Beberapa keluarga berkumpul di beranda rumah warga untuk berdoa dan bernyanyi bersama, diterangi lampu minyak di malam Natal pertama.\n1988|Gedung Gereja Diresmikan|Dengan gotong royong jemaat, gedung gereja sederhana berdiri dan lonceng Natal pertama berdentang di lereng bukit.\n2027|Merayakan Natal Bersama|Kini ratusan keluarga dari berbagai generasi kembali berkumpul untuk menyambut kelahiran Kristus dalam damai.",
+  "jamuan": "Nasi Liwet & Ayam Bakar|Sup Galantin Hangat|Aneka Kue Natal & Nastar|Wedang Ronde|Teh & Kopi Hangat",
+  "galeri": "",
+  "rekening": "BCA|0153-772-918|Panitia Natal Bukit Pengharapan",
+  "alamat_kado": "",
+  "musik": "/assets/music/natal.mp3",
+  "_ucapan": [
+    {
+      "nama": "Keluarga Bpk. Daniel Wibowo",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat Natal untuk seluruh jemaat dan panitia. Kiranya damai Kristus memenuhi setiap rumah dan hati kita. Sampai jumpa di ibadah malam Natal!"
+    },
+    {
+      "nama": "Oma Lince & Cucu",
+      "kehadiran": "Hadir",
+      "ucapan": "Puji Tuhan, tahun ini bisa merayakan Natal bersama lagi. Imanuel, Tuhan beserta kita. Tuhan Yesus memberkati pelayanan panitia."
+    },
+    {
+      "nama": "Mas Kevin (Semarang)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Masih menunggu jadwal kerja, semoga bisa pulang ke Salatiga. Salam damai Natal untuk keluarga besar jemaat Bukit Pengharapan."
+    }
+  ]
+}

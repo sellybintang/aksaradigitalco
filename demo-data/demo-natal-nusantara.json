@@ -1,0 +1,62 @@
+{
+  "slug": "demo-natal-nusantara",
+  "template": "76-natal-nusantara",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Keluarga Besar Toding Pasang",
+  "anak_panggilan": "Toding Pasang",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Natal 2027",
+  "anak_keterangan": "Terang bagi Bangsa-Bangsa",
+  "subtema": "Pulang ke kampung, membawa terang Kristus bagi keluarga dan sesama",
+  "anak_arti": "Salama' Natal! Setahun lamanya kita merantau ke berbagai kota, kini saatnya pulang dan berkumpul kembali di kampung halaman. Mari kita sambut kelahiran Tuhan Yesus bersama opa, oma, om, tante, dan seluruh cucu, dalam ibadah dan makan bersama yang penuh syukur. Kehadiran Bapak/Ibu/Saudara/i sangat kami nantikan.",
+  "anak_foto": "",
+  "pria_nama": "Bpk. Yohanis Toding Pasang",
+  "pengkhotbah": "Pdt. Markus Rante Allo, S.Th.",
+  "wanita_nama": "",
+  "narahubung": "Ibu Martha Rante · 0812-4271-2527",
+  "dress_code": "Kain tenun / batik bernuansa merah marun, hitam & emas",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Ibadah Natal Keluarga",
+  "akad_mulai": "2027-12-25 10:00",
+  "akad_selesai": "2027-12-25 12:00",
+  "zona_waktu": "WITA",
+  "akad_tempat": "Halaman Rumah Keluarga Toding Pasang",
+  "akad_alamat": "Jl. Poros Rantepao–Sa'dan Km 7, Kec. Sesean, Kab. Toraja Utara, Sulawesi Selatan",
+  "resepsi_judul": "Makan Bersama & Ramah Tamah",
+  "resepsi_mulai": "2027-12-25 12:00",
+  "resepsi_selesai": "2027-12-25 15:00",
+  "resepsi_tempat": "Halaman Rumah Keluarga Toding Pasang",
+  "resepsi_alamat": "Jl. Poros Rantepao–Sa'dan Km 7, Kec. Sesean, Kab. Toraja Utara, Sulawesi Selatan",
+  "susunan_acara": "10.00|Prosesi Lilin & Panggilan Beribadah\n10.10|Pujian Jemaat & Doa Pembuka\n10.25|Pembacaan Alkitab oleh Cucu-Cucu\n10.40|Khotbah Natal\n11.10|Persembahan Syukur\n11.20|Paduan Suara Keluarga\n11.40|Doa Syafaat & Berkat\n12.00|Makan Bersama",
+  "kutipan": "Terang itu bercahaya di dalam kegelapan dan kegelapan itu tidak menguasainya.",
+  "kutipan_sumber": "Yohanes 1:5",
+  "cerita": "1975|Natal Pertama di Kampung|Opa dan Oma merayakan Natal sederhana bersama delapan anaknya di beranda rumah panggung, diterangi lampu pelita dan nyanyian pujian.\n2005|Merantau ke Banyak Kota|Anak dan cucu menyebar ke Makassar, Jakarta, hingga Papua, namun setiap Desember selalu ada yang pulang membawa cerita.\n2027|Pulang & Berkumpul Kembali|Empat generasi keluarga besar kembali berkumpul di kampung halaman untuk bersyukur atas kasih dan penyertaan Tuhan.",
+  "jamuan": "Pa'piong Ayam dalam Bambu|Nasi Merah & Sayur Paku|Ikan Bakar Sambal Lado|Deppa Tori' & Kue Natal|Kopi Toraja & Teh Hangat",
+  "galeri": "",
+  "rekening": "BRI|0921-01-002527-53-4|Martha Rante Toding",
+  "alamat_kado": "",
+  "musik": "/assets/music/natal.mp3",
+  "_ucapan": [
+    {
+      "nama": "Keluarga Om Daniel & Tante Lina",
+      "kehadiran": "Hadir",
+      "ucapan": "Salama' Natal! Kami sekeluarga sudah pesan tiket pulang dari Makassar. Tidak sabar bertemu Opa, Oma, dan semua sepupu. Tuhan Yesus memberkati."
+    },
+    {
+      "nama": "Ibu Ester Sampe",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat Natal, keluarga besar Toding Pasang. Kiranya terang Kristus selalu menyinari rumah dan setiap langkah anak cucu di perantauan."
+    },
+    {
+      "nama": "Keluarga Kevin Pakiding",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Salam damai Natal dari Jayapura! Semoga kami bisa pulang tepat waktu. Titip salam hangat untuk Opa dan Oma. Imanuel!"
+    }
+  ]
+}

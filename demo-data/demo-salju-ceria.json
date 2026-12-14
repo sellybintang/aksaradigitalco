@@ -1,0 +1,61 @@
+{
+  "slug": "demo-salju-ceria",
+  "template": "75-salju-ceria",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Sekolah Minggu Gereja Taman Kencana",
+  "anak_panggilan": "Sekolah Minggu",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Natal 2027",
+  "anak_keterangan": "Sukacita bagi Semua",
+  "subtema": "Kasih-Nya untuk Anak-anak dan Seluruh Keluarga",
+  "anak_arti": "Adik-adik Sekolah Minggu sudah berlatih berminggu-minggu untuk drama kelahiran Yesus, paduan suara, dan tari Natal. Mari datang bersama keluarga, ajak teman-teman, dan rayakan sukacita Natal bersama kami. Setiap anak diajak membawa satu kado kecil untuk acara tukar kado!",
+  "anak_foto": "",
+  "pria_nama": "Ibu Ruth Simanjuntak",
+  "pengkhotbah": "Pdt. Samuel Wenas, M.Th.",
+  "wanita_nama": "",
+  "narahubung": "Kak Yohana · 0813-2468-1225",
+  "dress_code": "Atasan merah / hijau / putih, boleh pakai bando atau topi Natal",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Perayaan Natal Sekolah Minggu",
+  "akad_mulai": "2027-12-18 09:00",
+  "akad_selesai": "2027-12-18 11:30",
+  "akad_tempat": "Gedung Serbaguna Taman Kencana",
+  "akad_alamat": "Jl. Taman Kencana No. 12, Babakan, Kec. Bogor Tengah, Kota Bogor, Jawa Barat",
+  "resepsi_judul": "Tukar Kado & Makan Bersama",
+  "resepsi_mulai": "2027-12-18 11:30",
+  "resepsi_selesai": "2027-12-18 13:00",
+  "resepsi_tempat": "Aula Gedung Serbaguna Taman Kencana",
+  "resepsi_alamat": "Jl. Taman Kencana No. 12, Babakan, Kec. Bogor Tengah, Kota Bogor, Jawa Barat",
+  "susunan_acara": "09.00|Pujian Pembuka & Doa\n09.15|Pujian Anak-anak Sekolah Minggu\n09.35|Tari Natal Kelas Kecil\n09.50|Drama Natal: Kelahiran Yesus\n10.20|Firman Tuhan untuk Anak\n10.45|Paduan Suara & Penyalaan Lilin\n11.15|Doa Berkat\n11.30|Tukar Kado & Makan Bersama",
+  "kutipan": "Karena begitu besar kasih Allah akan dunia ini, sehingga Ia telah mengaruniakan Anak-Nya yang tunggal, supaya setiap orang yang percaya kepada-Nya tidak binasa, melainkan beroleh hidup yang kekal.",
+  "kutipan_sumber": "Yohanes 3:16",
+  "cerita": "Okt|Latihan Drama Natal|Setiap Minggu sore adik-adik berlatih menjadi Maria, Yusuf, para gembala, dan malaikat. Ada yang lupa dialog, ada yang tertawa, tapi semuanya semangat.\nNov|Membungkus Kado Bersama|Kakak pembina dan adik-adik membungkus kado untuk tukar kado dan untuk teman-teman di panti asuhan, lengkap dengan kartu ucapan buatan sendiri.\nDes|Hari Sukacita Tiba|Panggung dihias kepingan salju kertas dan bintang. Saatnya bernyanyi, menari, dan merayakan kelahiran Tuhan Yesus bersama keluarga.",
+  "jamuan": "Nasi Kuning Mini & Ayam Goreng|Kue Jahe Hias|Puding Cokelat|Kastengel & Nastar|Es Sirup Stroberi",
+  "galeri": "",
+  "rekening": "BCA|7310-25-1225|Yohana Lumban Tobing",
+  "alamat_kado": "",
+  "musik": "/assets/music/natal.mp3",
+  "_ucapan": [
+    {
+      "nama": "Mama Kevin & Kezia",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat Natal, kakak-kakak pembina dan adik-adik! Kezia sudah tidak sabar tampil jadi malaikat kecil. Tuhan Yesus memberkati kita semua."
+    },
+    {
+      "nama": "Opa & Oma Pangemanan",
+      "kehadiran": "Hadir",
+      "ucapan": "Salam damai Natal! Opa dan Oma pasti datang menonton cucu bernyanyi. Kiranya sukacita Natal memenuhi setiap keluarga."
+    },
+    {
+      "nama": "Keluarga Tandiallo",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat Natal dan Tahun Baru! Kami sedang di luar kota, semoga sempat pulang. Titip peluk untuk adik-adik Sekolah Minggu. Imanuel!"
+    }
+  ]
+}

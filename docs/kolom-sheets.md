@@ -12,6 +12,7 @@ Data klien dipisah **per topik**, satu tab per topik, dengan nama kolom yang ses
 | **Lamaran** | Lamaran / Tunangan | AD043–AD048 |
 | **Wisuda** | Wisuda / Syukuran Kelulusan | AD049–AD054 |
 | **Reuni** | Reuni / Halal Bihalal | AD055–AD060 |
+| **Natal** | Perayaan Natal | AD061–AD067 |
 
 Slug (alamat link) harus unik di semua tab. Website tidak perlu tahu tab mana: Apps Script mencari slug di semua tab
 dan menerjemahkan kolomnya (`TOPIK[..].peta` di `apps-script/Code.gs`). Topik baru = tambah satu entri `TOPIK` + temanya di `TEMA`.
@@ -218,3 +219,23 @@ Jalankan `pasangPilihan()` sekali dari editor Apps Script (juga otomatis di `sia
 Baris syukuran yang dulu ditulis di tab Klien (format lama: `pria_*` = Bapak, `akad_*` = acara 1) tetap bisa dibuka.
 Untuk merapikannya, jalankan fungsi `pindahkanKeTabTopik()` sekali: baris AD013–AD030 di tab Klien dipindah ke tab
 topiknya dengan nama kolom yang sesuai.
+
+## Tab "Natal" — Perayaan Natal (AD061–AD067)
+
+| Kolom | Isi | Contoh |
+|---|---|---|
+| `slug`, `template`, `status`, `aktif_sampai` | sama seperti pernikahan | `natal-simanjuntak-2027`, `AD061 · Malam Kudus` |
+| `penyelenggara`, `nama_singkat` | keluarga besar / gereja / komisi / kantor | `Keluarga Besar Simanjuntak`, `Simanjuntak` |
+| `tahun_natal` | tahun / tajuk | `Natal 2027` |
+| `tema_natal`, `subtema` | tema & sub-tema Natal (opsional) | `Damai di Bumi` |
+| `pengkhotbah` | opsional: Pelayan Firman | `Pdt. Yohanes Tambunan, M.Th.` |
+| `susunan_acara` | opsional: susunan ibadah, satu baris per acara `jam\|acara` | `18.00\|Prosesi Lilin` |
+| `sambutan` | opsional: kata sambutan panitia / gembala | |
+| `ketua_panitia`, `narahubung` | opsional: ketua & kontak panitia | `Maria · 0812-3456-7890` |
+| `dress_code` | opsional | `Merah & putih` |
+| `foto_bersama` | opsional: foto keluarga / jemaat (kosong → ilustrasi) | |
+| `acara1_*`, `acara2_*` | acara utama & kedua (opsional) | `Ibadah Natal`, `Ramah Tamah` |
+| `ayat`, `ayat_sumber` | opsional: ayat Alkitab | `Lukas 2:14` |
+| `zona_waktu`, `jamuan`, `cerita`, `galeri` | opsional | |
+| `musik` | musik bawaan (sementara) atau link sendiri | |
+| `rekening` | opsional: tampil sebagai "Persembahan / Donasi" | |

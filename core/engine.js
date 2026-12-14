@@ -112,6 +112,9 @@
       noMusic: /^(-|tidak|tanpa)$/i.test(String(r.musik || '').trim()),   // "-" / "tidak" = tanpa musik
       // Reuni / halal bihalal: dress code & narahubung panitia (kosong di topik lain)
       dress: r.dress_code || '', contact: r.narahubung || '',
+      // opsional (topik Natal): pelayan firman, sub-tema & susunan ibadah "jam|acara" per baris
+      speaker: r.pengkhotbah || '', subtheme: r.subtema || '',
+      program: split(r.susunan_acara, /\r?\n/).map((l) => { const p = l.split('|').map((s) => (s || '').trim()); return p.length > 1 ? { time: p[0], title: p[1] } : { time: '', title: p[0] }; }).filter((x) => x.title),
       photoCredit: r.kredit_foto || '',
       quote: r.kutipan || '', quoteSource: r.kutipan_sumber || '',
       showStats: String(r.tampilkan_jumlah_tamu || '').toLowerCase() === 'ya',

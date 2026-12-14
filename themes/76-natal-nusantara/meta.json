@@ -1,0 +1,70 @@
+{
+  "nama": "Natal Nusantara",
+  "tagline": "Undangan ibadah & perayaan Natal bernuansa adat Nusantara: merah marun, hitam, emas & krem, pita tenun bergaris dengan deretan belah ketupat, gereja kampung putih bermenara lonceng di antara bukit & sawah, rumah panggung di kejauhan dan bintang Natal emas",
+  "demo": "demo-natal-nusantara",
+  "musik": "/assets/music/natal.mp3",
+  "acara": "Perayaan Natal",
+  "slugAwal": "natal",
+  "menu": {
+    "Mempelai": "Keluarga",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Donasi"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#3d0a14",
+    "bg2": "#6e1423",
+    "kertas": "#f6ecd8",
+    "aksen": "#d4a24c",
+    "teks": "#f6ecd8",
+    "teksRedup": "rgba(246,236,216,.78)"
+  },
+  "font": {
+    "judul": "'Prata', Georgia, serif",
+    "label": "'Mulish', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Prata&family=Marcellus+SC&family=Parisienne&family=Mulish:wght@400;500;600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "program", "story", "rsvp", "wishes"],
+    "tampilan": [
+      ["cover", "Gereja Kampung"],
+      ["couple", "Salam Damai Natal"],
+      ["events", "Kartu Pita Tenun"],
+      ["program", "Susunan Ibadah"]
+    ],
+    "fitur": ["events", "cover", "countdown"]
+  },
+  "video": {
+    "sampul": 6100
+  },
+  "katalog": {
+    "judul": "Undangan Digital Natal Adat Nusantara Tenun Ulos Ibadah Perayaan Natal Keluarga Besar Gereja Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Natal yang hangat dengan sentuhan kampung halaman. Saat undangan dibuka, benang-benang emas, merah marun & hitam turun satu per satu dan ditenun menyilang hingga menjadi selembar kain tenun berhias belah ketupat, lalu kain itu terbelah perlahan menyingkap gereja kampung putih di bawah bintang Natal yang bersinar, disusul ucapan \"Selamat Natal\" dan nama keluarga. Nuansa merah marun, hitam, emas & krem yang anggun dan meriah, cocok untuk Natal keluarga besar, perkumpulan marga, maupun jemaat.",
+    "fitur": [
+      "Nama tamu otomatis di kartu krem bertepi tenun",
+      "Animasi kain tenun ditenun lalu terbelah",
+      "Kartu acara berkepala pita tenun + Denah Lokasi (Maps)",
+      "Hitung mundur dalam belah ketupat tenun",
+      "Tema & subtema Natal, pelayan firman, sambutan & ayat",
+      "Susunan ibadah / tata acara",
+      "Dress code, narahubung & tombol chat WhatsApp",
+      "Persembahan / donasi (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Natal Keluarga", "RSVP", "Ucapan Natal", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama keluarga besar / perkumpulan / jemaat, tema & subtema Natal, pelayan firman, jadwal & alamat acara, susunan ibadah, dress code, narahubung & ayat pilihan lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu Natal atau lagu daerah pilihan Anda, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama keluarga, jadwal, susunan ibadah & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke grup keluarga besar"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, kerabat, jemaat & tamu undangan"],
+      ["Link Custom", "Alamat undangan memakai nama keluarga / marga"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar tamu yang hadir, jumlah orang & ucapan kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan Natal siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto keluarga boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi gereja kampung & pita tenun seperti pada gambar."
+  }
+}

@@ -73,6 +73,13 @@ window.UNDANGAN_CONFIG = {
     AD058: '70-syawal-modern',       // Halal Bihalal kantor / komunitas, modern minimal, teal & koral, garis geometris
     AD059: '71-almamater',           // Reuni kampus / homecoming, jaket almamater, sketsa gedung kampus
     AD060: '72-pohon-keluarga',      // Reuni keluarga besar, pohon beringin & silsilah keluarga, botani hangat
+    AD061: '73-malam-kudus',         // Natal, elegan malam biru & emas, bintang Betlehem & siluet kandang
+    AD062: '74-pohon-natal',         // Natal keluarga, merah-hijau hangat, pohon natal, kado & lampu kelap-kelip
+    AD064: '76-natal-nusantara',     // Natal adat Nusantara, tenun ikat & ulos, merah marun-emas-hitam, gereja kampung
+    AD065: '77-lilin-advent',        // Natal modern minimalis (kantor / oikumene), empat lilin Advent, krem-hijau zaitun
+    AD066: '78-natal-tropis',        // Natal tropis ceria (pemuda / pantai), pohon kelapa berlampu, laut & bintang
+    AD067: '79-segel-natal',         // Natal mewah, amplop tartan bersegel lilin emas terbuka, kartu krem & pohon berhias merah-emas
+    AD063: '75-salju-ceria',         // Natal anak / sekolah minggu / kantor, ceria, manusia salju, permen tongkat & kepingan salju
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -82,7 +89,19 @@ window.UNDANGAN_CONFIG = {
     // basis = tema yang teks katalog & warnanya dipakai untuk gambar Nama Tamu / Fitur / Cara Order / Fasilitas
     bundel: {
       // Lamaran / Tunangan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel lamaran
+      // Natal (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel natal
       // Reuni / Halal Bihalal (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel reuni
+      natal: {
+        nama: 'Undangan Natal',
+        themes: ['79-segel-natal', '73-malam-kudus', '74-pohon-natal', '75-salju-ceria', '76-natal-nusantara', '77-lilin-advent', '78-natal-tropis'],
+        basis: '79-segel-natal',
+        tamu: ['74-pohon-natal', '78-natal-tropis'],
+        fitur: [['73-malam-kudus', 'events'], ['77-lilin-advent', 'cover'], ['76-natal-nusantara', 'countdown']],
+        order: '74-pohon-natal',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'natal-halim',
+        daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Nama keluarga / jemaat / kantor', 'Tema, sub-tema & ayat Alkitab', 'Pelayan Firman & susunan ibadah', 'Hitung mundur + Google Maps', 'RSVP & ucapan Natal dari tamu', 'Persembahan / donasi (opsional)'],
+      },
       reuni: {
         nama: 'Reuni & Halal Bihalal',
         themes: ['67-kenangan-sekolah', '68-ketupat-syawal', '69-temu-kangen', '70-syawal-modern', '71-almamater', '72-pohon-keluarga'],

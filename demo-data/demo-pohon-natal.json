@@ -1,0 +1,61 @@
+{
+  "slug": "demo-pohon-natal",
+  "template": "74-pohon-natal",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Keluarga Besar Simanjuntak",
+  "anak_panggilan": "Simanjuntak",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Natal 2027",
+  "anak_keterangan": "Kasih yang Menyatukan",
+  "subtema": "Kasih Kristus mempersatukan kita sebagai satu keluarga (Kolose 3:14)",
+  "anak_arti": "Setahun berlalu dengan banyak cerita: ada yang merantau, ada yang baru menikah, ada cucu yang baru lahir. Natal ini, mari kita pulang ke rumah Opung, menyanyikan kidung bersama, mendengar firman, dan duduk semeja seperti dulu. Ajak serta seluruh anggota keluarga, kita rayakan kasih Kristus yang menyatukan kita semua.",
+  "anak_foto": "",
+  "pria_nama": "Daniel Simanjuntak",
+  "pengkhotbah": "Pdt. Robert Hutagalung, S.Th.",
+  "wanita_nama": "",
+  "narahubung": "Maria · 0812-6543-2127",
+  "dress_code": "Nuansa merah, hijau, atau putih",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Ibadah & Perayaan Natal Keluarga",
+  "akad_mulai": "2027-12-26 16:00",
+  "akad_selesai": "2027-12-26 18:00",
+  "akad_tempat": "Rumah Opung Simanjuntak",
+  "akad_alamat": "Jl. Sisingamangaraja No. 21, Kel. Teladan Barat, Kec. Medan Kota, Medan, Sumatera Utara",
+  "resepsi_judul": "Makan Bersama",
+  "resepsi_mulai": "2027-12-26 18:30",
+  "resepsi_selesai": "2027-12-26 21:00",
+  "resepsi_tempat": "Halaman Rumah Opung",
+  "resepsi_alamat": "Jl. Sisingamangaraja No. 21, Kel. Teladan Barat, Kec. Medan Kota, Medan, Sumatera Utara",
+  "kutipan": "Sebab seorang anak telah lahir untuk kita, seorang putera telah diberikan untuk kita; lambang pemerintahan ada di atas bahunya, dan namanya disebutkan orang: Penasihat Ajaib, Allah yang Perkasa, Bapa yang Kekal, Raja Damai.",
+  "kutipan_sumber": "Yesaya 9:5",
+  "susunan_acara": "16.00|Prosesi Lilin & Saat Teduh\n16.10|Kidung Pembuka: Hai Mari Berhimpun\n16.20|Doa Pembukaan & Pembacaan Alkitab\n16.35|Paduan Suara Cucu-Cucu\n16.50|Khotbah Natal\n17.25|Persembahan Kasih\n17.40|Penyalaan Lilin & Malam Kudus\n17.55|Doa Syafaat & Berkat",
+  "cerita": "1978|Natal Pertama di Rumah Opung|Opung Doli dan Opung Boru menghias pohon cemara kecil dengan kapas dan lampu warna-warni. Sejak itu, setiap Natal kami selalu pulang ke rumah ini.\n2005|Paduan Suara Cucu-Cucu|Untuk pertama kalinya para cucu menyanyikan \"Malam Kudus\" bersama di ruang tamu. Suaranya fals, tapi Opung menangis bahagia.\n2027|Natal Empat Generasi|Kini anak, cucu, dan cicit datang dari Jakarta, Batam, hingga Pekanbaru. Satu meja, satu kidung, satu kasih.",
+  "jamuan": "Arsik Ikan Mas|Ayam Napinadar|Sayur Daun Ubi Tumbuk|Kue Lapet & Ombus-Ombus|Nastar & Kastengel Natal|Kopi Sidikalang & Teh Manis",
+  "galeri": "",
+  "rekening": "BRI|0124-01-778899-50-3|Maria Simanjuntak",
+  "alamat_kado": "",
+  "musik": "/assets/music/natal.mp3",
+  "_ucapan": [
+    {
+      "nama": "Keluarga Tulang Hutapea",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat Natal untuk seluruh keluarga besar Simanjuntak! Kami sekeluarga pasti datang, anak-anak sudah latihan lagu Natal. Tuhan Yesus memberkati."
+    },
+    {
+      "nama": "Namboru Rosmaida & Keluarga",
+      "kehadiran": "Hadir",
+      "ucapan": "Rindu sekali kumpul di rumah Opung. Namboru bawa kue lapet kesukaan cucu-cucu ya. Damai Natal menyertai kita semua."
+    },
+    {
+      "nama": "Bang Yosua (Batam)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Sedang cari tiket pulang ke Medan. Kalau belum sempat, salam damai Natal dan peluk hangat untuk Opung dan semua keluarga. Imanuel!"
+    }
+  ]
+}
