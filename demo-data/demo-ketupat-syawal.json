@@ -1,0 +1,57 @@
+{
+  "slug": "demo-ketupat-syawal",
+  "template": "68-ketupat-syawal",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Keluarga Besar Bani Sastrowardoyo",
+  "anak_panggilan": "Bani Sastro",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_angkatan": "1448 H",
+  "anak_keterangan": "Merajut Silaturahmi, Menyambung Kasih",
+  "anak_arti": "Alhamdulillah, setelah sebulan berpuasa kita kembali dipertemukan di bulan Syawal. Mari pulang ke rumah Simbah, sungkem kepada para sesepuh, saling memaafkan, dan mengenalkan anak cucu pada saudara-saudaranya. Semoga tali persaudaraan Bani Sastro tetap erat sampai generasi berikutnya.",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_foto": "",
+  "pria_nama": "H. Bambang Sastrowardoyo",
+  "wanita_nama": "",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Halal Bihalal & Sungkeman",
+  "akad_mulai": "2027-03-21 09:00",
+  "akad_selesai": "2027-03-21 11:30",
+  "akad_tempat": "Ndalem Simbah Sastrowardoyo",
+  "akad_alamat": "Dukuh Karanganom RT 02/RW 05, Desa Gondang, Kecamatan Kebonarum, Klaten, Jawa Tengah",
+  "resepsi_judul": "Makan Bersama & Arisan Keluarga",
+  "resepsi_mulai": "2027-03-21 11:30",
+  "resepsi_selesai": "2027-03-21 13:00",
+  "resepsi_tempat": "Pendopo Ndalem Simbah Sastrowardoyo",
+  "resepsi_alamat": "Dukuh Karanganom RT 02/RW 05, Desa Gondang, Kecamatan Kebonarum, Klaten, Jawa Tengah",
+  "dress_code": "Busana muslim nuansa hijau",
+  "narahubung": "Mas Yoga · 0813-2222-4455",
+  "kutipan": "Barang siapa yang ingin dilapangkan rezekinya dan dipanjangkan umurnya, maka hendaklah ia menyambung tali silaturahmi.",
+  "kutipan_sumber": "HR. Bukhari & Muslim",
+  "cerita": "1962|Rumah Joglo Karanganom|Mbah Kakung Sastrowardoyo dan Mbah Putri membangun rumah joglo kecil di tepi sawah, tempat sembilan putra-putri dibesarkan.\n1995|Halal Bihalal Pertama|Anak cucu yang merantau ke Jakarta, Surabaya dan Balikpapan sepakat pulang setiap Syawal. Sejak itu sungkeman di pendopo jadi tradisi.\n2027|Empat Generasi Berkumpul|Kini lebih dari seratus anggota keluarga, dari para sesepuh sampai buyut yang baru belajar berjalan, berkumpul lagi di rumah yang sama.",
+  "jamuan": "Ketupat Opor Ayam|Sambal Goreng Ati Kentang|Rendang Daging|Sayur Labu Siam|Bakmi Jawa|Nastar & Kastengel|Es Dawet Ayu",
+  "rekening": "BRI|0123-01-045678-50-9|Bambang Sastrowardoyo (Kas Keluarga)",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Pakde Harjono sekeluarga (Jakarta)",
+      "kehadiran": "Hadir",
+      "ucapan": "Taqabbalallahu minna wa minkum. Mohon maaf lahir dan batin untuk seluruh keluarga Bani Sastro. Insyaallah kami sekeluarga mudik dan ikut sungkeman di Karanganom!"
+    },
+    {
+      "nama": "Dik Laras & Mas Fajar",
+      "kehadiran": "Hadir",
+      "ucapan": "Minal 'aidin wal faizin, mohon maaf lahir batin semuanya. Sudah kangen opor buatan Bude dan ramainya pendopo. Sampai jumpa di arisan keluarga ya!"
+    },
+    {
+      "nama": "Om Teguh (Balikpapan)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Selamat Idulfitri 1448 H. Semoga silaturahmi Bani Sastro selalu terjaga. Mohon doanya semoga tiket pulang dapat, salam sungkem untuk Simbah."
+    }
+  ]
+}

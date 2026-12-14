@@ -1,0 +1,76 @@
+{
+  "nama": "Kenangan Sekolah",
+  "tagline": "Undangan reuni sekolah bernuansa nostalgia: papan tulis hijau bertulisan kapur, bingkai kayu, seragam putih abu-abu, Buku Kenangan & Daftar Hadir",
+  "demo": "demo-kenangan-sekolah",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Reuni Akbar",
+  "slugAwal": "reuni",
+  "menu": {
+    "Mempelai": "Angkatan",
+    "RSVP": "Absen",
+    "Ucapan": "Kesan",
+    "Hadiah": "Iuran"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#2f4a3a",
+    "bg2": "#3d5d4a",
+    "kertas": "#fbf7ec",
+    "aksen": "#f2c230",
+    "teks": "#f4f1e8",
+    "teksRedup": "rgba(244,241,232,.78)"
+  },
+  "font": {
+    "judul": "'Cabin Sketch', 'Schoolbell', cursive",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cabin+Sketch:wght@400;700&family=Schoolbell&family=Nunito:wght@400;500;600;700;800;900&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Pembuka"],
+      ["couple", "Angkatan"],
+      ["events", "Jadwal"],
+      ["rsvp", "Absen Hadir"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 5200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Reuni Sekolah Alumni Angkatan Retro Papan Tulis Kapur Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Kriiing! Saat undangan dibuka, lonceng sekolah berdentang, penghapus menyapu papan tulis, lalu \"Reuni Akbar\" dan nama angkatan ditulis dengan kapur huruf demi huruf sambil debu kapur berjatuhan. Nuansa papan tulis hijau, meja kayu, seragam putih abu-abu & Buku Kenangan yang bikin kangen masa sekolah.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Animasi lonceng sekolah & tulisan kapur",
+      "Profil angkatan bergaya Buku Kenangan",
+      "Jadwal acara ala Jadwal Pelajaran",
+      "Hitung mundur di papan tulis",
+      "Absen Hadir (RSVP) & kesan-pesan teman",
+      "Kenangan sekolah per tahun (opsional)",
+      "Iuran / donasi reuni (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Jadwal Acara", "Absen Hadir", "Kesan & Pesan", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama sekolah & angkatan, tagline, jadwal & alamat reuni, dress code, narahubung panitia lewat chat.",
+    "keunggulan": [
+      ["jam", "Aktif 1 Tahun"],
+      ["revisi", "Bebas Revisi"],
+      ["tamu", "Nama Tamu Otomatis"],
+      ["kilat", "Proses Cepat"]
+    ],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu kenangan angkatan, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama angkatan, jadwal & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan reuni siap dibagikan ke grup alumni"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap alumni & guru, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama sekolah / angkatan"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Absen & Kesan", "Daftar kehadiran & kesan-pesan alumni kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan reuni siap kirim ke grup alumni, tinggal salin & tempel"]
+    ],
+    "catatan": "foto angkatan boleh tidak dikirim: polaroid akan berisi ilustrasi gedung sekolah seperti pada gambar."
+  }
+}

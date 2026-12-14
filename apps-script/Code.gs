@@ -10,6 +10,7 @@
  *   "Ulang Tahun" : Ulang Tahun Anak (anak_* + anak_usia / ayah_* / ibu_* / acara1_* / acara2_* …)
  *   "Lamaran"  : Lamaran / Tunangan (pria_* / wanita_* / acara1_* / acara2_* …)
  *   "Wisuda"   : Wisuda / Syukuran Kelulusan (wisudawan_* / gelar / jurusan / kampus / ayah_* / ibu_* / acara1_* …)
+ *   "Reuni"    : Reuni / Halal Bihalal (penyelenggara / angkatan / tema_acara / narahubung / dress_code / acara1_* …)
  * Website tetap menerima format yang sama: tiap tab diterjemahkan lewat TOPIK[..].peta.
  * Sheet "Ucapan" : waktu | slug | nama | kehadiran | jumlah | ucapan  (diisi otomatis dari RSVP, semua topik)
  *
@@ -52,6 +53,9 @@ const TEMA = [
   ['AD049', '61-toga-emas', 'Toga Emas', 'wisuda'], ['AD050', '62-ijazah-klasik', 'Ijazah Klasik', 'wisuda'],
   ['AD051', '63-lempar-toga', 'Lempar Toga', 'wisuda'], ['AD052', '64-wisuda-cilik', 'Wisuda Cilik', 'wisuda'],
   ['AD053', '65-langkah-baru', 'Langkah Baru', 'wisuda'], ['AD054', '66-wisuda-santri', 'Wisuda Santri', 'wisuda'],
+  ['AD055', '67-kenangan-sekolah', 'Kenangan Sekolah', 'reuni'], ['AD056', '68-ketupat-syawal', 'Ketupat Syawal', 'reuni'],
+  ['AD057', '69-temu-kangen', 'Temu Kangen', 'reuni'], ['AD058', '70-syawal-modern', 'Syawal Modern', 'reuni'],
+  ['AD059', '71-almamater', 'Almamater', 'reuni'], ['AD060', '72-pohon-keluarga', 'Pohon Keluarga', 'reuni'],
 ];
 const label_ = (t) => t[0] + ' · ' + t[2];
 const temaDari_ = (v) => { const s = String(v || '').trim().toLowerCase(); return TEMA.find((x) => s === x[0].toLowerCase() || s === x[1] || s.indexOf(x[0].toLowerCase() + ' ') === 0); };
@@ -306,6 +310,37 @@ const TOPIK = {
       prestasi: 'Cum Laude', ayah_nama: 'Budi Santoso', ibu_nama: 'Rina Wulandari',
       acara1_judul: 'Syukuran Wisuda', acara1_mulai: '2027-09-18 16:00', acara1_tempat: 'Kediaman Bp. Budi', acara1_alamat: 'Jl. Cempaka No. 7, Semarang',
       musik: 'rumah-baru', _no_pesanan: 'CONTOH-007', _catatan: 'Baris contoh — boleh dihapus',
+    },
+  },
+  reuni: {
+    sheet: 'Reuni', nama: 'Reuni / Halal Bihalal', warna: '#f4ecdc',
+    kolom: ['slug', 'template', 'status', 'aktif_sampai',
+      'penyelenggara', 'nama_singkat', 'angkatan', 'tema_acara', 'sambutan', 'ketua_panitia', 'narahubung', 'dress_code', 'foto_bersama']
+      .concat(acara_('acara1'), acara_('acara2'), ['zona_waktu',
+        'kutipan', 'kutipan_sumber', 'jamuan', 'cerita', 'galeri', 'musik', 'rekening', 'kredit_foto']),
+    peta: {
+      penyelenggara: 'anak_nama', nama_singkat: 'anak_panggilan', angkatan: 'anak_angkatan', tema_acara: 'anak_keterangan', sambutan: 'anak_arti',
+      ketua_panitia: 'pria_nama', foto_bersama: ['foto_sampul', 'anak_foto'],
+      acara1_judul: 'akad_judul', acara1_mulai: 'akad_mulai', acara1_selesai: 'akad_selesai', acara1_tempat: 'akad_tempat', acara1_alamat: 'akad_alamat', acara1_maps: 'akad_maps',
+      acara2_judul: 'resepsi_judul', acara2_mulai: 'resepsi_mulai', acara2_selesai: 'resepsi_selesai', acara2_tempat: 'resepsi_tempat', acara2_alamat: 'resepsi_alamat', acara2_maps: 'resepsi_maps',
+    },
+    judul: ['Reuni Akbar', 'Reuni Angkatan', 'Temu Kangen', 'Halal Bihalal', 'Syawalan', 'Silaturahmi Keluarga Besar', 'Gathering Alumni', 'Homecoming', 'Kumpul Keluarga Besar', 'Ramah Tamah', 'Makan Bersama', 'Pentas Seni'],
+    musik: ['rumah-baru', 'undangan-digital', 'default-wedding'],
+    catatan: {
+      penyelenggara: 'Nama sekolah + angkatan / keluarga besar / kantor, mis. Alumni SMA Negeri 3 Semarang.', nama_singkat: 'Nama pendek, mis. Smaga / Bani Sastro.',
+      angkatan: 'Angkatan / tahun, mis. Angkatan 2007 atau 1448 H.', tema_acara: 'Opsional: tagline, mis. 20 Tahun Bersua Kembali.',
+      sambutan: 'Opsional: kata sambutan panitia.', ketua_panitia: 'Opsional: nama ketua panitia.', narahubung: 'Opsional: kontak panitia, mis. Rina · 0812-3456-7890.',
+      dress_code: 'Opsional, mis. Batik / putih abu-abu.', foto_bersama: 'Foto angkatan / keluarga (opsional, kosong = ilustrasi).',
+      acara1_judul: 'Acara utama, mis. Reuni Akbar / Halal Bihalal.', acara2_judul: 'Acara kedua (opsional). Kosongkan acara2_mulai bila tidak ada.',
+      jamuan: 'Opsional: menu, pisahkan dengan |.', cerita: 'Opsional, satu baris per kenangan: tahun|judul|cerita.',
+      rekening: 'Opsional, tampil sebagai "Iuran / Donasi". Satu baris per rekening: BANK|nomor|atas nama.',
+    },
+    contoh: {
+      slug: 'reuni-smaga-2007', template: 'AD055', status: 'draft', aktif_sampai: '2027-12-31',
+      penyelenggara: 'Alumni SMA Negeri 3 Semarang', nama_singkat: 'Smaga', angkatan: 'Angkatan 2007', tema_acara: '20 Tahun Bersua Kembali',
+      ketua_panitia: 'Arief Kurniawan', narahubung: 'Rina · 0812-3456-7890', dress_code: 'Batik',
+      acara1_judul: 'Reuni Akbar', acara1_mulai: '2027-07-10 09:00', acara1_tempat: 'Aula SMA Negeri 3', acara1_alamat: 'Jl. Kenanga Raya No. 17, Semarang',
+      musik: 'rumah-baru', _no_pesanan: 'CONTOH-008', _catatan: 'Baris contoh — boleh dihapus',
     },
   },
 };

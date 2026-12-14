@@ -1,0 +1,70 @@
+{
+  "nama": "Almamater",
+  "tagline": "Undangan reuni akbar alumni kampus yang anggun & membanggakan: sketsa tinta gedung kampus bermenara jam, jaket almamater berlambang perisai, panji-panji kampus & Kartu Alumni untuk setiap tamu dalam nuansa merah marun, biru dongker & kuningan",
+  "demo": "demo-almamater",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Reuni Akbar Alumni",
+  "slugAwal": "reuni",
+  "menu": {
+    "Mempelai": "Alumni",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Iuran"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#f7f0e3",
+    "bg2": "#6b1d2a",
+    "kertas": "#fffdf8",
+    "aksen": "#b5863a",
+    "teks": "#3a2226",
+    "teksRedup": "rgba(58,34,38,.72)"
+  },
+  "font": {
+    "judul": "'Libre Caslon Display', Georgia, serif",
+    "label": "'Barlow Condensed', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Libre+Caslon+Display&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&family=Barlow+Condensed:wght@500;600;700&family=Kalam:wght@400;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Kartu Alumni"],
+      ["couple", "Jaket Almamater"],
+      ["events", "Homecoming Agenda"],
+      ["countdown", "Menara Jam"]
+    ],
+    "fitur": ["events", "cover", "story"]
+  },
+  "video": {
+    "sampul": 5800
+  },
+  "katalog": {
+    "judul": "Undangan Digital Reuni Akbar Alumni Kampus Almamater Homecoming Elegan Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Pulang ke almamater! Saat undangan dibuka, gedung kampus bertiang tergambar garis demi garis seperti sketsa arsitek, jarum menara jam berputar ke jam acara, panji-panji kampus berkibar, lalu tulisan \"Welcome Home\" dan nama ikatan alumni muncul sebelum undangan terbuka. Nuansa merah marun, biru dongker & kuningan, dan setiap tamu mendapat Kartu Alumni bertuliskan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di \"Kartu Alumni\"",
+      "Animasi sketsa gedung kampus & menara jam",
+      "Homecoming Agenda + Denah Lokasi (Maps)",
+      "Hitung mundur di muka menara jam",
+      "Kenangan kampus semester demi semester",
+      "Formulir Registrasi Alumni & buku tamu",
+      "Dress code, narahubung & tombol chat panitia",
+      "Iuran / dana abadi alumni (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Reuni Kampus", "RSVP", "Ucapan Tamu", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama ikatan alumni/angkatan, nama singkat, jadwal & alamat acara, dress code, narahubung & kenangan kuliah lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu kenangan kampus / mars almamater, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama angkatan, jadwal & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan reuni siap dibagikan ke grup alumni"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap alumni & dosen, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama angkatan / jurusan"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar registrasi alumni & pesan kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan reuni siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto angkatan boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi gedung kampus, jaket almamater & panji seperti pada gambar."
+  }
+}

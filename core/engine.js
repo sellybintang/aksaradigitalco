@@ -110,6 +110,8 @@
         degree: r.anak_gelar || '', major: r.anak_jurusan || '', school: r.anak_kampus || '', year: r.anak_angkatan || '' },
       cover: media(r.foto_sampul), couplephoto: media(r.foto_berdua), music: /^(-|tidak|tanpa)$/i.test(String(r.musik || '').trim()) ? '' : media(r.musik, 'audio'),
       noMusic: /^(-|tidak|tanpa)$/i.test(String(r.musik || '').trim()),   // "-" / "tidak" = tanpa musik
+      // Reuni / halal bihalal: dress code & narahubung panitia (kosong di topik lain)
+      dress: r.dress_code || '', contact: r.narahubung || '',
       photoCredit: r.kredit_foto || '',
       quote: r.kutipan || '', quoteSource: r.kutipan_sumber || '',
       showStats: String(r.tampilkan_jumlah_tamu || '').toLowerCase() === 'ya',

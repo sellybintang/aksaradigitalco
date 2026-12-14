@@ -1,0 +1,58 @@
+{
+  "slug": "demo-temu-kangen",
+  "template": "69-temu-kangen",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Alumni SMP Negeri 1 Yogyakarta",
+  "anak_panggilan": "Spensa 07",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Angkatan 2007",
+  "anak_keterangan": "Rewind ke Masa Putih Biru",
+  "anak_arti": "Dua puluh tahun lalu kita berpisah di depan gerbang sekolah sambil tukar tanda tangan di seragam. Sekarang saatnya kumpul lagi: ngobrol, tertawa, dan putar ulang cerita lama. Ajak juga kawan sekelas yang belum masuk grup, ya!",
+  "anak_foto": "",
+  "pria_nama": "Arif Nugroho",
+  "wanita_nama": "",
+  "narahubung": "Dewi · 0857-1111-2233",
+  "dress_code": "Kaos angkatan / putih biru",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Temu Kangen",
+  "akad_mulai": "2027-08-14 16:00",
+  "akad_selesai": "2027-08-14 21:00",
+  "akad_tempat": "Kafe Pojok Kenangan",
+  "akad_alamat": "Jl. Kaliurang Km 5,6 No. 21, Sleman, Yogyakarta",
+  "resepsi_judul": "Futsal & Nostalgia",
+  "resepsi_mulai": "2027-08-15 07:30",
+  "resepsi_selesai": "2027-08-15 10:30",
+  "resepsi_tempat": "Lapangan Futsal Gelora Mataram",
+  "resepsi_alamat": "Jl. Gejayan No. 45, Depok, Sleman, Yogyakarta",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "2004|Masa Orientasi|Hari pertama pakai putih biru, topi kebesaran, dan papan nama dari kardus. Belum kenal siapa-siapa, tapi langsung disuruh nyanyi di depan kelas.\n2005|Study Tour ke Bandung|Satu bus penuh lagu, bekal nasi bungkus, dan foto bareng pakai kamera saku yang filmnya cuma 36 jepretan.\n2007|Corat-coret Kelulusan|Seragam penuh tanda tangan, janji \"jangan lupa kirim SMS ya\", lalu kita berpencar ke SMA masing-masing.",
+  "jamuan": "Nasi Kucing & Sate Usus|Mie Ayam Kantin Bu Tini|Cilok & Cimol|Es Teh Manis|Jajanan Warung Depan Sekolah",
+  "galeri": "",
+  "rekening": "BRI|0123-01-045678-50-9|Dewi Kartikasari",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Bayu (kelas 9C)",
+      "kehadiran": "Hadir",
+      "ucapan": "Akhirnya kumpul lagi! Siap jadi kiper futsal kayak dulu, asal jangan disuruh lari keliling lapangan. Sampai ketemu, gengs!"
+    },
+    {
+      "nama": "Ratna & Suami",
+      "kehadiran": "Hadir",
+      "ucapan": "Kangen banget sama kalian semua! Aku bawa album foto study tour, siap-siap ketawa lihat gaya rambut kita dulu."
+    },
+    {
+      "nama": "Yoga (sekarang di Balikpapan)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Lagi usahain cuti biar bisa pulang. Kalau belum bisa, titip salam buat semua dan jangan lupa video call ya!"
+    }
+  ]
+}

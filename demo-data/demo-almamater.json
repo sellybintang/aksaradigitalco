@@ -1,0 +1,58 @@
+{
+  "slug": "demo-almamater",
+  "template": "71-almamater",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Ikatan Alumni Teknik Sipil Universitas Cendekia Nusantara",
+  "anak_panggilan": "Sipil UCN",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Angkatan 2002",
+  "anak_keterangan": "25 Tahun Membangun Negeri",
+  "anak_arti": "Dua puluh lima tahun lalu kita melangkah keluar dari gerbang kampus dengan gambar kerja di tangan dan mimpi membangun negeri. Kini jembatan, gedung, dan jalan yang kita kerjakan telah tersebar di seluruh penjuru. Mari pulang sejenak ke almamater, menyapa dosen, bertukar kabar, dan merayakan perjalanan bersama.",
+  "anak_foto": "",
+  "pria_nama": "Ir. Bambang Setiadi, M.T.",
+  "wanita_nama": "",
+  "narahubung": "Hendra · 0811-2020-2002",
+  "dress_code": "Jaket almamater / batik",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Reuni Akbar 25 Tahun",
+  "akad_mulai": "2027-10-16 09:00",
+  "akad_selesai": "2027-10-16 14:00",
+  "akad_tempat": "Auditorium Graha Cendekia, Kampus UCN",
+  "akad_alamat": "Jl. Cendekia Raya No. 1, Tembalang, Semarang",
+  "resepsi_judul": "Gala Dinner Alumni",
+  "resepsi_mulai": "2027-10-16 18:30",
+  "resepsi_selesai": "2027-10-16 21:30",
+  "resepsi_tempat": "Ballroom Hotel Candi Panorama",
+  "resepsi_alamat": "Jl. Sisingamangaraja No. 18, Candisari, Semarang",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "1998|Ospek & Mabim|Kepala plontos, papan nama dari karton, dan teriakan senior di lapangan teknik. Di situlah kita pertama kali saling kenal sebagai satu angkatan.\n2000|KKN di Lereng Merbabu|Dua bulan membangun jembatan bambu dan saluran air bersama warga desa. Proyek pertama kita yang benar-benar berdiri.\n2002|Wisuda & Toga Pertama|Gedung auditorium penuh haru. Kita lempar toga, berfoto di tangga rektorat, lalu berpencar membangun negeri.",
+  "jamuan": "Soto Semarang|Nasi Liwet Kampung|Sate Ayam & Lontong|Lumpia Rebung|Wedang Jahe & Kopi Tubruk",
+  "galeri": "",
+  "rekening": "Bank Mandiri|135-00-2020-2002-7|Panitia Reuni Sipil UCN",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Dewi Anggraini (Lab Struktur)",
+      "kehadiran": "Hadir",
+      "ucapan": "Nggak terasa sudah 25 tahun! Sudah pesan tiket dari Balikpapan. Siap-siap foto lagi di tangga rektorat seperti waktu wisuda dulu."
+    },
+    {
+      "nama": "Rudi Hartono & Keluarga",
+      "kehadiran": "Hadir",
+      "ucapan": "Terima kasih panitia sudah menyatukan kita lagi. Saya bawa album foto KKN, semoga warga desa juga masih ingat jembatan bambu kita."
+    },
+    {
+      "nama": "Agus Prasetyo (Geoteknik)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Lagi ada proyek di Sulawesi, sedang diusahakan pulang. Kalau belum bisa, titip salam hormat untuk para dosen dan semua kawan seangkatan!"
+    }
+  ]
+}

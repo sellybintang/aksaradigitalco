@@ -67,6 +67,12 @@ window.UNDANGAN_CONFIG = {
     AD052: '64-wisuda-cilik',        // Wisuda, TK/SD (wisuda cilik), krayon, pensil warna & bintang prestasi
     AD053: '65-langkah-baru',        // Wisuda, minimalis editorial, garis start-finish & jalan setapak menuju masa depan
     AD054: '66-wisuda-santri',       // Wisuda, islami (wisuda tahfidz / pesantren), hijau & emas, mushaf & lentera
+    AD055: '67-kenangan-sekolah',    // Reuni, sekolah retro, papan tulis kapur, seragam & buku tahunan
+    AD056: '68-ketupat-syawal',      // Halal Bihalal, Lebaran ceria, ketupat, janur & anyaman, krem-hijau pandan
+    AD057: '69-temu-kangen',         // Reuni, nostalgia 2000-an, kaset pita, stiker & pesan singkat jadul
+    AD058: '70-syawal-modern',       // Halal Bihalal kantor / komunitas, modern minimal, teal & koral, garis geometris
+    AD059: '71-almamater',           // Reuni kampus / homecoming, jaket almamater, sketsa gedung kampus
+    AD060: '72-pohon-keluarga',      // Reuni keluarga besar, pohon beringin & silsilah keluarga, botani hangat
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -76,6 +82,18 @@ window.UNDANGAN_CONFIG = {
     // basis = tema yang teks katalog & warnanya dipakai untuk gambar Nama Tamu / Fitur / Cara Order / Fasilitas
     bundel: {
       // Lamaran / Tunangan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel lamaran
+      // Reuni / Halal Bihalal (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel reuni
+      reuni: {
+        nama: 'Reuni & Halal Bihalal',
+        themes: ['67-kenangan-sekolah', '68-ketupat-syawal', '69-temu-kangen', '70-syawal-modern', '71-almamater', '72-pohon-keluarga'],
+        basis: '67-kenangan-sekolah',
+        tamu: ['69-temu-kangen', '71-almamater'],
+        fitur: [['70-syawal-modern', 'events'], ['68-ketupat-syawal', 'cover'], ['72-pohon-keluarga', 'countdown']],
+        order: '71-almamater',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'reuni-smaga-2007',
+        daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Nama angkatan / keluarga / kantor', 'Hitung mundur menuju hari H', 'Rundown acara + Google Maps', 'Dress code & kontak panitia (WA)', 'RSVP & ucapan dari tamu', 'Iuran / donasi digital (opsional)'],
+      },
       // Wisuda / Syukuran Kelulusan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel wisuda
       wisuda: {
         nama: 'Wisuda',

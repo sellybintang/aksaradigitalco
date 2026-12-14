@@ -11,6 +11,7 @@ Data klien dipisah **per topik**, satu tab per topik, dengan nama kolom yang ses
 | **Ulang Tahun** | Ulang Tahun Anak | AD037–AD042 |
 | **Lamaran** | Lamaran / Tunangan | AD043–AD048 |
 | **Wisuda** | Wisuda / Syukuran Kelulusan | AD049–AD054 |
+| **Reuni** | Reuni / Halal Bihalal | AD055–AD060 |
 
 Slug (alamat link) harus unik di semua tab. Website tidak perlu tahu tab mana: Apps Script mencari slug di semua tab
 dan menerjemahkan kolomnya (`TOPIK[..].peta` di `apps-script/Code.gs`). Topik baru = tambah satu entri `TOPIK` + temanya di `TEMA`.
@@ -194,6 +195,23 @@ Jalankan `pasangPilihan()` sekali dari editor Apps Script (juga otomatis di `sia
 | `zona_waktu`, `kutipan`, `jamuan`, `cerita`, `galeri`, `foto_keluarga` | opsional | |
 | `musik` | musik bawaan (sementara) atau link sendiri | |
 | `rekening`, `alamat_kado` | opsional: tampil sebagai "Kado Wisuda" | |
+
+## Tab "Reuni" — Reuni / Halal Bihalal (AD055–AD060)
+
+| Kolom | Isi | Contoh |
+|---|---|---|
+| `slug`, `template`, `status`, `aktif_sampai` | sama seperti pernikahan | `reuni-smaga-2007`, `AD055 · Kenangan Sekolah` |
+| `penyelenggara`, `nama_singkat` | nama sekolah / angkatan / keluarga besar / kantor | `Alumni SMA Negeri 3 Semarang`, `Smaga` |
+| `angkatan` | angkatan / tahun, mis. lulusan 2007 atau 1448 H | `Angkatan 2007` |
+| `tema_acara` | tagline acara (opsional) | `20 Tahun Bersua Kembali` |
+| `sambutan` | opsional: kata sambutan panitia | |
+| `ketua_panitia`, `narahubung` | opsional: ketua & kontak panitia | `Rina · 0812-3456-7890` |
+| `dress_code` | opsional | `Batik / putih abu-abu` |
+| `foto_bersama` | opsional: foto angkatan / keluarga (kosong → ilustrasi) | |
+| `acara1_*`, `acara2_*` | acara utama & kedua (opsional) | `Reuni Akbar` |
+| `zona_waktu`, `kutipan`, `jamuan`, `cerita`, `galeri` | opsional (cerita = kenangan: tahun\|judul\|cerita) | |
+| `musik` | musik bawaan (sementara) atau link sendiri | |
+| `rekening` | opsional: tampil sebagai "Iuran / Donasi" | |
 
 ## Memindahkan baris lama
 
