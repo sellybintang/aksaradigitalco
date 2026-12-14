@@ -67,6 +67,12 @@ window.UNDANGAN_CONFIG = {
     AD052: '64-wisuda-cilik',        // Wisuda, TK/SD (wisuda cilik), krayon, pensil warna & bintang prestasi
     AD053: '65-langkah-baru',        // Wisuda, minimalis editorial, garis start-finish & jalan setapak menuju masa depan
     AD054: '66-wisuda-santri',       // Wisuda, islami (wisuda tahfidz / pesantren), hijau & emas, mushaf & lentera
+    AD055: '67-kenangan-sekolah',    // Reuni, sekolah retro, papan tulis kapur, seragam & buku tahunan
+    AD056: '68-ketupat-syawal',      // Halal Bihalal, Lebaran ceria, ketupat, janur & anyaman, krem-hijau pandan
+    AD057: '69-temu-kangen',         // Reuni, nostalgia 2000-an, kaset pita, stiker & pesan singkat jadul
+    AD058: '70-syawal-modern',       // Halal Bihalal kantor / komunitas, modern minimal, teal & koral, garis geometris
+    AD059: '71-almamater',           // Reuni kampus / homecoming, jaket almamater, sketsa gedung kampus
+    AD060: '72-pohon-keluarga',      // Reuni keluarga besar, pohon beringin & silsilah keluarga, botani hangat
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -76,6 +82,18 @@ window.UNDANGAN_CONFIG = {
     // basis = tema yang teks katalog & warnanya dipakai untuk gambar Nama Tamu / Fitur / Cara Order / Fasilitas
     bundel: {
       // Lamaran / Tunangan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel lamaran
+      // Reuni / Halal Bihalal (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel reuni
+      reuni: {
+        nama: 'Reuni & Halal Bihalal',
+        themes: ['67-kenangan-sekolah', '68-ketupat-syawal', '69-temu-kangen', '70-syawal-modern', '71-almamater', '72-pohon-keluarga'],
+        basis: '67-kenangan-sekolah',
+        tamu: ['69-temu-kangen', '71-almamater'],
+        fitur: [['70-syawal-modern', 'events'], ['68-ketupat-syawal', 'cover'], ['72-pohon-keluarga', 'countdown']],
+        order: '71-almamater',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        slug: 'reuni-smaga-2007',
+        daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Nama angkatan / keluarga / kantor', 'Hitung mundur menuju hari H', 'Rundown acara + Google Maps', 'Dress code & kontak panitia (WA)', 'RSVP & ucapan dari tamu', 'Iuran / donasi digital (opsional)'],
+      },
       // Wisuda / Syukuran Kelulusan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel wisuda
       wisuda: {
         nama: 'Wisuda',
@@ -84,7 +102,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['63-lempar-toga', '66-wisuda-santri'],
         fitur: [['62-ijazah-klasik', 'events'], ['64-wisuda-cilik', 'cover'], ['65-langkah-baru', 'couple']],
         order: '62-ijazah-klasik',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'wisuda-nadia',
         daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Nama, gelar, jurusan & kampus', 'Hitung mundur menuju hari syukuran', 'Acara syukuran + Google Maps', 'RSVP & ucapan selamat dari tamu', 'Kado wisuda / amplop digital (opsional)', 'Tetap cantik walau tanpa foto'],
       },
@@ -95,7 +113,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['57-taman-mawar', '60-siger-sunda'],
         fitur: [['58-khitbah', 'events'], ['59-save-the-date', 'cover'], ['56-seserahan', 'couple']],
         order: '58-khitbah',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'lamaran-bima-salsa',
         daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Profil kedua calon & orang tua', 'Hitung mundur menuju hari lamaran', 'Acara lamaran & ramah tamah + Maps', 'RSVP & ucapan doa restu dari tamu', 'Tanda kasih / amplop digital (opsional)', 'Tetap cantik walau tanpa foto'],
       },
@@ -107,7 +125,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['50-kastil-peri', '52-kereta-pesta'],
         fitur: [['53-dunia-laut', 'events'], ['54-es-krim-manis', 'cover'], ['49-pesta-dino', 'couple']],
         order: '49-pesta-dino',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'ultah-kayla',
       },
       // Khitanan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel khitan
@@ -118,7 +136,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['44-kubah-biru', '48-kirab-kencana'],
         fitur: [['47-astronot-cilik', 'events'], ['45-sisingaan', 'cover'], ['46-petualang-cilik', 'couple']],
         order: '43-jagoan-cilik',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'khitan-alif',
       },
       // Aqiqah & Kelahiran (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel aqiqah
@@ -129,7 +147,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['40-mihrab-emas', '39-domba-kecil'],
         fitur: [['41-balon-udara', 'events'], ['42-buku-dongeng', 'cover'], ['38-taman-mungil', 'couple']],
         order: '37-bulan-bintang',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'arsyila',
       },
       syukuran: {
@@ -139,7 +157,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['29-griya-anyar', '28-kunci-rumah'],      // ponsel di gambar Nama Tamu (belakang, depan)
         fitur: [['27-cahaya-rumah', 'events'], ['30-cetak-biru', 'cover'], ['26-rumah-hangat', 'couple']],
         order: '30-cetak-biru',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'syukuran-keluarga',                        // contoh link di gambar Nama Tamu
       },
       // koleksi tema pernikahan baru (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel pernikahan
@@ -150,7 +168,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['36-minimalis-monokrom', '34-batik-modern'],
         fitur: [['31-kebun-teh', 'events'], ['35-polaroid-scrapbook', 'cover'], ['32-pesisir-senja', 'couple']],
         order: '33-surat-kerajaan',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'raka-nadia',
       },
       // produk gabungan "Modern & Kreatif" (AD001–AD005, AD007): node tools/render-mockups.js bundel modern
@@ -161,7 +179,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['15-cafe-menu', '01-boarding-pass'],
         fitur: [['08-cinema-premiere', 'events'], ['09-celestial', 'cover'], ['03-analog-story', 'couple']],
         order: '01-boarding-pass',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'raka-nadia',
       },
       // produk gabungan "Elegan, Adat & Islami" (AD006, AD008–AD012): node tools/render-mockups.js bundel adat
@@ -172,7 +190,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['18-arabesque', '19-nusantara'],
         fitur: [['21-prambanan', 'events'], ['24-danau-kembang-api', 'cover'], ['23-lembah-wisteria', 'couple']],
         order: '21-prambanan',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'raka-nadia',
       },
     },

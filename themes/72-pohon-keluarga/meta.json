@@ -1,0 +1,70 @@
+{
+  "nama": "Pohon Keluarga",
+  "tagline": "Undangan kumpul keluarga besar / trah yang hangat: pohon beringin keluarga cat air dengan label nama bergantung di dahan, daun dipres, tali rami, label kraft & sudut album foto keluarga",
+  "demo": "demo-pohon-keluarga",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Kumpul Keluarga Besar",
+  "slugAwal": "reuni",
+  "menu": {
+    "Mempelai": "Keluarga",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kas"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#2f4a32",
+    "bg2": "#b65a3a",
+    "kertas": "#f4ead5",
+    "aksen": "#d39b3a",
+    "teks": "#f4ead5",
+    "teksRedup": "rgba(244,234,213,.78)"
+  },
+  "font": {
+    "judul": "'DM Serif Display', Georgia, serif",
+    "label": "'Work Sans', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Kalam:wght@400;700&family=Work+Sans:wght@400;500;600;700;800&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Pohon Keluarga"],
+      ["couple", "Keluarga Besar"],
+      ["events", "Label Acara"],
+      ["story", "Jejak Keluarga"]
+    ],
+    "fitur": ["events", "cover", "countdown"]
+  },
+  "video": {
+    "sampul": 5600
+  },
+  "katalog": {
+    "judul": "Undangan Digital Kumpul Keluarga Besar Reuni Trah Halal Bihalal Keluarga Pohon Silsilah Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Satu akar, seribu cabang. Saat undangan dibuka, sebutir biji jatuh ke tanah, tunas tumbuh menjadi batang, akar menjalar, dahan beringin menyebar memenuhi layar, daun-daun bermunculan dan label nama keluarga berayun di dahan, lalu nama keluarga besar muncul. Nuansa cat air botani yang hangat, label kraft bertali rami, sudut album foto jadul, dan setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di label kraft \"Kepada Yth.\"",
+      "Animasi biji tumbuh menjadi pohon keluarga",
+      "Acara pada label kraft bertali + Denah Lokasi (Maps)",
+      "Hitung mundur di irisan cincin tahun batang pohon",
+      "Silsilah / jejak keluarga sepanjang akar",
+      "Daftar hadir keluarga + jumlah anggota yang datang",
+      "Dress code, narahubung & tombol chat WhatsApp",
+      "Kas keluarga / iuran sukarela (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Keluarga Besar", "RSVP", "Ucapan Keluarga", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama keluarga besar / trah, generasi, jadwal & alamat acara, dress code, narahubung & jejak keluarga lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu kenangan keluarga, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama trah, jadwal & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke grup keluarga"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, pakde, bude, om, tante & sepupu"],
+      ["Link Custom", "Alamat undangan memakai nama keluarga besar"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Daftar Hadir", "Daftar keluarga yang hadir, jumlah anggota & ucapan kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan kumpul keluarga siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto keluarga boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi pohon keluarga cat air seperti pada gambar."
+  }
+}

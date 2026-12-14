@@ -1,0 +1,74 @@
+{
+  "nama": "Syawal Modern",
+  "tagline": "Undangan halal bihalal kantor & komunitas yang modern minimal: garis tipis bintang delapan, gerbang lengkung & bulan sabit, rundown acara rapi dan salam \"Selamat Idulfitri\" dalam nuansa teal tua, koral peach & pasir",
+  "demo": "demo-syawal-modern",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Halal Bihalal",
+  "slugAwal": "halalbihalal",
+  "menu": {
+    "Mempelai": "Tentang",
+    "Hadiah": "Santunan"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fffdf9",
+    "bg2": "#0f4c5c",
+    "kertas": "#f4eee4",
+    "aksen": "#ec7f61",
+    "teks": "#17343c",
+    "teksRedup": "rgba(23,52,60,.68)"
+  },
+  "font": {
+    "judul": "'Plus Jakarta Sans', system-ui, sans-serif",
+    "label": "'Plus Jakarta Sans', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@0;1&family=Amiri:wght@400;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Pembuka"],
+      ["events", "Rundown Acara"],
+      ["countdown", "Hitung Mundur"],
+      ["rsvp", "RSVP & Ucapan"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 5200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Halal Bihalal Kantor Perusahaan Instansi Komunitas Idulfitri Modern Minimalis Website Nama Tamu RSVP Rundown Musik Maps",
+    "pembuka": "Halal bihalal yang rapi & berkelas! Saat undangan dibuka, garis tipis menggambar bintang delapan, bintangnya berputar lalu berubah bentuk menjadi gerbang lengkung, pintunya terbuka memancarkan cahaya, kemudian \"Selamat Idulfitri\" dan nama instansi Anda muncul. Nuansa teal tua, koral peach & pasir yang modern minimal, cocok untuk halal bihalal kantor, perusahaan, instansi maupun komunitas, dan setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Animasi bintang delapan menjadi gerbang bercahaya",
+      "Salam Idulfitri & sambutan panitia",
+      "Rundown acara rapi + Denah Lokasi (Maps)",
+      "Hitung mundur menuju hari silaturahmi",
+      "Dress code & narahubung (tombol WhatsApp)",
+      "Menu hidangan & perjalanan instansi",
+      "RSVP, ucapan tamu & donasi / santunan (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Rundown Acara", "RSVP", "Ucapan Tamu", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama instansi / komunitas, tahun Hijriah, ketua panitia, rundown & alamat acara, dress code, narahubung, menu hidangan & rekening santunan (bila ada) lewat chat.",
+    "keunggulan": [
+      ["jam", "Aktif 1 Tahun"],
+      ["revisi", "Bebas Revisi"],
+      ["tamu", "Nama Tamu Otomatis"],
+      ["kilat", "Proses Cepat"]
+    ],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu Lebaran pilihan panitia, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, rundown & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan halal bihalal siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk seluruh karyawan, mitra & tamu undangan, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama instansi / komunitas"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & ucapan dari tamu kami kirimkan untuk panitia"],
+      ["Template Pesan WA", "Teks undangan halal bihalal siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto bersama boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi garis bintang delapan, gerbang lengkung & bulan sabit seperti pada gambar."
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "nama": "Ketupat Syawal",
+  "tagline": "Undangan halal bihalal Lebaran yang cerah & hangat: untaian ketupat anyaman berayun, kipas daun janur, pita anyaman bambu & salam \"Mohon Maaf Lahir & Batin\" dalam nuansa krem, hijau pandan & kuning janur",
+  "demo": "demo-ketupat-syawal",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "acara": "Halal Bihalal",
+  "slugAwal": "halalbihalal",
+  "menu": {
+    "Mempelai": "Keluarga",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Donasi"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fffaf0",
+    "bg2": "#f2c94c",
+    "kertas": "#fbf4e2",
+    "aksen": "#5f9e3f",
+    "teks": "#4a3320",
+    "teksRedup": "rgba(74,51,32,.72)"
+  },
+  "font": {
+    "judul": "'Fraunces', Georgia, serif",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,500;0,600;0,700;0,800;1,500;1,600&family=Nunito:wght@400;600;700;800;900&family=Amiri:wght@400;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Pembuka"],
+      ["couple", "Keluarga"],
+      ["events", "Acara"],
+      ["rsvp", "RSVP & Ucapan"]
+    ],
+    "fitur": ["events", "cover", "couple"]
+  },
+  "video": {
+    "sampul": 5000
+  },
+  "katalog": {
+    "judul": "Undangan Digital Halal Bihalal Lebaran Idulfitri Syawalan Keluarga Kantor Ketupat Janur Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Lebaran yang cerah & hangat! Saat undangan dibuka, sebuah ketupat besar terurai anyamannya belah demi belah, daun janur mengembang seperti kipas, ketupat-ketupat kecil berayun turun dari atas, lalu salam \"Mohon Maaf Lahir & Batin\" muncul. Nuansa krem, hijau pandan & kuning janur dengan pita anyaman bambu, cocok untuk halal bihalal keluarga besar, kantor maupun komunitas, dan setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di setiap link",
+      "Animasi ketupat terurai & kipas janur",
+      "Salam Lebaran & sambutan panitia",
+      "Hitung mundur menuju hari silaturahmi",
+      "Dress code & narahubung (tombol WhatsApp)",
+      "Kartu acara + Denah Lokasi (Maps)",
+      "Menu hidangan Lebaran & kisah keluarga",
+      "RSVP, ucapan tamu & donasi (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Salam Lebaran", "RSVP", "Ucapan Tamu", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama keluarga besar / instansi, tahun Hijriah, ketua panitia, jadwal & alamat acara, dress code, narahubung & menu hidangan lewat chat.",
+    "keunggulan": [
+      ["jam", "Aktif 1 Tahun"],
+      ["revisi", "Bebas Revisi"],
+      ["tamu", "Nama Tamu Otomatis"],
+      ["kilat", "Proses Cepat"]
+    ],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu Lebaran pilihan keluarga, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, jadwal & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan halal bihalal siap dibagikan"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk seluruh keluarga, rekan kantor & kerabat, berapa pun jumlahnya"],
+      ["Link Custom", "Alamat undangan memakai nama keluarga / instansi"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap RSVP & Ucapan", "Daftar kehadiran & ucapan Lebaran dari tamu kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan halal bihalal siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto keluarga boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi ketupat, janur & bulan sabit seperti pada gambar."
+  }
+}

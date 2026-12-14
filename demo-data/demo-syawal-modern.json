@@ -1,0 +1,57 @@
+{
+  "slug": "demo-syawal-modern",
+  "template": "70-syawal-modern",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "PT Arunika Teknologi Nusantara",
+  "anak_panggilan": "Arunika",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_angkatan": "1448 H",
+  "anak_keterangan": "Kembali Fitri, Melangkah Bersama",
+  "anak_arti": "Alhamdulillah, Ramadan telah kita lalui bersama. Setahun penuh kita bekerja berdampingan, tentu ada tutur kata dan sikap yang kurang berkenan. Melalui halal bihalal ini, mari kita saling memaafkan, mempererat kebersamaan seluruh keluarga besar Arunika, dan berbagi kebahagiaan dengan adik-adik yatim di sekitar kita.",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_foto": "",
+  "pria_nama": "Rizky Pratama Hadi",
+  "wanita_nama": "",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Halal Bihalal & Silaturahmi",
+  "akad_mulai": "2027-03-27 10:00",
+  "akad_selesai": "2027-03-27 13:00",
+  "akad_tempat": "Grand Ballroom, Hotel Sagara Kencana Jakarta",
+  "akad_alamat": "Jl. Prof. Dr. Satrio Kav. 18, Karet Kuningan, Setiabudi, Jakarta Selatan",
+  "resepsi_judul": "Santunan Anak Yatim",
+  "resepsi_mulai": "2027-03-27 13:00",
+  "resepsi_selesai": "2027-03-27 14:00",
+  "resepsi_tempat": "Grand Ballroom, Hotel Sagara Kencana Jakarta",
+  "resepsi_alamat": "Jl. Prof. Dr. Satrio Kav. 18, Karet Kuningan, Setiabudi, Jakarta Selatan",
+  "dress_code": "Busana muslim / batik",
+  "narahubung": "Tim HR · 0821-5555-0101",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "2014|Berawal dari Ruang Kecil|Lima orang perintis memulai Arunika di sebuah ruko di Tebet dengan satu produk aplikasi kasir untuk UMKM.\n2020|Tumbuh di Masa Sulit|Di tengah pandemi, tim bertahan bekerja dari rumah dan meluncurkan layanan cloud yang kini dipakai ribuan usaha di seluruh Indonesia.\n2027|Satu Keluarga Besar|Kini lebih dari 300 karyawan di Jakarta, Bandung dan Surabaya berkumpul kembali untuk bersilaturahmi di hari yang fitri.",
+  "jamuan": "Ketupat Opor Ayam|Rendang Daging|Sambal Goreng Kentang Ati|Gulai Nangka|Aneka Kue Lebaran|Es Buah Segar",
+  "rekening": "BSI|7123-4567-89|Panitia Santunan Arunika",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Dewi Anggraini · Divisi Produk",
+      "kehadiran": "Hadir",
+      "ucapan": "Taqabbalallahu minna wa minkum. Mohon maaf lahir dan batin untuk seluruh rekan Arunika, terutama kalau ada salah kata saat rapat sprint. Sampai jumpa di ballroom!"
+    },
+    {
+      "nama": "Bagus Wicaksono · Tim Engineering Bandung",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat Idulfitri 1448 H! Tim Bandung siap berangkat bareng. Semoga kebersamaan kita makin solid dan berkah di tahun ini."
+    },
+    {
+      "nama": "Sari Rahmawati · Finance",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Minal 'aidin wal faizin, mohon maaf lahir batin. Semoga santunannya membawa senyum untuk adik-adik, insyaallah saya usahakan hadir."
+    }
+  ]
+}

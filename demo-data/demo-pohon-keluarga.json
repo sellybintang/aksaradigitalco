@@ -1,0 +1,58 @@
+{
+  "slug": "demo-pohon-keluarga",
+  "template": "72-pohon-keluarga",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Keluarga Besar Mbah Karto Wiryo",
+  "anak_panggilan": "Trah Karto",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Generasi ke-4",
+  "anak_keterangan": "Satu Akar, Seribu Cabang",
+  "anak_arti": "Sudah lama rumah Mbah tidak seramai dulu. Anak, cucu, dan cicit kini tersebar di banyak kota, tapi akarnya tetap satu. Mari pulang sejenak: saling mengenal sepupu yang baru lahir, mendengar cerita para sesepuh, dan berfoto bersama di halaman rumah Mbah. Ajak serta seluruh anggota keluarga, ya.",
+  "anak_foto": "",
+  "pria_nama": "Pakde Hartono",
+  "wanita_nama": "",
+  "narahubung": "Tante Ani · 0812-7777-1919",
+  "dress_code": "Atasan warna hijau / batik",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Kumpul Keluarga Besar",
+  "akad_mulai": "2027-12-26 09:00",
+  "akad_selesai": "2027-12-26 15:00",
+  "akad_tempat": "Pendopo Rumah Mbah Karto",
+  "akad_alamat": "Dusun Ngadirejo RT 02/RW 05, Kec. Tegalrejo, Kab. Magelang, Jawa Tengah",
+  "resepsi_judul": "Foto Bersama & Doa",
+  "resepsi_mulai": "2027-12-26 15:00",
+  "resepsi_selesai": "2027-12-26 16:00",
+  "resepsi_tempat": "Halaman Rumah Mbah Karto",
+  "resepsi_alamat": "Dusun Ngadirejo RT 02/RW 05, Kec. Tegalrejo, Kab. Magelang, Jawa Tengah",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "1950|Mbah Karto & Mbah Siti Menikah|Di rumah joglo kecil di kaki bukit, dua hati mulai menanam benih keluarga dengan sawah sepetak dan doa yang tak pernah putus.\n1985|Cucu Pertama Lahir|Tangis bayi pertama di generasi ketiga membuat seisi rumah berkumpul. Sejak itu halaman Mbah tak pernah sepi setiap hari raya dan liburan.\n2027|Generasi ke-4 Berkumpul|Kini lebih dari seratus anak, cucu, dan cicit tersebar di berbagai kota. Saatnya pulang dan mencatat silsilah bersama.",
+  "jamuan": "Nasi Liwet & Ingkung Ayam|Sayur Lodeh Buatan Bude|Gudeg Manggar|Tempe Bacem & Peyek Kacang|Wedang Jahe & Teh Poci",
+  "galeri": "",
+  "rekening": "BRI|0029-01-112233-50-7|Ani Wulandari",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Keluarga Budi (Jakarta)",
+      "kehadiran": "Hadir",
+      "ucapan": "Sudah tidak sabar pulang ke rumah Mbah! Anak-anak sudah kami ceritakan tentang pohon jambu di halaman. Sampai jumpa semua, sehat-sehat ya."
+    },
+    {
+      "nama": "Bude Sri & Cucu",
+      "kehadiran": "Hadir",
+      "ucapan": "Senang sekali bisa kumpul lagi. Bude bawa album foto lama, nanti kita cari siapa yang dulu paling sering nangis waktu kecil."
+    },
+    {
+      "nama": "Mas Dimas (Balikpapan)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Sedang mengurus cuti supaya bisa pulang. Kalau belum bisa, titip salam dan peluk untuk Mbah dan semua keluarga."
+    }
+  ]
+}

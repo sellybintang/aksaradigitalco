@@ -72,6 +72,7 @@
     maps: '<path d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3"/>',
     tamu: '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.5-5.5 6.5-5.5s5.7 2 6.5 5.5"/>',
     musik: '<path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/>',
+    demo: '<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><path d="M10.5 9.5v5l4-2.5z"/>',
   };
   const ikonU = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${IKON_U[k] || IKON_U.bintang}</svg>`;
 
@@ -87,7 +88,9 @@
     return {
     utama: () => {
       const cols = [0, 1, 2, 3].map((c) => `<div class="col" style="--y:${[-150, 40, -70, 120][c]}px">${screen(meta, meta.layar.kolase[c * 2], .46)}${screen(meta, meta.layar.kolase[c * 2 + 1], .46)}</div>`).join('');
-      const UNG = K.keunggulan || KAT.keunggulan || [['jam', 'Aktif ' + KAT.aktif], ['revisi', KAT.revisi], ['kilat', 'Proses Cepat']];
+      const UNG0 = K.keunggulan || KAT.keunggulan || [['jam', 'Aktif ' + KAT.aktif], ['revisi', KAT.revisi], ['kilat', 'Proses Cepat']];
+      // chip "Cek Demo Gratis" selalu ada di foto utama per tema (disisipkan sebelum "Proses Cepat" / di akhir)
+      const UNG = UNG0.some(([k]) => k === 'demo') ? UNG0 : ((i) => (i < 0 ? [...UNG0, ['demo', 'Cek Demo Gratis']] : [...UNG0.slice(0, i), ['demo', 'Cek Demo Gratis'], ...UNG0.slice(i)]))(UNG0.findIndex(([k]) => k === 'kilat'));
       const LBL = K.label || KAT.label || PILL;
       const panjang = meta.nama.length > 11;
       return `

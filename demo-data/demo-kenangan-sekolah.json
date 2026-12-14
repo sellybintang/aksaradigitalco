@@ -1,0 +1,58 @@
+{
+  "slug": "demo-kenangan-sekolah",
+  "template": "67-kenangan-sekolah",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Alumni SMA Negeri 3 Semarang",
+  "anak_panggilan": "Smaga",
+  "anak_angkatan": "Angkatan 2007",
+  "anak_keterangan": "20 Tahun Bersua Kembali",
+  "anak_arti": "Dua puluh tahun lalu kita berpisah di gerbang sekolah dengan seragam penuh coretan. Kini saatnya pulang sebentar: menyapa guru-guru, duduk lagi di aula, dan tertawa bersama tentang cerita-cerita yang tak pernah basi. Datang ya, kawan-kawan. Kelas kita belum lengkap tanpa kalian.",
+  "anak_foto": "",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "pria_nama": "Arief Kurniawan",
+  "wanita_nama": "",
+  "narahubung": "Rina · 0812-3456-7890",
+  "dress_code": "Batik / atasan putih",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Reuni Akbar",
+  "akad_mulai": "2027-07-10 09:00",
+  "akad_selesai": "2027-07-10 14:00",
+  "akad_tempat": "Aula SMA Negeri 3 Semarang",
+  "akad_alamat": "Jl. Kenanga Raya No. 17, Semarang Tengah, Semarang",
+  "resepsi_judul": "Malam Keakraban",
+  "resepsi_mulai": "2027-07-10 18:30",
+  "resepsi_selesai": "2027-07-10 22:00",
+  "resepsi_tempat": "Rumah Makan Joglo Kenangan",
+  "resepsi_alamat": "Jl. Gajahmada No. 88, Kembangsari, Semarang Tengah, Semarang",
+  "kutipan": "",
+  "kutipan_sumber": "",
+  "cerita": "2004|Masa Orientasi Siswa|Datang pagi-pagi dengan tas karung, topi kerucut dan papan nama kardus. Hari pertama yang canggung, tapi dari situ kita mulai saling kenal.\n2006|Study Tour Jogja–Bali|Tiga bus, satu lagu yang dinyanyikan berulang-ulang, dan foto bersama di pantai yang sampai sekarang masih jadi foto profil grup alumni.\n2007|Hari Kelulusan|Pengumuman lulus, seragam putih abu-abu penuh tanda tangan, dan janji untuk selalu bertemu lagi. Janji itu kita tepati sekarang!",
+  "galeri": "",
+  "jamuan": "Nasi Liwet & Lauk Pauk|Soto Semarang|Lumpia Goreng|Tahu Gimbal|Es Dawet|Kopi & Teh Hangat",
+  "rekening": "BRI|0123-01-045678-50-9|Panitia Reuni Smaga 2007\nMandiri|1360012345678|Rina Kartikasari",
+  "alamat_kado": "",
+  "musik": "/assets/music/rumah-baru.mp3",
+  "_ucapan": [
+    {
+      "nama": "Dimas (XII IPA 2)",
+      "kehadiran": "Hadir",
+      "ucapan": "Akhirnya reuni juga! Sudah kangen berat sama kalian dan kantin Bu Tini. Siap datang pakai batik, jangan lupa bawa foto-foto lama ya!"
+    },
+    {
+      "nama": "Sekar Ayuningtyas",
+      "kehadiran": "Hadir",
+      "ucapan": "Dua puluh tahun rasanya baru kemarin. Terima kasih panitia sudah menyatukan kita lagi. Sampai jumpa di aula, teman-teman sebangku!"
+    },
+    {
+      "nama": "Bayu (XII IPS 1)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Masih atur jadwal dari Balikpapan, semoga bisa pulang. Kalau belum sempat, titip salam untuk Pak Harjo dan semua kawan seangkatan!"
+    }
+  ]
+}
