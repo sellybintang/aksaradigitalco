@@ -180,3 +180,5 @@
   .kat-pick{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
   .kat-pick button{font-size:12px;padding:5px 11px;border-radius:999px;border:1px dashed rgba(var(--accRGB),.8);background:#fff;color:var(--pri);cursor:pointer}
   .kat-pick button:hover{background:var(--accLight)}
+  .field label.check{justify-content:flex-start;align-items:center;font-weight:500;margin:12px 0 4px}
+  .field label.check input{width:auto;flex:none;margin:0;padding:0}
