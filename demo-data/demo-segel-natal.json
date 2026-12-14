@@ -1,0 +1,61 @@
+{
+  "slug": "demo-segel-natal",
+  "template": "79-segel-natal",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Keluarga Besar Halim",
+  "anak_panggilan": "Keluarga Halim",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Natal 2027",
+  "anak_keterangan": "Sukacita Natal Bersama Keluarga",
+  "subtema": "Merayakan kasih Kristus yang menyatukan tiga generasi di satu meja",
+  "anak_arti": "Setahun penuh penyertaan Tuhan telah kami terima sebagai keluarga. Di malam Natal ini kami rindu berkumpul kembali, menaikkan syukur, bernyanyi bersama, lalu menikmati makan malam yang hangat. Kehadiran Bapak/Ibu/Saudara/i akan melengkapi sukacita kami.",
+  "anak_foto": "",
+  "pria_nama": "Bpk. Antonius Halim",
+  "pengkhotbah": "Pdt. Daniel Sutanto, M.Div.",
+  "wanita_nama": "",
+  "narahubung": "Ibu Vivian Halim · 0813-3172-0458",
+  "dress_code": "Formal nuansa merah marun, hijau tua, atau emas",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Perayaan & Makan Malam Natal",
+  "akad_mulai": "2027-12-25 18:00",
+  "akad_selesai": "2027-12-25 21:00",
+  "akad_tempat": "Kediaman Keluarga Halim",
+  "akad_alamat": "Jl. Raya Darmo Permai Selatan No. 27, Pradah Kalikendal, Dukuh Pakis, Surabaya",
+  "resepsi_judul": "Tukar Kado",
+  "resepsi_mulai": "2027-12-25 20:00",
+  "resepsi_selesai": "2027-12-25 21:30",
+  "resepsi_tempat": "Ruang Keluarga, Kediaman Keluarga Halim",
+  "resepsi_alamat": "Jl. Raya Darmo Permai Selatan No. 27, Pradah Kalikendal, Dukuh Pakis, Surabaya",
+  "susunan_acara": "18.00|Penyambutan Tamu & Foto Bersama\n18.20|Pujian Pembuka: Malam Kudus\n18.30|Pembacaan Firman: Lukas 2:1–20\n18.40|Renungan Natal\n19.00|Penyalaan Lilin & Doa Syukur\n19.15|Makan Malam Natal\n20.00|Tukar Kado & Permainan Keluarga\n21.00|Doa Penutup & Berkat",
+  "kutipan": "Lalu kata malaikat itu kepada mereka: \"Jangan takut, sebab sesungguhnya aku memberitakan kepadamu kesukaan besar untuk seluruh bangsa: Hari ini telah lahir bagimu Juruselamat, yaitu Kristus, Tuhan, di kota Daud.\"",
+  "kutipan_sumber": "Lukas 2:10–11",
+  "cerita": "1978|Natal Pertama di Surabaya|Opa Hendra dan Oma Lily merayakan Natal pertama mereka di rumah kecil di Kapasari bersama tiga anak yang masih balita.\n2005|Meja yang Makin Panjang|Anak, menantu, dan cucu berdatangan dari Malang, Jakarta, hingga Singapura; meja makan Natal harus disambung dua kali.\n2027|Tiga Generasi|Untuk pertama kalinya cicit pertama ikut merayakan Natal, dan seluruh keluarga kembali berkumpul di rumah Darmo.",
+  "jamuan": "Kalkun Panggang Saus Cranberry|Lontong Cap Go Meh|Bakmi Goreng Hokkian|Sup Asparagus Kepiting|Kue Lapis Legit & Kastengel|Puding Natal & Teh Hangat",
+  "galeri": "",
+  "rekening": "BCA|088-157-2240|Antonius Halim",
+  "alamat_kado": "",
+  "musik": "/assets/music/natal.mp3",
+  "_ucapan": [
+    {
+      "nama": "Keluarga Om Robert & Tante Silvia",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat Natal untuk Keluarga Besar Halim! Kami sudah tidak sabar kumpul lagi di rumah Darmo. Kiranya sukacita Natal memenuhi setiap hati kita. Tuhan Yesus memberkati."
+    },
+    {
+      "nama": "Michael & Clara (Singapura)",
+      "kehadiran": "Hadir",
+      "ucapan": "Puji Tuhan, tiket sudah di tangan! Terima kasih Opa dan Oma yang selalu menjaga tradisi Natal keluarga. Imanuel, Allah beserta kita."
+    },
+    {
+      "nama": "Ci Grace Wijaya",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Masih menunggu jadwal pulang dari Balikpapan, semoga bisa ikut tukar kado. Salam damai Natal untuk seluruh keluarga, kiranya kasih Kristus menyertai kita semua."
+    }
+  ]
+}

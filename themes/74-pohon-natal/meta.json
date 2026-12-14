@@ -1,0 +1,70 @@
+{
+  "nama": "Pohon Natal",
+  "tagline": "Undangan Natal keluarga besar yang hangat: pohon Natal berhias bola & lampu kelap-kelip, bintang di puncak, kado berpita, jendela malam bersalju, motif tartan & rajutan merah-hijau-emas",
+  "demo": "demo-pohon-natal",
+  "musik": "/assets/music/natal.mp3",
+  "acara": "Perayaan Natal",
+  "slugAwal": "natal",
+  "menu": {
+    "Mempelai": "Keluarga",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Donasi"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#9b1d26",
+    "bg2": "#1f4a35",
+    "kertas": "#f8f0df",
+    "aksen": "#f2d27e",
+    "teks": "#f8f0df",
+    "teksRedup": "rgba(248,240,223,.78)"
+  },
+  "font": {
+    "judul": "'Fraunces', Georgia, serif",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fraunces:ital,wght@0,400;0,600;0,700;1,400&family=Dancing+Script:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Pohon Natal"],
+      ["couple", "Keluarga Besar"],
+      ["events", "Label Kado Acara"],
+      ["countdown", "Bola Hitung Mundur"]
+    ],
+    "fitur": ["events", "cover", "countdown"]
+  },
+  "video": {
+    "sampul": 5900
+  },
+  "katalog": {
+    "judul": "Undangan Digital Natal Keluarga Besar Perayaan Natal Ibadah Natal Christmas Pohon Natal Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Kasih yang menyatukan keluarga. Saat undangan dibuka, ruangan meredup dan hanya tampak siluet pohon Natal; lampu-lampu kecil menyala satu per satu melingkar naik, bintang di puncak bersinar terang, bola-bola hias muncul dan kado-kado berpita bermunculan di bawah pohon, lalu nama keluarga besar tampil. Nuansa ruang keluarga yang hangat: jendela malam bersalju, motif tartan & rajutan merah-hijau, label kado untuk setiap tamu.",
+    "fitur": [
+      "Nama tamu otomatis di label kado \"Kepada Yth.\"",
+      "Animasi lampu pohon Natal menyala satu per satu",
+      "Acara pada label kado bertali + Denah Lokasi (Maps)",
+      "Hitung mundur di bola-bola hias Natal",
+      "Ayat Alkitab & sambutan panitia (opsional)",
+      "Konfirmasi kehadiran + jumlah anggota keluarga",
+      "Dress code, narahubung & tombol chat WhatsApp",
+      "Kasih & donasi / persembahan (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Natal Keluarga", "RSVP", "Ucapan Natal", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama keluarga besar / penyelenggara, tahun & tema Natal, jadwal & alamat ibadah, dress code, narahubung & ayat pilihan lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu Natal pilihan keluarga, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama keluarga, jadwal & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke grup keluarga"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, opung, tulang, namboru, om, tante & sepupu"],
+      ["Link Custom", "Alamat undangan memakai nama keluarga besar"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar keluarga yang hadir, jumlah anggota & ucapan kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan Natal siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto keluarga boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi pohon Natal seperti pada gambar."
+  }
+}

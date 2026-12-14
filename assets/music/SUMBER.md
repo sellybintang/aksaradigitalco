@@ -57,3 +57,8 @@ Pengolahan: volume diratakan `loudnorm=I=-16:TP=-1.5:LRA=11`, 128 kbps, durasi 3
 
 Musik bawaan tema Ulang Tahun Anak (AD037–AD042): "Default Ultah" (`src/default_ultah.mp3`), disediakan pemilik toko (10-12-2026).
 Pengolahan: volume diratakan `loudnorm=I=-16:TP=-1.5:LRA=11`, 128 kbps, durasi 28 detik (diputar berulang).
+
+## `natal.mp3`
+
+Musik bawaan tema Natal (AD061–AD066): "Music Natal Default" (`src/music_natal_default.mp3`), disediakan pemilik toko (14-12-2026).
+Pengolahan: volume diratakan `loudnorm=I=-16:TP=-1.5:LRA=11`, 128 kbps, durasi 34 detik (diputar berulang).

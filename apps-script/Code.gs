@@ -56,6 +56,10 @@ const TEMA = [
   ['AD055', '67-kenangan-sekolah', 'Kenangan Sekolah', 'reuni'], ['AD056', '68-ketupat-syawal', 'Ketupat Syawal', 'reuni'],
   ['AD057', '69-temu-kangen', 'Temu Kangen', 'reuni'], ['AD058', '70-syawal-modern', 'Syawal Modern', 'reuni'],
   ['AD059', '71-almamater', 'Almamater', 'reuni'], ['AD060', '72-pohon-keluarga', 'Pohon Keluarga', 'reuni'],
+  ['AD061', '73-malam-kudus', 'Malam Kudus', 'natal'], ['AD062', '74-pohon-natal', 'Pohon Natal', 'natal'],
+  ['AD063', '75-salju-ceria', 'Salju Ceria', 'natal'], ['AD064', '76-natal-nusantara', 'Natal Nusantara', 'natal'],
+  ['AD065', '77-lilin-advent', 'Lilin Advent', 'natal'], ['AD066', '78-natal-tropis', 'Natal Tropis', 'natal'],
+  ['AD067', '79-segel-natal', 'Segel Natal', 'natal'],
 ];
 const label_ = (t) => t[0] + ' · ' + t[2];
 const temaDari_ = (v) => { const s = String(v || '').trim().toLowerCase(); return TEMA.find((x) => s === x[0].toLowerCase() || s === x[1] || s.indexOf(x[0].toLowerCase() + ' ') === 0); };
@@ -341,6 +345,41 @@ const TOPIK = {
       ketua_panitia: 'Arief Kurniawan', narahubung: 'Rina · 0812-3456-7890', dress_code: 'Batik',
       acara1_judul: 'Reuni Akbar', acara1_mulai: '2027-07-10 09:00', acara1_tempat: 'Aula SMA Negeri 3', acara1_alamat: 'Jl. Kenanga Raya No. 17, Semarang',
       musik: 'rumah-baru', _no_pesanan: 'CONTOH-008', _catatan: 'Baris contoh — boleh dihapus',
+    },
+  },
+  natal: {
+    sheet: 'Natal', nama: 'Perayaan Natal', warna: '#f3e3e1',
+    kolom: ['slug', 'template', 'status', 'aktif_sampai',
+      'penyelenggara', 'nama_singkat', 'tahun_natal', 'tema_natal', 'subtema', 'pengkhotbah', 'sambutan', 'ketua_panitia', 'narahubung', 'dress_code', 'foto_bersama']
+      .concat(acara_('acara1'), acara_('acara2'), ['zona_waktu',
+        'ayat', 'ayat_sumber', 'susunan_acara', 'jamuan', 'cerita', 'galeri', 'musik', 'rekening', 'kredit_foto']),
+    peta: {
+      penyelenggara: 'anak_nama', nama_singkat: 'anak_panggilan', tahun_natal: 'anak_angkatan', tema_natal: 'anak_keterangan', sambutan: 'anak_arti',
+      ketua_panitia: 'pria_nama', foto_bersama: ['foto_sampul', 'anak_foto'], ayat: 'kutipan', ayat_sumber: 'kutipan_sumber',
+      acara1_judul: 'akad_judul', acara1_mulai: 'akad_mulai', acara1_selesai: 'akad_selesai', acara1_tempat: 'akad_tempat', acara1_alamat: 'akad_alamat', acara1_maps: 'akad_maps',
+      acara2_judul: 'resepsi_judul', acara2_mulai: 'resepsi_mulai', acara2_selesai: 'resepsi_selesai', acara2_tempat: 'resepsi_tempat', acara2_alamat: 'resepsi_alamat', acara2_maps: 'resepsi_maps',
+    },
+    judul: ['Ibadah Natal', 'Perayaan Natal', 'Natal Keluarga Besar', 'Natal Bersama', 'Natal Oikumene', 'Natal Sekolah Minggu', 'Natal Kantor', 'Natal Pemuda', 'Natal Oikumene Kantor', 'Pesta Natal', 'Malam Kudus', 'Kebaktian Malam Natal', 'Perayaan Natal & Tahun Baru', 'Ramah Tamah', 'Makan Bersama'],
+    musik: ['natal', 'rumah-baru', 'undangan-digital', 'default-wedding'],
+    catatan: {
+      penyelenggara: 'Keluarga besar / gereja / komisi / kantor, mis. Keluarga Besar Simanjuntak atau Jemaat GKJ Salatiga.', nama_singkat: 'Nama pendek, mis. Simanjuntak / Pemuda GKI.',
+      tahun_natal: 'Tahun / tajuk, mis. Natal 2027.', tema_natal: 'Opsional: tema Natal, mis. Damai di Bumi.',
+      subtema: 'Opsional: sub-tema Natal.', pengkhotbah: 'Opsional: Pelayan Firman / pengkhotbah, mis. Pdt. Yohanes Tambunan, M.Th.',
+      susunan_acara: 'Opsional: susunan ibadah/acara, satu baris per acara: jam|acara (mis. 18.00|Prosesi Lilin).',
+      sambutan: 'Opsional: kata sambutan panitia / gembala.', ketua_panitia: 'Opsional: nama ketua panitia.', narahubung: 'Opsional: kontak panitia, mis. Maria · 0812-3456-7890.',
+      dress_code: 'Opsional, mis. Merah / putih / batik.', foto_bersama: 'Foto keluarga / jemaat (opsional, kosong = ilustrasi).',
+      acara1_judul: 'Acara utama, mis. Ibadah Natal.', acara2_judul: 'Acara kedua (opsional), mis. Ramah Tamah. Kosongkan acara2_mulai bila tidak ada.',
+      ayat: 'Opsional: ayat Alkitab.', ayat_sumber: 'Opsional, mis. Lukas 2:14.',
+      jamuan: 'Opsional: menu, pisahkan dengan |.', cerita: 'Opsional, satu baris per momen: tahun|judul|cerita.',
+      rekening: 'Opsional, tampil sebagai "Persembahan / Donasi". Satu baris per rekening: BANK|nomor|atas nama.',
+    },
+    contoh: {
+      slug: 'natal-simanjuntak-2027', template: 'AD061', status: 'draft', aktif_sampai: '2027-12-31',
+      penyelenggara: 'Keluarga Besar Simanjuntak', nama_singkat: 'Simanjuntak', tahun_natal: 'Natal 2027', tema_natal: 'Damai di Bumi', pengkhotbah: 'Pdt. Yohanes Tambunan, M.Th.',
+      ketua_panitia: 'Daniel Simanjuntak', narahubung: 'Maria · 0812-3456-7890', dress_code: 'Merah & putih',
+      acara1_judul: 'Ibadah Natal', acara1_mulai: '2027-12-26 17:00', acara1_tempat: 'Rumah Opung', acara1_alamat: 'Jl. Sisingamangaraja No. 21, Medan',
+      ayat: 'Kemuliaan bagi Allah di tempat yang mahatinggi dan damai sejahtera di bumi.', ayat_sumber: 'Lukas 2:14',
+      musik: 'natal', _no_pesanan: 'CONTOH-009', _catatan: 'Baris contoh — boleh dihapus',
     },
   },
 };

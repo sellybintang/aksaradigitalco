@@ -83,6 +83,13 @@ Nama folder lama (`01-boarding-pass`) tetap bisa dipakai. Versi tanpa foto: kolo
 | AD058 | Halal Bihalal · Syawal Modern | `70-syawal-modern` | `/demo-syawal-modern` |
 | AD059 | Reuni · Almamater | `71-almamater` | `/demo-almamater` |
 | AD060 | Reuni · Pohon Keluarga | `72-pohon-keluarga` | `/demo-pohon-keluarga` |
+| AD061 | Natal · Malam Kudus | `73-malam-kudus` | `/demo-malam-kudus` |
+| AD062 | Natal · Pohon Natal | `74-pohon-natal` | `/demo-pohon-natal` |
+| AD063 | Natal · Salju Ceria | `75-salju-ceria` | `/demo-salju-ceria` |
+| AD064 | Natal · Natal Nusantara | `76-natal-nusantara` | `/demo-natal-nusantara` |
+| AD065 | Natal · Lilin Advent | `77-lilin-advent` | `/demo-lilin-advent` |
+| AD066 | Natal · Natal Tropis | `78-natal-tropis` | `/demo-natal-tropis` |
+| AD067 | Natal · Segel Natal | `79-segel-natal` | `/demo-segel-natal` |
 | – | Simpanan (belum dijual): Vinyl Record, Art Gallery, Editorial, Atlas | `04`, `06`, `12`, `20` | `/demo-vinyl-record` dll. |
 
 Foto demo ada di `demo-data/img-private/` dan ikut di-commit (dipakai demo online).

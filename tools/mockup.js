@@ -82,7 +82,7 @@
   const perTema = (meta, pick = () => meta) => {
     const K = meta.katalog || {};
     const FITUR = K.fitur || FITUR_DEF, PILL = K.pill || PILL_DEF;
-    const kode = BUN ? BUN.themes.map(skuOf).filter(Boolean) : [];
+    const kode = BUN ? BUN.themes.map(skuOf).filter(Boolean).sort() : [];
     const LANGKAH = LANGKAH_DEF.map((x, i) => (i === 1 && K.kirimData ? [x[0], K.kirimData] : i === 0 && kode.length ? [x[0], `Pilih variasi tema (kode ${kode[0]}–${kode[kode.length - 1]}) lalu selesaikan pesanan di Shopee.`] : x));
     const FASILITAS = K.fasilitas || KAT.fasilitas;
     return {
@@ -217,8 +217,8 @@
           <div><small>${kecil}</small><h1>Pilih Tema<br>Favoritmu</h1></div>
           <div class="kl-seal"><b>${n}</b><span>Tema<br>${BUN ? 'Pilihan' : 'Premium'}</span></div>
         </header>
-        <div class="kl-grid${n <= 3 ? ' kl-grid--few' : n === 6 ? ' kl-grid--six' : ''}">${metas.map((m, i) => `
-          <figure class="${i >= 4 && n !== 6 ? 'kl-r2' : ''}">${screen(m, 'cover', n <= 3 ? .56 : n === 6 ? .27 : .3, { phone: true })}${label(m)}</figure>`).join('')}
+        <div class="kl-grid${n <= 3 ? ' kl-grid--few' : n === 6 ? ' kl-grid--six' : n === 7 ? ' kl-grid--seven' : ''}">${metas.map((m, i) => `
+          <figure class="${i >= 4 && n !== 6 ? 'kl-r2' : ''}">${screen(m, 'cover', n <= 3 ? .56 : n === 6 ? .27 : n === 7 ? .255 : .3, { phone: true })}${label(m)}</figure>`).join('')}
         </div>
         ${ungChips('kl-ung--grid')}
         <footer class="kl-grid-foot">${LBL.map(esc).join(' · ')} ${brand ? '· ' + brand : ''}</footer>`,

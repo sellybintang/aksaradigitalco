@@ -1,0 +1,70 @@
+{
+  "nama": "Malam Kudus",
+  "tagline": "Undangan ibadah & perayaan Natal yang anggun dan khidmat: langit biru tengah malam, Bintang Betlehem dengan berkas cahaya panjang di atas bukit, siluet kandang & palungan, ornamen garis emas tipis",
+  "demo": "demo-malam-kudus",
+  "musik": "/assets/music/natal.mp3",
+  "acara": "Perayaan Natal",
+  "slugAwal": "natal",
+  "menu": {
+    "Mempelai": "Panitia",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Donasi"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#0b1533",
+    "bg2": "#13204a",
+    "kertas": "#f8f2e4",
+    "aksen": "#d6b25e",
+    "teks": "#f8f2e4",
+    "teksRedup": "rgba(248,242,228,.78)"
+  },
+  "font": {
+    "judul": "'Cormorant Garamond', Georgia, serif",
+    "label": "'Jost', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cinzel:wght@500;600;700&family=Jost:wght@400;500;600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Bintang Betlehem"],
+      ["couple", "Salam Damai Natal"],
+      ["events", "Kartu Acara Emas"],
+      ["countdown", "Menanti Malam Kudus"]
+    ],
+    "fitur": ["events", "cover", "countdown"]
+  },
+  "video": {
+    "sampul": 5700
+  },
+  "katalog": {
+    "judul": "Undangan Digital Natal Ibadah Perayaan Natal Gereja Keluarga Jemaat Christmas Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Malam yang kudus dan tenang. Saat undangan dibuka, langit gelap perlahan dipenuhi bintang, Bintang Betlehem naik dari balik bukit dan berkas cahayanya memancar, lalu cahaya menyapu bukit-bukit dan menyingkap siluet kandang tempat Sang Bayi dibaringkan, disusul ucapan \"Selamat Natal\" dan nama penyelenggara. Nuansa biru tengah malam, emas hangat & gading yang anggun, dan setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di kartu emas \"Kepada Yth.\"",
+      "Animasi Bintang Betlehem terbit & menyingkap kandang",
+      "Kartu acara berbingkai emas + Denah Lokasi (Maps)",
+      "Hitung mundur di bawah cahaya bintang",
+      "Tema Natal, kata sambutan & ayat Alkitab",
+      "Konfirmasi kehadiran + jumlah yang hadir",
+      "Dress code, narahubung & tombol chat WhatsApp",
+      "Persembahan / donasi (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Ibadah Natal", "RSVP", "Ucapan Natal", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama gereja / keluarga / komunitas, tema Natal, jadwal & alamat ibadah, dress code, narahubung & ayat pilihan lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu Natal pilihan Anda, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama penyelenggara, jadwal & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke jemaat & keluarga"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap jemaat, keluarga, rekan & tamu undangan"],
+      ["Link Custom", "Alamat undangan memakai nama gereja / keluarga"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar tamu yang hadir, jumlah orang & ucapan kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan Natal siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto jemaat / keluarga boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi Bintang Betlehem & siluet kandang seperti pada gambar."
+  }
+}

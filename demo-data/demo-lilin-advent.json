@@ -1,0 +1,61 @@
+{
+  "slug": "demo-lilin-advent",
+  "template": "77-lilin-advent",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "anak_nama": "Persekutuan Oikumene PT Samudra Niaga Persada",
+  "anak_panggilan": "Samudra Niaga",
+  "anak_gelar": "",
+  "anak_jurusan": "",
+  "anak_kampus": "",
+  "anak_lahir": "",
+  "anak_usia": "",
+  "anak_angkatan": "Natal 2027",
+  "anak_keterangan": "Hadirlah Damai",
+  "subtema": "Bersama menghadirkan damai Kristus di tempat kerja dan keluarga",
+  "anak_arti": "Natal mengingatkan kita bahwa terang Kristus hadir di tengah kesibukan dan pekerjaan sehari-hari. Di penghujung tahun ini, kami mengajak seluruh karyawan beserta keluarga untuk berhenti sejenak, bersyukur atas penyertaan Tuhan, dan merayakan kelahiran-Nya dalam kebersamaan yang hangat.",
+  "anak_foto": "",
+  "pria_nama": "Bpk. Hendra Situmorang",
+  "pengkhotbah": "Pdt. Markus Lumban Tobing, M.Th.",
+  "wanita_nama": "",
+  "narahubung": "Ibu Grace Wenas · 0812-8840-1725",
+  "dress_code": "Smart casual nuansa hijau zaitun, krem, atau putih",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "akad_judul": "Ibadah Natal Oikumene",
+  "akad_mulai": "2027-12-17 17:00",
+  "akad_selesai": "2027-12-17 19:00",
+  "akad_tempat": "Ballroom Hotel Taman Cendana",
+  "akad_alamat": "Jl. Jenderal Gatot Subroto Kav. 48, Kuningan Timur, Setiabudi, Jakarta Selatan",
+  "resepsi_judul": "Jamuan Kasih",
+  "resepsi_mulai": "2027-12-17 19:00",
+  "resepsi_selesai": "2027-12-17 21:00",
+  "resepsi_tempat": "Foyer Ballroom Hotel Taman Cendana",
+  "resepsi_alamat": "Jl. Jenderal Gatot Subroto Kav. 48, Kuningan Timur, Setiabudi, Jakarta Selatan",
+  "susunan_acara": "17.00|Prosesi Penyalaan Lilin Advent\n17.10|Panggilan Beribadah & Pujian Bersama\n17.25|Pembacaan Alkitab: Yohanes 1:1–14\n17.35|Khotbah Natal\n18.05|Persembahan Kasih\n18.15|Paduan Suara Karyawan\n18.35|Doa Syafaat & Berkat\n18.45|Sambutan Direksi",
+  "kutipan": "Firman itu telah menjadi manusia, dan diam di antara kita, dan kita telah melihat kemuliaan-Nya, yaitu kemuliaan yang diberikan kepada-Nya sebagai Anak Tunggal Bapa, penuh kasih karunia dan kebenaran.",
+  "kutipan_sumber": "Yohanes 1:14",
+  "cerita": "2009|Persekutuan Doa Dimulai|Beberapa karyawan berkumpul di ruang rapat lantai tiga setiap Jumat siang untuk berdoa dan bernyanyi bersama.\n2016|Natal Oikumene Pertama|Persekutuan dari berbagai denominasi merayakan Natal bersama untuk pertama kalinya, didukung penuh manajemen.\n2027|Hadirlah Damai|Ratusan karyawan dan keluarga dari seluruh kantor cabang kembali berkumpul menyambut kelahiran Kristus.",
+  "jamuan": "Nasi Bakar Cakalang|Ayam Panggang Rosemary|Sup Krim Jagung|Aneka Kue Natal & Klappertaart|Kopi & Teh Hangat",
+  "galeri": "",
+  "rekening": "Mandiri|124-00-7718293-5|Panitia Natal Oikumene SNP",
+  "alamat_kado": "",
+  "musik": "/assets/music/natal.mp3",
+  "_ucapan": [
+    {
+      "nama": "Tim Finance & Accounting",
+      "kehadiran": "Hadir",
+      "ucapan": "Selamat Natal untuk seluruh keluarga besar Samudra Niaga. Kiranya damai Kristus menyertai pekerjaan dan rumah kita masing-masing. Sampai jumpa di ballroom!"
+    },
+    {
+      "nama": "Keluarga Bpk. Yosef Rante",
+      "kehadiran": "Hadir",
+      "ucapan": "Puji Tuhan, tahun ini bisa merayakan Natal bersama rekan-rekan lagi. Imanuel, Tuhan beserta kita. Terima kasih untuk panitia yang sudah melayani."
+    },
+    {
+      "nama": "Ci Melinda (Cabang Surabaya)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Masih menunggu jadwal penerbangan, semoga bisa hadir. Salam damai Natal dari tim Surabaya, Tuhan Yesus memberkati!"
+    }
+  ]
+}

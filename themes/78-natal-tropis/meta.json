@@ -1,0 +1,70 @@
+{
+  "nama": "Natal Tropis",
+  "tagline": "Undangan Perayaan Natal tropis yang ceria untuk Natal Pemuda, persekutuan & daerah pesisir: laut malam toska, pohon kelapa berlilit lampu kelap-kelip, bintang besar di atas laut dengan pantulannya, perahu berlentera, api unggun di pantai, bunga sepatu & kamboja, kartu pos bergaris airmail",
+  "demo": "demo-natal-tropis",
+  "musik": "/assets/music/natal.mp3",
+  "acara": "Perayaan Natal",
+  "slugAwal": "natal",
+  "menu": {
+    "Mempelai": "Panitia",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Donasi"
+  },
+  "terang": false,
+  "warna": {
+    "bg": "#0b1d3f",
+    "bg2": "#0e4a63",
+    "kertas": "#fff6e6",
+    "aksen": "#ff7a59",
+    "teks": "#fff6e6",
+    "teksRedup": "rgba(255,246,230,.75)"
+  },
+  "font": {
+    "judul": "'Baloo 2', 'Plus Jakarta Sans', sans-serif",
+    "label": "'Plus Jakarta Sans', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Pacifico&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Natal Tropis"],
+      ["couple", "Salam Natal"],
+      ["events", "Kartu Pos Acara"],
+      ["countdown", "Lampu Hitung Mundur"]
+    ],
+    "fitur": ["events", "cover", "countdown"]
+  },
+  "video": {
+    "sampul": 6200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Natal Pemuda Persekutuan Pemuda Natal Pantai Tropis Website Nama Tamu RSVP Susunan Ibadah Musik Maps",
+    "pembuka": "Natal yang hangat di tepi laut. Saat undangan dibuka, matahari senja tenggelam ke laut dan langit berganti malam berbintang, lampu-lampu kelap-kelip merambat naik di dua pohon kelapa, lalu sebuah bintang besar bersinar di atas laut lengkap dengan pantulannya di air, disusul \"Selamat Natal\" dan nama penyelenggara. Warna laut toska, coral senja & lampu keemasan yang riang, cocok untuk Natal Pemuda, persekutuan, hingga jemaat di Manado, Kupang, Ambon & Papua.",
+    "fitur": [
+      "Nama tamu otomatis di kartu pos berperangko",
+      "Animasi senja ke malam, lampu kelapa & bintang di atas laut",
+      "Kartu pos acara + Pelayan Firman + Denah Lokasi (Maps)",
+      "Hitung mundur di bohlam lampu untaian yang menyala",
+      "Susunan ibadah, tema & subtema Natal (opsional)",
+      "Ayat Alkitab & sambutan panitia (opsional)",
+      "Konfirmasi kehadiran + dress code & chat narahubung",
+      "Kasih & donasi kegiatan Natal (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Natal Pemuda", "RSVP", "Susunan Ibadah", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama persekutuan / jemaat, tema & subtema Natal, pelayan firman, jadwal & alamat acara, susunan ibadah, ayat, dress code & narahubung lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu Natal pilihan sendiri, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama penyelenggara, jadwal, susunan ibadah & teks boleh direvisi sampai cocok"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke grup pemuda & jemaat"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap anggota, keluarga, jemaat & tamu undangan"],
+      ["Link Custom", "Alamat undangan memakai nama acara Natal Anda"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar tamu yang hadir, jumlah orang & ucapan kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan Natal siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi pantai malam, pohon kelapa berlampu & bintang di atas laut seperti pada gambar."
+  }
+}

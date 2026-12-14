@@ -1,0 +1,150 @@
+{
+  "nama": "Lilin Advent",
+  "tagline": "Undangan Natal modern minimalis yang tenang untuk Natal kantor, oikumene & korporat: empat lilin Advent dan lilin Kristus di atas karangan daun hijau, latar krem linen, hijau zaitun, terakota redup & emas lembut, tipografi editorial",
+  "demo": "demo-lilin-advent",
+  "musik": "/assets/music/natal.mp3",
+  "acara": "Perayaan Natal",
+  "slugAwal": "natal",
+  "menu": {
+    "Mempelai": "Panitia",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Donasi"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fbf7ee",
+    "bg2": "#f3ece0",
+    "kertas": "#fffdf8",
+    "aksen": "#5d6a3a",
+    "teks": "#2f2b22",
+    "teksRedup": "#6e675a"
+  },
+  "font": {
+    "judul": "'Fraunces', Georgia, serif",
+    "label": "'Manrope', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@400;500;600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Empat Lilin Advent"
+      ],
+      [
+        "couple",
+        "Salam Damai Natal"
+      ],
+      [
+        "events",
+        "Rundown Acara"
+      ],
+      [
+        "countdown",
+        "Hitung Mundur Lilin"
+      ]
+    ],
+    "fitur": [
+      "events",
+      "cover",
+      "countdown"
+    ]
+  },
+  "video": {
+    "sampul": 6200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Natal Kantor Oikumene Ibadah Perayaan Natal Perusahaan Persekutuan Christmas Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Tenang, rapi dan hangat. Saat undangan dibuka, ruangan meredup lalu empat lilin Advent menyala satu per satu (Pengharapan, Damai, Sukacita, Kasih), apinya berkedip masuk dan cahayanya perlahan membesar, kemudian lilin Kristus di tengah bersinar dan ucapan \"Selamat Natal\" bersama nama penyelenggara muncul. Nuansa krem linen, hijau zaitun, terakota & emas lembut dengan tipografi editorial yang bersih, cocok untuk Natal kantor, oikumene & persekutuan, dan setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di sampul \"Kepada Yth.\"",
+      "Animasi empat lilin Advent menyala satu per satu",
+      "Rundown acara rapi + Pelayan Firman + Denah Lokasi (Maps)",
+      "Susunan ibadah / tata acara bergaya program",
+      "Hitung mundur empat lilin menyala",
+      "Tema & sub-tema Natal, kata sambutan & ayat Alkitab",
+      "Konfirmasi kehadiran + jumlah yang hadir",
+      "Dress code, narahubung & tombol chat WhatsApp",
+      "Kasih / donasi (opsional)"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Natal Kantor",
+      "Oikumene",
+      "RSVP",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Ucapan",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama perusahaan / persekutuan / gereja, tema & sub-tema Natal, pelayan firman, jadwal & alamat ibadah, susunan acara, dress code, narahubung & ayat pilihan lewat chat.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu Natal pilihan Anda, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Nama penyelenggara, jadwal, susunan acara & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan siap dibagikan ke rekan kerja & jemaat"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk setiap karyawan, keluarga, mitra & tamu undangan"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama perusahaan / persekutuan"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap Kehadiran",
+        "Daftar tamu yang hadir, jumlah orang & ucapan kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan Natal siap kirim ke grup, tinggal salin & tempel"
+      ]
+    ],
+    "catatan": "foto bersama boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi empat lilin Advent & karangan daun seperti pada gambar."
+  }
+}

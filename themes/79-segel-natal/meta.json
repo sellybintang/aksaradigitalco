@@ -1,0 +1,151 @@
+{
+  "nama": "Segel Natal",
+  "tagline": "Undangan pesta Natal yang mewah: amplop tartan hijau-merah bersegel lilin emas terbuka, kartu gading berhias pohon Natal rimbun dengan bola merah-emas, pita beludru, kado & lentera emas, tulisan script merah elegan",
+  "demo": "demo-segel-natal",
+  "musik": "/assets/music/natal.mp3",
+  "acara": "Perayaan Natal",
+  "slugAwal": "natal",
+  "menu": {
+    "Mempelai": "Keluarga",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Donasi"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fbf6ec",
+    "bg2": "#f3e9d6",
+    "kertas": "#fffaf0",
+    "aksen": "#9e1b2b",
+    "teks": "#4a3426",
+    "teksRedup": "#7a6352"
+  },
+  "font": {
+    "judul": "'Pinyon Script', cursive",
+    "label": "'Marcellus', serif",
+    "serif": "'Lora', serif",
+    "url": "https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Marcellus&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": [
+      "cover",
+      "couple",
+      "events",
+      "countdown",
+      "story",
+      "rsvp",
+      "gift",
+      "wishes"
+    ],
+    "tampilan": [
+      [
+        "cover",
+        "Amplop Bersegel Emas"
+      ],
+      [
+        "couple",
+        "Kartu Pohon Natal"
+      ],
+      [
+        "events",
+        "Kartu Acara Mewah"
+      ],
+      [
+        "rsvp",
+        "Mohon Konfirmasi"
+      ]
+    ],
+    "fitur": [
+      "couple",
+      "cover",
+      "countdown"
+    ]
+  },
+  "video": {
+    "sampul": 6500
+  },
+  "katalog": {
+    "judul": "Undangan Digital Natal Mewah Pesta Natal Keluarga Christmas Party Ibadah Perayaan Natal Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Mewah dan penuh kejutan. Undangan tampil sebagai amplop tartan hijau-merah yang disegel lilin emas berlambang pohon Natal, dihiasi ranting pinus, daun holly & buah beri. Saat dibuka, segel emas retak dan terlepas, tutup amplop terbuka, lalu kartu gading meluncur keluar memperlihatkan pohon Natal berhias bola merah-emas, pita beludru, kado & lentera, disusul tulisan \"Selamat Natal\" dan nama keluarga penyelenggara. Setiap tamu disapa dengan namanya sendiri di kartu alamat amplop.",
+    "fitur": [
+      "Nama tamu otomatis di amplop",
+      "Animasi segel emas & amplop terbuka",
+      "Pohon Natal, kado & lentera emas",
+      "Kartu acara + Pelayan Firman + Maps",
+      "Susunan acara / tata ibadah",
+      "Hitung mundur bola Natal",
+      "Tema, sambutan & ayat Alkitab",
+      "RSVP + jumlah tamu hadir",
+      "Dress code, narahubung & donasi"
+    ],
+    "pill": [
+      "Nama Tamu Otomatis",
+      "Natal Keluarga",
+      "Pesta Natal",
+      "RSVP",
+      "Musik",
+      "Maps"
+    ],
+    "label": [
+      "Unlimited Tamu",
+      "Nama Tamu Otomatis",
+      "RSVP & Ucapan",
+      "Denah Lokasi",
+      "Musik Latar"
+    ],
+    "kirimData": "Kirim nama keluarga / persekutuan / perusahaan, tema & sub-tema Natal, pelayan firman, jadwal & alamat acara, susunan acara, dress code, narahubung & ayat pilihan lewat chat.",
+    "keunggulan": [
+      [
+        "jam",
+        "Aktif 1 Tahun"
+      ],
+      [
+        "revisi",
+        "Bebas Revisi"
+      ],
+      [
+        "tamu",
+        "Nama Tamu Otomatis"
+      ],
+      [
+        "kilat",
+        "Proses Cepat"
+      ]
+    ],
+    "fasilitas": [
+      [
+        "Request Musik",
+        "Pakai lagu Natal pilihan Anda, tanpa biaya tambahan"
+      ],
+      [
+        "Bebas Revisi",
+        "Nama keluarga, jadwal, susunan acara & teks boleh direvisi sampai cocok sebelum disebar"
+      ],
+      [
+        "Maks. 1×24 Jam Jadi",
+        "Data lengkap hari ini, besok undangan siap dibagikan ke keluarga & kerabat"
+      ],
+      [
+        "Nama Tamu Tanpa Batas",
+        "Link bernama untuk setiap keluarga, kerabat, sahabat & rekan"
+      ],
+      [
+        "Link Custom",
+        "Alamat undangan memakai nama keluarga / penyelenggara"
+      ],
+      [
+        "Aktif 1 Tahun",
+        "Link tetap bisa dibuka 1 tahun sejak dikirim"
+      ],
+      [
+        "Rekap Kehadiran",
+        "Daftar tamu yang hadir, jumlah orang & ucapan kami kirimkan"
+      ],
+      [
+        "Template Pesan WA",
+        "Teks undangan Natal siap kirim ke grup, tinggal salin & tempel"
+      ]
+    ],
+    "catatan": "foto keluarga boleh tidak dikirim: undangan tetap lengkap dengan amplop tartan bersegel emas & ilustrasi pohon Natal seperti pada gambar."
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "nama": "Salju Ceria",
+  "tagline": "Undangan Perayaan Natal yang ceria untuk anak, Sekolah Minggu & pesta Natal kantor: manusia salju yang melambai, rusa kutub lucu, permen tongkat, kue jahe, kado & kepingan salju dengan warna biru es, merah permen dan hijau mint",
+  "demo": "demo-salju-ceria",
+  "musik": "/assets/music/natal.mp3",
+  "acara": "Perayaan Natal",
+  "slugAwal": "natal",
+  "menu": {
+    "Mempelai": "Panitia",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Donasi"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#d6f0fb",
+    "bg2": "#7cc6ea",
+    "kertas": "#ffffff",
+    "aksen": "#e8424f",
+    "teks": "#1f4e79",
+    "teksRedup": "rgba(31,78,121,.75)"
+  },
+  "font": {
+    "judul": "'Fredoka', 'Nunito', sans-serif",
+    "label": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;600;700;800&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Salju Ceria"],
+      ["couple", "Salam Natal"],
+      ["events", "Kartu Acara"],
+      ["rsvp", "RSVP Ceria"]
+    ],
+    "fitur": ["events", "cover", "countdown"]
+  },
+  "video": {
+    "sampul": 5600
+  },
+  "katalog": {
+    "judul": "Undangan Digital Natal Anak Sekolah Minggu Perayaan Natal Kantor Christmas Party Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Natal yang penuh tawa. Saat undangan dibuka, sebuah bola salju kaca jatuh ke layar lalu diguncang, salju di dalamnya berputar-putar, kacanya meletus menjadi hujan kepingan salju & konfeti, dan manusia salju di dalamnya membesar sambil melambai menyapa tamu, lalu \"Selamat Natal!\" dan nama penyelenggara muncul. Warna biru es, merah permen & hijau mint yang ceria, cocok untuk Sekolah Minggu, sekolah, komunitas, hingga pesta Natal kantor.",
+    "fitur": [
+      "Nama tamu otomatis di kartu es bertopi salju",
+      "Animasi bola salju diguncang & manusia salju melambai",
+      "Kartu acara bertopi salju + Denah Lokasi (Maps)",
+      "Hitung mundur di bola-bola salju",
+      "Ayat Alkitab & sambutan panitia (opsional)",
+      "Konfirmasi kehadiran + jumlah dewasa & anak",
+      "Dress code, narahubung & tombol chat WhatsApp",
+      "Persembahan kasih / donasi kado anak (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Natal Ceria", "RSVP", "Ucapan Natal", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama penyelenggara (Sekolah Minggu / komunitas / kantor), tema Natal, jadwal & alamat acara, ayat, dress code & narahubung lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu Natal pilihan sendiri, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama penyelenggara, jadwal & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke grup orang tua & jemaat"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, orang tua murid, rekan kerja & tamu undangan"],
+      ["Link Custom", "Alamat undangan memakai nama acara Natal Anda"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar tamu yang hadir, jumlah dewasa & anak serta ucapan kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan Natal siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi manusia salju & pemandangan salju seperti pada gambar."
+  }
+}
