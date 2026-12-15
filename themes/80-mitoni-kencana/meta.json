@@ -1,0 +1,70 @@
+{
+  "nama": "Mitoni Kencana",
+  "tagline": "Undangan tujuh bulanan adat Jawa (mitoni / tingkeban) yang elegan & hangat: tujuh kain jarik bermotif batik, kendi tanah liat & bokor kembang setaman, untaian janur dan kelapa gading berukir emas, warna gading, cokelat soga, hijau tua & emas",
+  "demo": "demo-mitoni-kencana",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Tujuh Bulanan",
+  "pasangan": true,
+  "slugAwal": "tujuhbulan",
+  "menu": {
+    "Mempelai": "Ayah & Ibu",
+    "Ucapan": "Doa",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#f8f1e1",
+    "bg2": "#efe2c4",
+    "kertas": "#fffaf0",
+    "aksen": "#7a4a26",
+    "teks": "#4a2c17",
+    "teksRedup": "#7a6048"
+  },
+  "font": {
+    "judul": "'Cormorant Garamond', Georgia, serif",
+    "label": "'Cinzel', serif",
+    "url": "https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Cinzel:wght@500;600;700&family=Italianno&family=Mulish:wght@400;500;600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "adat", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Sugeng Rawuh"],
+      ["couple", "Calon Ayah & Ibu"],
+      ["events", "Kain Jarik Acara"],
+      ["adat", "Rangkaian Mitoni"]
+    ],
+    "fitur": ["events", "cover", "adat"]
+  },
+  "video": {
+    "sampul": 6700
+  },
+  "katalog": {
+    "judul": "Undangan Digital Tujuh Bulanan Adat Jawa Mitoni Tingkeban Syukuran 7 Bulanan Kehamilan Siraman Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Anggun dan sarat makna. Saat undangan dibuka, tujuh kain jarik bermotif batik meluncur masuk dan berganti satu per satu hingga bertumpuk, seperti ganti busana tujuh kali dalam upacara mitoni. Tumpukan jarik lalu menjadi alas bokor kuningan, kendi tanah liat miring menuangkan air bertabur kelopak kembang setaman, dan nama calon ayah & ibu muncul dengan sapaan \"Sugeng Rawuh\". Dihiasi untaian janur dan kelapa gading berukir emas, setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di kartu \"Kepada Yth.\"",
+      "Animasi tujuh jarik berganti & kendi menuang kembang",
+      "Calon ayah & ibu + usia kandungan & perkiraan lahir",
+      "Acara, susunan acara & Denah Lokasi (Maps)",
+      "Rangkaian adat mitoni: siraman, brojolan, ganti busana, dodol dawet",
+      "RSVP + doa untuk ibu & calon buah hati",
+      "Dress code, narahubung & kado untuk si kecil (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Adat Jawa", "Mitoni", "RSVP", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Doa", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama calon ayah & ibu, usia kandungan, perkiraan lahir, jadwal & alamat acara (pengajian / siraman / ramah tamah), susunan acara, dress code, narahubung & doa pilihan lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai gending atau lagu pilihan Anda, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, jadwal, susunan acara & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke keluarga & kerabat"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, tetangga, sahabat & rekan kerja"],
+      ["Link Custom", "Alamat undangan memakai nama calon ayah & ibu"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar tamu yang hadir, jumlah orang & doa kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan tujuh bulanan siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto calon ayah & ibu boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi jarik, kendi, kelapa gading & siluet calon ibu seperti pada gambar."
+  }
+}

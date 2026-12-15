@@ -1,0 +1,73 @@
+{
+  "nama": "Doa Bunda",
+  "tagline": "Undangan pengajian tujuh bulanan islami yang teduh & keibuan: bulan sabit menimang bintang, siluet bunda berhijab, mushaf terbuka bertuliskan Maryam & Yusuf, ranting bunga & titik cahaya dalam warna sage, gading, blush & emas redup",
+  "demo": "demo-doa-bunda",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Pengajian Tujuh Bulanan",
+  "pasangan": true,
+  "slugAwal": "tujuhbulan",
+  "menu": {
+    "Mempelai": "Ayah & Bunda",
+    "Ucapan": "Doa",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fbf6ec",
+    "bg2": "#dfe7d6",
+    "kertas": "#fffaf2",
+    "aksen": "#5f7556",
+    "teks": "#4f5a4a",
+    "teksRedup": "#7d8777"
+  },
+  "font": {
+    "judul": "'Parisienne', cursive",
+    "label": "'Nunito Sans', sans-serif",
+    "serif": "'Cormorant Infant', Georgia, serif",
+    "url": "https://fonts.googleapis.com/css2?family=Parisienne&family=Cormorant+Infant:ital,wght@0,400;0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700;6..12,800&family=Amiri:wght@400;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Bulan Menimang Bintang"],
+      ["couple", "Calon Ayah & Bunda"],
+      ["events", "Waktu & Tempat"],
+      ["rsvp", "Konfirmasi Kehadiran"]
+    ],
+    "fitur": ["couple", "cover", "countdown"]
+  },
+  "video": {
+    "sampul": 6200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Tujuh Bulanan Pengajian 7 Bulanan Islami Tasyakuran Kehamilan Mitoni Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Teduh dan penuh doa. Saat undangan dibuka, bulan sabit naik perlahan lalu berayun lembut seperti buaian, sebutir bintang kecil turun dan berlabuh di pelukannya, kemudian mushaf di atas rehal terbuka halaman demi halaman memperlihatkan surah Maryam dan Yusuf, disusul nama calon Ayah dan Bunda. Nuansa pastel sage, gading, merah muda lembut dan emas redup, siluet bunda berhijab yang memeluk buah hatinya, ranting bunga dan titik cahaya yang berjatuhan. Selalu dibuka dengan Bismillah dan salam, setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di sampul",
+      "Animasi bulan berayun & mushaf terbuka",
+      "Bismillah, salam & Jazakumullahu Khairan",
+      "Calon Ayah & Bunda + usia kandungan",
+      "Rangkaian pengajian (Maryam & Yusuf)",
+      "Acara + Denah Lokasi (Maps) + hitung mundur",
+      "Doa orang tua untuk calon buah hati",
+      "RSVP, doa & ucapan tamu",
+      "Dress code, narahubung & kado (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Tujuh Bulanan", "Islami", "RSVP", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Doa", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama calon Ayah & Bunda, usia kandungan, jadwal & alamat pengajian, susunan acara, dress code, narahubung & doa harapan lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lantunan / lagu islami pilihan Anda, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, jadwal, susunan pengajian & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke keluarga & tetangga"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, tetangga, jamaah pengajian & sahabat"],
+      ["Link Custom", "Alamat undangan memakai nama calon Ayah & Bunda"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar tamu yang hadir, jumlah orang & doa yang masuk kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan pengajian tujuh bulanan siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi bulan sabit, siluet bunda & mushaf seperti pada gambar."
+  }
+}

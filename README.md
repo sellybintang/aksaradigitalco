@@ -90,6 +90,12 @@ Nama folder lama (`01-boarding-pass`) tetap bisa dipakai. Versi tanpa foto: kolo
 | AD065 | Natal · Lilin Advent | `77-lilin-advent` | `/demo-lilin-advent` |
 | AD066 | Natal · Natal Tropis | `78-natal-tropis` | `/demo-natal-tropis` |
 | AD067 | Natal · Segel Natal | `79-segel-natal` | `/demo-segel-natal` |
+| AD068 | Tujuh Bulanan · Mitoni Kencana | `80-mitoni-kencana` | `/demo-mitoni-kencana` |
+| AD069 | Tujuh Bulanan · Doa Bunda | `81-doa-bunda` | `/demo-doa-bunda` |
+| AD070 | Baby Shower · Oh Baby | `82-oh-baby` | `/demo-oh-baby` |
+| AD071 | Tujuh Bulanan · Beruang Mungil | `83-beruang-mungil` | `/demo-beruang-mungil` |
+| AD072 | Gender Reveal · Boy or Girl | `84-boy-or-girl` | `/demo-boy-or-girl` |
+| AD073 | Tujuh Bulanan · Rujak Tujuh Rupa | `85-rujak-tujuh-rupa` | `/demo-rujak-tujuh-rupa` |
 | – | Simpanan (belum dijual): Vinyl Record, Art Gallery, Editorial, Atlas | `04`, `06`, `12`, `20` | `/demo-vinyl-record` dll. |
 
 Foto demo ada di `demo-data/img-private/` dan ikut di-commit (dipakai demo online).

@@ -1,0 +1,73 @@
+{
+  "nama": "Boy or Girl?",
+  "tagline": "Undangan gender reveal party modern yang jenaka: desain terbelah pink lembut vs biru bedak dengan pita krem & aksen emas, balon raksasa hitam bertanda \"?\", balon pink & biru, pita rambut vs dasi kupu-kupu, lencana Team Pink / Team Biru & konfeti",
+  "demo": "demo-boy-or-girl",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Gender Reveal",
+  "pasangan": true,
+  "slugAwal": "tujuhbulan",
+  "menu": {
+    "Mempelai": "Ayah & Bunda",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fff7ea",
+    "bg2": "#c2dcf3",
+    "kertas": "#ffffff",
+    "aksen": "#2a2530",
+    "teks": "#2a2530",
+    "teksRedup": "#5d5664"
+  },
+  "font": {
+    "judul": "'Bagel Fat One', 'Outfit', sans-serif",
+    "label": "'Outfit', sans-serif",
+    "serif": "'Outfit', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Outfit:wght@400;500;600;700;800&family=Pacifico&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Balon Tanda Tanya"],
+      ["couple", "Team Pink vs Team Biru"],
+      ["events", "Kartu Acara Berpita"],
+      ["rsvp", "Tebakanmu?"]
+    ],
+    "fitur": ["cover", "events", "countdown"]
+  },
+  "video": {
+    "sampul": 5800
+  },
+  "katalog": {
+    "judul": "Undangan Digital Gender Reveal Party Baby Shower Tujuh Bulanan Boy or Girl Pink Biru Modern Website Nama Tamu RSVP Tebakan Musik Maps",
+    "pembuka": "Seru, jenaka, dan bikin penasaran. Saat undangan dibuka, balon raksasa hitam bertanda tanya bergoyang di tengah layar terbelah pink & biru, sebuah jarum pentul emas perlahan mendekat lalu... POP! Konfeti pink dan biru menyembur sama banyak (rahasianya tetap aman), disusul tulisan \"Boy or Girl? Ikut tebak bersama kami!\" dan nama calon Ayah & Bunda. Setiap tamu disapa dengan namanya sendiri di tiket tamu, lalu bisa memilih Team Pink atau Team Biru saat konfirmasi kehadiran.",
+    "fitur": [
+      "Nama tamu otomatis di tiket tamu",
+      "Animasi balon \"?\" meletus + konfeti pink & biru",
+      "Lencana Team Pink vs Team Biru",
+      "Pilihan tebakan tamu saat RSVP",
+      "Usia kandungan & perkiraan lahir",
+      "Kartu acara berpita + Denah Lokasi (Maps)",
+      "Hitung mundur ubin pink & biru",
+      "Dress code & narahubung WhatsApp",
+      "Kado untuk Si Kecil (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Gender Reveal", "Baby Shower", "RSVP", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Tebakan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama calon Ayah & Bunda, panggilan si kecil, usia kandungan & perkiraan lahir, jadwal & alamat acara, rangkaian acara, dress code & narahubung lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu ceria pilihan Anda, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, jadwal, rangkaian acara & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke keluarga & sahabat"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, sahabat & rekan kerja"],
+      ["Link Custom", "Alamat undangan memakai nama calon Ayah & Bunda"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran & Tebakan", "Daftar tamu yang hadir, jumlah orang, doa & tebakan Pink / Biru kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan gender reveal siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto calon Ayah & Bunda boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi balon tanda tanya, lencana Team Pink / Team Biru & siluet calon Bunda seperti pada gambar."
+  }
+}

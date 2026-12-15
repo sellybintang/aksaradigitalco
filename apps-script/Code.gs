@@ -60,6 +60,9 @@ const TEMA = [
   ['AD063', '75-salju-ceria', 'Salju Ceria', 'natal'], ['AD064', '76-natal-nusantara', 'Natal Nusantara', 'natal'],
   ['AD065', '77-lilin-advent', 'Lilin Advent', 'natal'], ['AD066', '78-natal-tropis', 'Natal Tropis', 'natal'],
   ['AD067', '79-segel-natal', 'Segel Natal', 'natal'],
+  ['AD068', '80-mitoni-kencana', 'Mitoni Kencana', 'tujuhbulan'], ['AD069', '81-doa-bunda', 'Doa Bunda', 'tujuhbulan'],
+  ['AD070', '82-oh-baby', 'Oh Baby', 'tujuhbulan'], ['AD071', '83-beruang-mungil', 'Beruang Mungil', 'tujuhbulan'],
+  ['AD072', '84-boy-or-girl', 'Boy or Girl', 'tujuhbulan'], ['AD073', '85-rujak-tujuh-rupa', 'Rujak Tujuh Rupa', 'tujuhbulan'],
 ];
 const label_ = (t) => t[0] + ' · ' + t[2];
 const temaDari_ = (v) => { const s = String(v || '').trim().toLowerCase(); return TEMA.find((x) => s === x[0].toLowerCase() || s === x[1] || s.indexOf(x[0].toLowerCase() + ' ') === 0); };
@@ -380,6 +383,42 @@ const TOPIK = {
       acara1_judul: 'Ibadah Natal', acara1_mulai: '2027-12-26 17:00', acara1_tempat: 'Rumah Opung', acara1_alamat: 'Jl. Sisingamangaraja No. 21, Medan',
       ayat: 'Kemuliaan bagi Allah di tempat yang mahatinggi dan damai sejahtera di bumi.', ayat_sumber: 'Lukas 2:14',
       musik: 'natal', _no_pesanan: 'CONTOH-009', _catatan: 'Baris contoh — boleh dihapus',
+    },
+  },
+  tujuhbulan: {
+    sheet: 'Tujuh Bulanan', nama: 'Tujuh Bulanan / Baby Shower', warna: '#f6e6ea',
+    kolom: ['slug', 'template', 'status', 'aktif_sampai',
+      'ayah_nama', 'ayah_panggilan', 'ayah_ortu', 'ayah_foto', 'ibu_nama', 'ibu_panggilan', 'ibu_ortu', 'ibu_foto',
+      'usia_kandungan', 'perkiraan_lahir', 'kehamilan', 'panggilan_bayi', 'harapan', 'foto_berdua', 'dress_code', 'narahubung']
+      .concat(acara_('acara1'), acara_('acara2'), ['zona_waktu',
+        'kutipan', 'kutipan_sumber', 'susunan_acara', 'jamuan', 'cerita', 'galeri', 'musik', 'rekening', 'alamat_kado', 'kredit_foto']),
+    peta: {
+      ayah_nama: 'pria_nama', ayah_panggilan: 'pria_panggilan', ayah_ortu: 'pria_ortu', ayah_foto: 'pria_foto',
+      ibu_nama: 'wanita_nama', ibu_panggilan: 'wanita_panggilan', ibu_ortu: 'wanita_ortu', ibu_foto: 'wanita_foto',
+      usia_kandungan: 'anak_usia', perkiraan_lahir: 'anak_keterangan', kehamilan: 'anak_angkatan', panggilan_bayi: 'anak_panggilan', harapan: 'anak_arti',
+      foto_berdua: ['foto_sampul', 'foto_berdua'],
+      acara1_judul: 'akad_judul', acara1_mulai: 'akad_mulai', acara1_selesai: 'akad_selesai', acara1_tempat: 'akad_tempat', acara1_alamat: 'akad_alamat', acara1_maps: 'akad_maps',
+      acara2_judul: 'resepsi_judul', acara2_mulai: 'resepsi_mulai', acara2_selesai: 'resepsi_selesai', acara2_tempat: 'resepsi_tempat', acara2_alamat: 'resepsi_alamat', acara2_maps: 'resepsi_maps',
+    },
+    judul: ['Tasyakuran Tujuh Bulanan', 'Pengajian Tujuh Bulanan', 'Pengajian & Doa Bersama', 'Mitoni', 'Tingkeban', 'Siraman Tujuh Bulanan', 'Nujuh Bulanan', 'Baby Shower', 'Gender Reveal Party', 'Doa Bersama', 'Ramah Tamah', 'Makan Bersama'],
+    musik: ['aqiqah', 'ultah', 'rumah-baru', 'undangan-digital'],
+    catatan: {
+      ayah_nama: 'Nama calon Ayah.', ibu_nama: 'Nama calon Ibu.', ayah_ortu: 'Opsional, mis. Putra dari Bp. … & Ibu …', ibu_ortu: 'Opsional, mis. Putri dari Bp. … & Ibu …',
+      usia_kandungan: 'Opsional, mis. 7 bulan.', perkiraan_lahir: 'Opsional: perkiraan lahir, mis. Insyaallah Maret 2028.',
+      kehamilan: 'Opsional, mis. Kehamilan pertama.', panggilan_bayi: 'Opsional: panggilan si kecil, mis. Dedek Bayi / Baby A.',
+      harapan: 'Opsional: doa / harapan orang tua untuk si kecil.', foto_berdua: 'Foto calon ayah & ibu (opsional, kosong = ilustrasi).',
+      dress_code: 'Opsional, mis. Pastel / pink & biru.', narahubung: 'Opsional: kontak keluarga, mis. Rina · 0812-3456-7890.',
+      acara1_judul: 'Acara utama, mis. Pengajian Tujuh Bulanan / Baby Shower.', acara2_judul: 'Acara kedua (opsional), mis. Siraman / Ramah Tamah. Kosongkan acara2_mulai bila tidak ada.',
+      kutipan: 'Opsional: doa / ayat, mis. QS. Al-A\'raf: 189.', susunan_acara: 'Opsional: rangkaian acara, satu baris per acara: jam|acara (mis. 09.00|Pembacaan QS. Maryam).',
+      jamuan: 'Opsional: hidangan, pisahkan dengan | (mis. Rujak Tujuh Buah|Bubur Merah Putih).', cerita: 'Opsional, satu baris per momen: bulan tahun|judul|cerita.',
+      rekening: 'Opsional, tampil sebagai "Kado untuk Si Kecil". Satu baris per rekening: BANK|nomor|atas nama.',
+    },
+    contoh: {
+      slug: 'tujuhbulan-fajar-nisa', template: 'AD068', status: 'draft', aktif_sampai: '2027-12-31',
+      ayah_nama: 'Fajar Ramadhan', ayah_panggilan: 'Fajar', ibu_nama: 'Nisa Rahmawati', ibu_panggilan: 'Nisa',
+      usia_kandungan: '7 bulan', perkiraan_lahir: 'Insyaallah Maret 2028', kehamilan: 'Kehamilan pertama',
+      acara1_judul: 'Pengajian Tujuh Bulanan', acara1_mulai: '2027-12-19 09:00', acara1_tempat: 'Kediaman Bp. Fajar', acara1_alamat: 'Jl. Melati No. 8, Yogyakarta',
+      musik: 'aqiqah', _no_pesanan: 'CONTOH-010', _catatan: 'Baris contoh — boleh dihapus',
     },
   },
 };

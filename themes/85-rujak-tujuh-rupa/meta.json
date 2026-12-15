@@ -1,0 +1,73 @@
+{
+  "nama": "Rujak Tujuh Rupa",
+  "tagline": "Undangan syukuran tujuh bulanan modern Nusantara yang cerah & segar: tujuh buah tropis ala lukisan guas (mangga, nanas, jambu air, bengkoang, pepaya, kedondong, jeruk bali), cobek batu & ulekan, daun pisang, kelopak kembang tujuh rupa & tampah anyaman bambu, warna terakota, kuning mangga, pink jambu & hijau daun",
+  "demo": "demo-rujak-tujuh-rupa",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Syukuran Tujuh Bulanan",
+  "pasangan": true,
+  "slugAwal": "tujuhbulan",
+  "menu": {
+    "Mempelai": "Ayah & Ibu",
+    "Ucapan": "Doa",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fff7ec",
+    "bg2": "#fdebb8",
+    "kertas": "#fffdf8",
+    "aksen": "#c8553d",
+    "teks": "#3b2a22",
+    "teksRedup": "#75594a"
+  },
+  "font": {
+    "judul": "'Fraunces', Georgia, serif",
+    "label": "'Plus Jakarta Sans', system-ui, sans-serif",
+    "serif": "'Fraunces', Georgia, serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Kalam:wght@400;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "makna", "events", "countdown", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Tujuh Buah & Cobek"],
+      ["couple", "Kabar Bahagia"],
+      ["events", "Acara di Atas Tampah"],
+      ["makna", "Makna Tujuh Bulanan"]
+    ],
+    "fitur": ["cover", "events", "makna"]
+  },
+  "video": {
+    "sampul": 6900
+  },
+  "katalog": {
+    "judul": "Undangan Digital Tujuh Bulanan Modern Nusantara Rujak Tujuh Rupa Syukuran 7 Bulanan Tingkeban Nujuh Bulanan Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Cerah, segar, dan penuh makna. Saat undangan dibuka, tampah anyaman bambu muncul di atas daun pisang, lalu tujuh buah tropis (mangga, nanas, jambu air, bengkoang, pepaya, kedondong & jeruk bali) jatuh satu per satu ke dalam cobek batu sambil memantul. Ulekan mulai mengulek, kelopak kembang tujuh rupa memercik ke segala arah, dan tulisan \"Tujuh Bulanan\" muncul bersama nama calon Ayah & Ibu. Cocok untuk tingkeban Sunda, nujuh bulanan Betawi, maupun syukuran tujuh bulanan umum, dan setiap tamu disapa dengan namanya sendiri.",
+    "fitur": [
+      "Nama tamu otomatis di kartu \"Kepada Yth.\"",
+      "Animasi tujuh buah jatuh ke cobek & kelopak memercik",
+      "Usia kandungan & perkiraan lahir",
+      "Blok \"Makna Tujuh Bulanan\": rujak, siraman, doa",
+      "Acara di atas tampah anyaman + Denah Lokasi (Maps)",
+      "Hitung mundur dalam irisan buah",
+      "Susunan acara, jamuan, dress code & narahubung WhatsApp",
+      "RSVP + doa untuk ibu & calon buah hati",
+      "Kado untuk Si Kecil (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Tujuh Bulanan", "Modern Nusantara", "RSVP", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Doa", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama calon Ayah & Ibu, panggilan si kecil, usia kandungan & perkiraan lahir, jadwal & alamat acara (syukuran / siraman & rujakan), susunan acara, jamuan, dress code & narahubung lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu pilihan Anda, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, jadwal, susunan acara & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke keluarga & kerabat"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, tetangga, sahabat & rekan kerja"],
+      ["Link Custom", "Alamat undangan memakai nama calon Ayah & Ibu"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar tamu yang hadir, jumlah orang & doa kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan tujuh bulanan siap kirim, tinggal salin & tempel"]
+    ],
+    "catatan": "foto calon Ayah & Ibu boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi tujuh buah, cobek, tampah & siluet calon ibu seperti pada gambar."
+  }
+}
