@@ -1,0 +1,73 @@
+{
+  "nama": "Beruang Mungil",
+  "tagline": "Undangan tasyakuran tujuh bulanan / baby shower bernuansa kamar bayi yang hangat: boneka beruang mungil tertidur berselimut rajut di atas bulan sabit, mainan gantung bintang, balok kayu B-A-B-Y, toples madu & jejak kaki mungil dalam warna krem, oat, karamel, sage & biru berdebu",
+  "demo": "demo-beruang-mungil",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Tasyakuran Tujuh Bulanan",
+  "pasangan": true,
+  "slugAwal": "tujuhbulan",
+  "menu": {
+    "Mempelai": "Ayah & Bunda",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fbf4e8",
+    "bg2": "#ead9bf",
+    "kertas": "#fffaf1",
+    "aksen": "#b97a48",
+    "teks": "#5a3f2e",
+    "teksRedup": "#8a6b56"
+  },
+  "font": {
+    "judul": "'Sniglet', 'Quicksand', sans-serif",
+    "label": "'Quicksand', sans-serif",
+    "serif": "'Quicksand', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Sniglet:wght@400;800&family=Quicksand:wght@400;500;600;700&family=Patrick+Hand&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Beruang Tidur di Bulan"],
+      ["couple", "Menanti Si Kecil"],
+      ["events", "Label Kain Berjahit"],
+      ["rsvp", "Label Gantung RSVP"]
+    ],
+    "fitur": ["cover", "events", "countdown"]
+  },
+  "video": {
+    "sampul": 6600
+  },
+  "katalog": {
+    "judul": "Undangan Digital Tujuh Bulanan Baby Shower Beruang Lucu Krem Hangat Syukuran Kehamilan 7 Bulan Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Hangat, lembut, dan menenangkan seperti kamar bayi. Saat undangan dibuka, mainan gantung boks bayi turun perlahan dari atas dan berputar pelan, bintang-bintangnya menyala satu per satu, lalu bulan sabit naik membawa boneka beruang mungil yang menguap kecil dan kembali meringkuk tidur di bawah selimut rajut, sebelum nama calon Ayah & Bunda muncul. Cocok untuk tasyakuran tujuh bulanan maupun baby shower, dan setiap tamu disapa dengan namanya sendiri di label gantung.",
+    "fitur": [
+      "Nama tamu otomatis di label gantung",
+      "Animasi mainan gantung, bintang menyala & beruang menguap",
+      "Usia kandungan & perkiraan lahir",
+      "Label acara kain berjahit + Denah Lokasi (Maps)",
+      "Hitung mundur di balok kayu mainan",
+      "Susunan acara: doa bersama, potong tumpeng, ramah tamah",
+      "Dress code & narahubung WhatsApp",
+      "RSVP label gantung + jumlah tamu",
+      "Kado untuk Si Kecil (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Tujuh Bulanan", "Baby Shower", "RSVP", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama calon Ayah & Bunda, panggilan si kecil, usia kandungan & perkiraan lahir, jadwal & alamat acara, susunan acara, dress code & narahubung lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu lembut pilihan Anda, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, jadwal, susunan acara & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke keluarga & sahabat"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, tetangga, sahabat & rekan kerja"],
+      ["Link Custom", "Alamat undangan memakai nama calon Ayah & Bunda"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar tamu yang hadir, jumlah orang & doa untuk Bunda kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan tujuh bulanan siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto calon Ayah & Bunda boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi beruang tidur di bulan, mainan gantung bintang & balok kayu seperti pada gambar."
+  }
+}

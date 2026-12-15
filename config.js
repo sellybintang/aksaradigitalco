@@ -80,6 +80,12 @@ window.UNDANGAN_CONFIG = {
     AD066: '78-natal-tropis',        // Natal tropis ceria (pemuda / pantai), pohon kelapa berlampu, laut & bintang
     AD067: '79-segel-natal',         // Natal mewah, amplop tartan bersegel lilin emas terbuka, kartu krem & pohon berhias merah-emas
     AD063: '75-salju-ceria',         // Natal anak / sekolah minggu / kantor, ceria, manusia salju, permen tongkat & kepingan salju
+    AD068: '80-mitoni-kencana',      // Tujuh Bulanan adat Jawa (mitoni / tingkeban), kain jarik 7 motif, kendi & bunga setaman
+    AD069: '81-doa-bunda',           // Tujuh Bulanan islami (pengajian 7 bulanan), sage & blush, bulan sabit & mushaf
+    AD070: '82-oh-baby',             // Baby Shower modern ceria, balon pastel, awan & baju bayi di tali jemuran
+    AD071: '83-beruang-mungil',      // Tujuh Bulanan / Baby Shower, boneka beruang, bulan & bintang, krem-karamel hangat
+    AD072: '84-boy-or-girl',         // Gender Reveal, pink vs biru, balon tanda tanya & tim tebakan
+    AD073: '85-rujak-tujuh-rupa',    // Tujuh Bulanan modern nusantara, rujak tujuh buah, cobek & bunga tropis
   },
 
   // Pengaturan gambar katalog Shopee (tools/render-mockups.js)
@@ -91,6 +97,18 @@ window.UNDANGAN_CONFIG = {
       // Lamaran / Tunangan (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel lamaran
       // Natal (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel natal
       // Reuni / Halal Bihalal (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel reuni
+      // Tujuh Bulanan / Baby Shower (1 produk Shopee, variasi = tema): node tools/render-mockups.js bundel tujuhbulan
+      tujuhbulan: {
+        nama: 'Undangan Tujuh Bulanan',
+        themes: ['82-oh-baby', '80-mitoni-kencana', '81-doa-bunda', '83-beruang-mungil', '84-boy-or-girl', '85-rujak-tujuh-rupa'],
+        basis: '85-rujak-tujuh-rupa',
+        tamu: ['81-doa-bunda', '85-rujak-tujuh-rupa'],
+        fitur: [['80-mitoni-kencana', 'events'], ['82-oh-baby', 'cover'], ['84-boy-or-girl', 'countdown']],
+        order: '82-oh-baby',
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
+        slug: 'tujuhbulan-dimas-salsa',
+        daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Nama calon ayah & ibu', 'Usia kandungan & perkiraan lahir', 'Susunan acara / pengajian', 'Hitung mundur + Google Maps', 'RSVP & doa dari tamu', 'Kado untuk si kecil (opsional)'],
+      },
       natal: {
         nama: 'Undangan Natal',
         themes: ['79-segel-natal', '73-malam-kudus', '74-pohon-natal', '75-salju-ceria', '76-natal-nusantara', '77-lilin-advent', '78-natal-tropis'],
@@ -98,7 +116,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['74-pohon-natal', '78-natal-tropis'],
         fitur: [['73-malam-kudus', 'events'], ['77-lilin-advent', 'cover'], ['76-natal-nusantara', 'countdown']],
         order: '74-pohon-natal',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'natal-halim',
         daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Nama keluarga / jemaat / kantor', 'Tema, sub-tema & ayat Alkitab', 'Pelayan Firman & susunan ibadah', 'Hitung mundur + Google Maps', 'RSVP & ucapan Natal dari tamu', 'Persembahan / donasi (opsional)'],
       },
@@ -109,7 +127,7 @@ window.UNDANGAN_CONFIG = {
         tamu: ['69-temu-kangen', '71-almamater'],
         fitur: [['70-syawal-modern', 'events'], ['68-ketupat-syawal', 'cover'], ['72-pohon-keluarga', 'countdown']],
         order: '71-almamater',
-        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['maps', 'Google Maps'], ['kilat', 'Proses Cepat']],
+        keunggulan: [['jam', 'Aktif 1 Tahun'], ['revisi', 'Bebas Revisi'], ['tamu', 'Nama Tamu Otomatis'], ['demo', 'Cek Demo Gratis'], ['kilat', 'Proses Cepat']],
         slug: 'reuni-smaga-2007',
         daftarFitur: ['Nama tamu otomatis di setiap link', 'Animasi pembuka khas tiap tema', 'Nama angkatan / keluarga / kantor', 'Hitung mundur menuju hari H', 'Rundown acara + Google Maps', 'Dress code & kontak panitia (WA)', 'RSVP & ucapan dari tamu', 'Iuran / donasi digital (opsional)'],
       },

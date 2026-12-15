@@ -1,0 +1,73 @@
+{
+  "nama": "Oh Baby",
+  "tagline": "Undangan baby shower / tujuh bulanan modern yang ceria: langit pastel berawan, ikatan balon kuning-mint-pink-biru, tali jemuran baju bayi mungil, botol susu, kereta bayi, bebek karet & tulisan bulat \"Oh Baby!\"",
+  "demo": "demo-oh-baby",
+  "musik": "/assets/music/aqiqah.mp3",
+  "acara": "Baby Shower",
+  "pasangan": true,
+  "slugAwal": "tujuhbulan",
+  "menu": {
+    "Mempelai": "Ayah & Bunda",
+    "Ucapan": "Ucapan",
+    "Hadiah": "Kado"
+  },
+  "terang": true,
+  "warna": {
+    "bg": "#fff8ec",
+    "bg2": "#bcd8f2",
+    "kertas": "#ffffff",
+    "aksen": "#e8869f",
+    "teks": "#3d3633",
+    "teksRedup": "#6e625c"
+  },
+  "font": {
+    "judul": "'Fredoka', 'Nunito', sans-serif",
+    "label": "'Fredoka', 'Nunito', sans-serif",
+    "serif": "'Nunito', sans-serif",
+    "url": "https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Caveat:wght@600;700&display=swap"
+  },
+  "layar": {
+    "utama": "cover",
+    "kolase": ["cover", "couple", "events", "countdown", "story", "rsvp", "gift", "wishes"],
+    "tampilan": [
+      ["cover", "Balon & Jemuran Bayi"],
+      ["couple", "Menanti Si Kecil"],
+      ["events", "Label Acara Pastel"],
+      ["rsvp", "Ikut Merayakan?"]
+    ],
+    "fitur": ["cover", "events", "countdown"]
+  },
+  "video": {
+    "sampul": 6200
+  },
+  "katalog": {
+    "judul": "Undangan Digital Baby Shower Tujuh Bulanan Modern Pastel Syukuran Kehamilan 7 Bulan Website Nama Tamu RSVP Musik Maps",
+    "pembuka": "Ceria, manis, dan penuh warna pastel. Saat undangan dibuka, ikatan balon kuning, mint, pink & biru melayang naik dari bawah layar membawa tali jemuran yang terbentang, baju bayi mungil bermunculan satu per satu di tali (bodysuit, kaus kaki, topi kupluk & slaber), lalu tulisan \"Oh Baby!\" memantul masuk disertai hujan konfeti. Cocok untuk baby shower maupun syukuran tujuh bulanan yang modern, dan setiap tamu disapa dengan namanya sendiri di label kado.",
+    "fitur": [
+      "Nama tamu otomatis di label kado",
+      "Animasi balon, jemuran baju bayi & konfeti",
+      "Usia kandungan & perkiraan lahir",
+      "Label acara pastel + Denah Lokasi (Maps)",
+      "Hitung mundur di dalam balon",
+      "Rangkaian acara: games, doa, potong kue",
+      "Dress code pastel & narahubung WhatsApp",
+      "RSVP \"Ikut Merayakan?\" + jumlah tamu",
+      "Kado untuk Si Kecil (opsional)"
+    ],
+    "pill": ["Nama Tamu Otomatis", "Baby Shower", "Tujuh Bulanan", "RSVP", "Musik", "Maps"],
+    "label": ["Unlimited Tamu", "Nama Tamu Otomatis", "RSVP & Ucapan", "Denah Lokasi", "Musik Latar"],
+    "kirimData": "Kirim nama calon Ayah & Bunda, panggilan si kecil, usia kandungan & perkiraan lahir, jadwal & alamat acara, rangkaian acara, dress code & narahubung lewat chat.",
+    "keunggulan": [["jam", "Aktif 1 Tahun"], ["revisi", "Bebas Revisi"], ["tamu", "Nama Tamu Otomatis"], ["kilat", "Proses Cepat"]],
+    "fasilitas": [
+      ["Request Musik", "Pakai lagu ceria pilihan Anda, tanpa biaya tambahan"],
+      ["Bebas Revisi", "Nama, jadwal, rangkaian acara & teks boleh direvisi sampai cocok sebelum disebar"],
+      ["Maks. 1×24 Jam Jadi", "Data lengkap hari ini, besok undangan siap dibagikan ke keluarga & sahabat"],
+      ["Nama Tamu Tanpa Batas", "Link bernama untuk setiap keluarga, sahabat & rekan kerja"],
+      ["Link Custom", "Alamat undangan memakai nama calon Ayah & Bunda"],
+      ["Aktif 1 Tahun", "Link tetap bisa dibuka 1 tahun sejak dikirim"],
+      ["Rekap Kehadiran", "Daftar tamu yang hadir, jumlah orang & doa untuk Bunda kami kirimkan"],
+      ["Template Pesan WA", "Teks undangan baby shower siap kirim ke grup, tinggal salin & tempel"]
+    ],
+    "catatan": "foto calon Ayah & Bunda boleh tidak dikirim: undangan tetap lengkap dengan ilustrasi balon, jemuran baju bayi & siluet calon Bunda seperti pada gambar."
+  }
+}

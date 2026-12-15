@@ -1,0 +1,63 @@
+{
+  "slug": "demo-mitoni-kencana",
+  "template": "80-mitoni-kencana",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "pria_nama": "Raden Bagus Wicaksono",
+  "pria_panggilan": "Bagus",
+  "pria_ortu": "",
+  "pria_foto": "",
+  "wanita_nama": "Ayu Laksmi Pratiwi",
+  "wanita_panggilan": "Laksmi",
+  "wanita_ortu": "",
+  "wanita_foto": "",
+  "anak_nama": "",
+  "anak_panggilan": "Dedek Bayi",
+  "anak_usia": "7 bulan",
+  "anak_keterangan": "Insyaallah April 2028",
+  "anak_angkatan": "Kehamilan pertama",
+  "anak_arti": "Ya Allah, jagalah ibu dan buah hati kami dalam kesehatan dan keselamatan. Lancarkanlah persalinannya kelak, jadikan ia anak yang sholeh/sholehah, berbakti kepada orang tua, dan membawa keberkahan bagi keluarga besar.",
+  "anak_foto": "",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "dress_code": "Batik atau kebaya, nuansa cokelat soga & hijau",
+  "narahubung": "Mbak Ratri · 0812-2734-5180",
+  "akad_judul": "Pengajian & Siraman Mitoni",
+  "akad_mulai": "2028-02-12 09:00",
+  "akad_selesai": "2028-02-12 11:30",
+  "akad_tempat": "Ndalem Wicaksanan",
+  "akad_alamat": "Jl. Kenari No. 18, Purwosari, Kec. Laweyan, Kota Surakarta",
+  "akad_maps": "",
+  "resepsi_judul": "Ramah Tamah",
+  "resepsi_mulai": "2028-02-12 11:30",
+  "resepsi_selesai": "2028-02-12 14:00",
+  "resepsi_tempat": "Pendapa Ndalem Wicaksanan",
+  "resepsi_alamat": "Jl. Kenari No. 18, Purwosari, Kec. Laweyan, Kota Surakarta",
+  "resepsi_maps": "",
+  "susunan_acara": "09.00|Pembukaan & Sambutan Keluarga\n09.15|Pembacaan QS. Maryam & QS. Yusuf\n10.00|Siraman oleh Tujuh Sesepuh\n10.30|Brojolan & Ganti Busana Tujuh Kali\n11.00|Dodol Dawet & Rujak\n11.30|Doa Bersama & Ramah Tamah",
+  "kutipan": "Dialah yang menciptakan kamu dari jiwa yang satu dan darinya Dia menciptakan pasangannya agar dia merasa senang kepadanya. Maka setelah dicampurinya, dia pun mengandung kandungan yang ringan. Kemudian ketika dia merasa berat, keduanya memohon kepada Allah, Tuhan mereka, \"Sungguh, jika Engkau memberi kami anak yang saleh, pastilah kami termasuk orang-orang yang bersyukur.\"",
+  "kutipan_sumber": "QS. Al-A'raf: 189",
+  "cerita": "Juni 2026|Awal Perjalanan|Kami resmi menjadi suami istri di hadapan keluarga besar di Surakarta, dengan doa sederhana: semoga rumah kecil kami kelak ramai oleh tawa anak-anak.\nJuli 2027|Kabar Bahagia|Dua garis merah di suatu pagi menjadi kado terindah. Bapak dan Ibu langsung menangis haru di ruang tengah.\nFebruari 2028|Tujuh Bulan Menanti|Kandungan Laksmi memasuki usia tujuh bulan. Kami ingin bersyukur bersama orang-orang tercinta sambil memohon doa untuk kelancaran persalinan.",
+  "jamuan": "Tumpeng Robyong|Rujak Buah Tujuh Rupa|Dawet Ayu Gula Jawa|Jenang Procot|Nasi Liwet Solo|Wedang Uwuh",
+  "galeri": "",
+  "rekening": "BCA|015-622-8471|Ayu Laksmi Pratiwi",
+  "alamat_kado": "",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Bude Sri & Pakde Harto",
+      "kehadiran": "Hadir",
+      "ucapan": "Alhamdulillah, Nduk. Semoga Laksmi dan dedek bayi selalu sehat, diberi kelancaran sampai hari persalinan, dan lahir dengan selamat. Bude sudah siapkan jarik untuk siramannya."
+    },
+    {
+      "nama": "Dimas & Anggun (Yogyakarta)",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah, Mas Bagus & Mbak Laksmi! Semoga kehamilannya dimudahkan, ibu tetap kuat dan bahagia, dan si kecil tumbuh sehat dalam kandungan. Sampai ketemu di Solo!"
+    },
+    {
+      "nama": "Teman Kantor Laksmi",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Doa terbaik untuk Laksmi dan calon buah hati. Semoga sehat selalu, persalinan lancar, dan dedek bayi menjadi penyejuk hati keluarga. Kami usahakan datang ya!"
+    }
+  ]
+}

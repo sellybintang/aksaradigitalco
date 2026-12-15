@@ -1,0 +1,62 @@
+{
+  "slug": "demo-doa-bunda",
+  "template": "81-doa-bunda",
+  "status": "aktif",
+  "aktif_sampai": "2027-12-31",
+  "pria_nama": "Muhammad Rizki Pratama",
+  "pria_panggilan": "Rizki",
+  "pria_ortu": "Bapak H. Ahmad Suryadi & Ibu Hj. Nur Aini",
+  "pria_foto": "",
+  "wanita_nama": "Aisyah Nurul Fitri",
+  "wanita_panggilan": "Aisyah",
+  "wanita_ortu": "Bapak Dedi Kurniawan & Ibu Siti Rahmawati",
+  "wanita_foto": "",
+  "anak_nama": "",
+  "anak_panggilan": "Dedek Bayi",
+  "anak_usia": "7 bulan",
+  "anak_keterangan": "Insyaallah lahir April 2028",
+  "anak_angkatan": "Kehamilan pertama",
+  "anak_arti": "Ya Allah, jadikanlah buah hati kami anak yang saleh/salehah, sehat jasmani dan rohani, berbakti kepada orang tua, dan cinta kepada Al-Qur'an. Mudahkanlah Bunda hingga hari persalinan tiba.",
+  "anak_lahir": "",
+  "anak_foto": "",
+  "foto_sampul": "",
+  "foto_berdua": "",
+  "dress_code": "Busana muslim warna pastel (sage / krem / dusty pink)",
+  "narahubung": "Teh Nadia · 0812-2345-6789",
+  "susunan_acara": "09.00|Pembukaan & Tilawah\n09.20|Pembacaan QS. Maryam & QS. Yusuf\n10.00|Tausiyah\n10.30|Doa Bersama\n11.00|Ramah Tamah",
+  "akad_judul": "Pengajian Tujuh Bulanan",
+  "akad_mulai": "2028-02-12 09:00",
+  "akad_selesai": "2028-02-12 11:00",
+  "akad_tempat": "Kediaman Keluarga Bapak Dedi Kurniawan",
+  "akad_alamat": "Jl. Cempaka Hijau No. 17, Kel. Antapani Kidul, Kec. Antapani, Kota Bandung, Jawa Barat",
+  "resepsi_judul": "Ramah Tamah",
+  "resepsi_mulai": "2028-02-12 11:00",
+  "resepsi_selesai": "2028-02-12 13:00",
+  "resepsi_tempat": "Kediaman Keluarga Bapak Dedi Kurniawan",
+  "resepsi_alamat": "Jl. Cempaka Hijau No. 17, Kel. Antapani Kidul, Kec. Antapani, Kota Bandung, Jawa Barat",
+  "kutipan": "\"…Jika Engkau memberi kami anak yang saleh, tentulah kami termasuk orang-orang yang bersyukur.\"",
+  "kutipan_sumber": "QS. Al-A'raf: 189",
+  "cerita": "Juni 2027|Kabar Bahagia|Dua garis kecil di pagi hari membuat kami bersujud syukur. Doa yang lama kami panjatkan akhirnya dijawab Allah.\nSeptember 2027|Detak Pertama|Untuk pertama kalinya kami mendengar detak jantung si kecil. Suara mungil itu menjadi penguat setiap langkah.\nFebruari 2028|Tujuh Bulan Penantian|Kini usia kandungan genap tujuh bulan. Kami ingin bersyukur bersama keluarga dan memohon doa untuk Bunda dan buah hati.",
+  "jamuan": "",
+  "galeri": "",
+  "rekening": "",
+  "alamat_kado": "",
+  "musik": "/assets/music/aqiqah.mp3",
+  "_ucapan": [
+    {
+      "nama": "Ibu Hj. Lilis & Keluarga",
+      "kehadiran": "Hadir",
+      "ucapan": "Barakallah, semoga Aisyah sehat selalu, dimudahkan sampai persalinan, dan dedek bayi lahir sempurna menjadi anak yang saleh/salehah. Aamiin."
+    },
+    {
+      "nama": "Teh Rina (Bekasi)",
+      "kehadiran": "Masih Ragu",
+      "ucapan": "Masyaallah, ikut bahagia! Semoga Bunda dan calon buah hati selalu dalam lindungan Allah. Doa terbaik dari kami sekeluarga."
+    },
+    {
+      "nama": "Keluarga Pak RT 05",
+      "kehadiran": "Hadir",
+      "ucapan": "Semoga kehamilannya lancar, ibu dan bayi sehat, dan kelak menjadi penyejuk mata bagi Mas Rizki dan Teh Aisyah. Insyaallah kami hadir."
+    }
+  ]
+}

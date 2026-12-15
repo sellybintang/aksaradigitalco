@@ -13,6 +13,7 @@ Data klien dipisah **per topik**, satu tab per topik, dengan nama kolom yang ses
 | **Wisuda** | Wisuda / Syukuran Kelulusan | AD049–AD054 |
 | **Reuni** | Reuni / Halal Bihalal | AD055–AD060 |
 | **Natal** | Perayaan Natal | AD061–AD067 |
+| **Tujuh Bulanan** | Tujuh Bulanan / Baby Shower | AD068–AD073 |
 
 Slug (alamat link) harus unik di semua tab. Website tidak perlu tahu tab mana: Apps Script mencari slug di semua tab
 dan menerjemahkan kolomnya (`TOPIK[..].peta` di `apps-script/Code.gs`). Topik baru = tambah satu entri `TOPIK` + temanya di `TEMA`.
@@ -239,3 +240,23 @@ topiknya dengan nama kolom yang sesuai.
 | `zona_waktu`, `jamuan`, `cerita`, `galeri` | opsional | |
 | `musik` | musik bawaan (sementara) atau link sendiri | |
 | `rekening` | opsional: tampil sebagai "Persembahan / Donasi" | |
+
+## Tab "Tujuh Bulanan" — Tujuh Bulanan / Baby Shower (AD068–AD073)
+
+| Kolom | Isi | Contoh |
+|---|---|---|
+| `slug`, `template`, `status`, `aktif_sampai` | sama seperti pernikahan | `tujuhbulan-fajar-nisa`, `AD068 · Mitoni Kencana` |
+| `ayah_*`, `ibu_*` | calon ayah & ibu (nama, panggilan, `_ortu` orang tua & foto opsional) | `Fajar Ramadhan`, `Nisa Rahmawati` |
+| `usia_kandungan` | opsional | `7 bulan` |
+| `perkiraan_lahir` | opsional | `Insyaallah Maret 2028` |
+| `kehamilan` | opsional | `Kehamilan pertama` |
+| `panggilan_bayi` | opsional: panggilan si kecil | `Dedek Bayi` |
+| `harapan` | opsional: doa / harapan orang tua | |
+| `foto_berdua` | opsional: foto calon ayah & ibu (kosong → ilustrasi) | |
+| `dress_code`, `narahubung` | opsional | `Pastel`, `Rina · 0812-3456-7890` |
+| `acara1_*`, `acara2_*` | acara utama & kedua (opsional) | `Pengajian Tujuh Bulanan`, `Siraman` |
+| `kutipan`, `kutipan_sumber` | opsional: doa / ayat | `QS. Al-A'raf: 189` |
+| `susunan_acara` | opsional: rangkaian acara, satu baris per acara `jam\|acara` | `09.00\|Pembacaan QS. Maryam` |
+| `zona_waktu`, `jamuan`, `cerita`, `galeri` | opsional | |
+| `musik` | musik bawaan (sementara) atau link sendiri | |
+| `rekening`, `alamat_kado` | opsional: tampil sebagai "Kado untuk Si Kecil" | |
