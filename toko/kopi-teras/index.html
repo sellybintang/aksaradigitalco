@@ -40,6 +40,12 @@
 <label>Nama<input name="nama" autocomplete="name" maxlength="60" required></label>
 <label>Nomor meja<input name="tanya" maxlength="160" required></label>
 <label>Catatan (boleh kosong)<textarea name="catatan" rows="2" maxlength="300"></textarea></label>
+<fieldset class="bayar"><legend>Cara bayar</legend>
+<label class="cara"><input type="radio" name="bayar" value="Bayar di kasir" checked>Bayar di kasir</label>
+<label class="cara"><input type="radio" name="bayar" value="QRIS" data-bukti>QRIS</label><div class="rinci"><img src="qris.svg" alt="Kode QRIS KOPI TERAS (CONTOH)" width="260" loading="lazy">
+<p>Simpan gambar ini, lalu buka dari galeri di aplikasi bank atau e-wallet. Pastikan penerimanya <b>KOPI TERAS (CONTOH)</b>.</p>
+<a class="simpan" href="qris.svg" download="QRIS KOPI TERAS (CONTOH).svg">Simpan gambar QRIS</a><p class="ket">Kirim bukti bayar di chat WhatsApp setelah pesanan terkirim.</p></div>
+</fieldset>
 <div class="tombol"><button type="button" id="batal">Kembali</button><button type="submit">Kirim lewat WhatsApp</button></div>
 </form>
 </dialog>

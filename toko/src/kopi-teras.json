@@ -15,6 +15,7 @@
   "aksi": "Pesan",
   "tanya": "Nomor meja",
   "ajakan": "Scan untuk lihat menu dan pesan",
+  "bayar": {"tempat":"Bayar di kasir","qris":{"gambar":"contoh-qris.svg","nama":"KOPI TERAS (CONTOH)"}},
   "kategori": [
     { "nama": "Kopi", "isi": [
       { "nama": "Kopi Susu Teras", "harga": 18000, "ket": "Espresso, susu segar, gula aren" },

@@ -15,6 +15,7 @@
   "aksi": "Booking",
   "tanya": "Hari dan jam datang",
   "ajakan": "Scan untuk lihat harga dan booking",
+  "bayar": {"tempat":"Bayar di tempat","qris":{"gambar":"contoh-qris.svg","nama":"PANGKAS JAYA (CONTOH)"},"rekening":[{"bank":"Bank Contoh","nomor":"0000000000","nama":"Pangkas Jaya (contoh)"}]},
   "kategori": [
     { "nama": "Rambut", "isi": [
       { "nama": "Potong dewasa", "harga": 35000, "ket": "Termasuk keramas dan pijat singkat" },

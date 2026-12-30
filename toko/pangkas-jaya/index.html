@@ -39,6 +39,13 @@
 <label>Nama<input name="nama" autocomplete="name" maxlength="60" required></label>
 <label>Hari dan jam datang<input name="tanya" maxlength="160" required></label>
 <label>Catatan (boleh kosong)<textarea name="catatan" rows="2" maxlength="300"></textarea></label>
+<fieldset class="bayar"><legend>Cara bayar</legend>
+<label class="cara"><input type="radio" name="bayar" value="Bayar di tempat" checked>Bayar di tempat</label>
+<label class="cara"><input type="radio" name="bayar" value="QRIS" data-bukti>QRIS</label><div class="rinci"><img src="qris.svg" alt="Kode QRIS PANGKAS JAYA (CONTOH)" width="260" loading="lazy">
+<p>Simpan gambar ini, lalu buka dari galeri di aplikasi bank atau e-wallet. Pastikan penerimanya <b>PANGKAS JAYA (CONTOH)</b>.</p>
+<a class="simpan" href="qris.svg" download="QRIS PANGKAS JAYA (CONTOH).svg">Simpan gambar QRIS</a><p class="ket">Kirim bukti bayar di chat WhatsApp setelah pesanan terkirim.</p></div>
+<label class="cara"><input type="radio" name="bayar" value="Transfer bank" data-bukti>Transfer bank</label><div class="rinci"><div class="rek"><p>Bank Contoh<br><b>0000000000</b><br>a.n. Pangkas Jaya (contoh)</p><button type="button" data-salin="0000000000" aria-label="Salin nomor rekening Bank Contoh">Salin</button></div><p class="ket">Kirim bukti bayar di chat WhatsApp setelah pesanan terkirim.</p></div>
+</fieldset>
 <div class="tombol"><button type="button" id="batal">Kembali</button><button type="submit">Kirim lewat WhatsApp</button></div>
 </form>
 </dialog>
