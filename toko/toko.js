@@ -83,6 +83,19 @@
   $('#batal').addEventListener('click', () => dialog.close());
   dialog.addEventListener('click', (e) => { if (e.target === dialog) dialog.close(); });
 
+  $('#kirim').addEventListener('click', async (e) => {
+    const b = e.target.closest('[data-salin]');
+    if (!b) return;
+    try {
+      await navigator.clipboard.writeText(b.dataset.salin);
+      b.textContent = 'Tersalin';
+    } catch { // peramban menolak: pilih nomornya supaya bisa disalin manual
+      getSelection().selectAllChildren(b.closest('.rek').querySelector('b'));
+      b.textContent = 'Tekan lama nomor';
+    }
+    setTimeout(() => { b.textContent = 'Salin'; }, 2500);
+  });
+
   $('#kirim').addEventListener('submit', (e) => {
     e.preventDefault();
     const f = new FormData(e.target);
@@ -92,6 +105,7 @@
       '', 'Perkiraan total: ' + rp(total()), '',
       'Nama: ' + f.get('nama').trim(), T.tanya + ': ' + f.get('tanya').trim(),
     ];
+    if (f.get('bayar')) baris.push('Cara bayar: ' + f.get('bayar') + (e.target.querySelector('[data-bukti]:checked') ? ' (bukti saya kirim di chat ini)' : ''));
     if (f.get('catatan').trim()) baris.push('Catatan: ' + f.get('catatan').trim());
     // Tanpa nomor (halaman contoh), WhatsApp meminta pengunjung memilih kontak sendiri.
     location.href = 'https://wa.me/' + T.wa + '?text=' + encodeURIComponent(baris.join('\n'));

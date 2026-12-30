@@ -33,7 +33,33 @@ function periksa(slug, t) {
   for (const h of HARI) if (!/^((?:[01]\d|2[0-3])\.[0-5]\d-(?:[01]\d|2[0-3])\.[0-5]\d|tutup)$/.test((t.jam || {})[h] || '')) salah.push(`jam ${h} harus seperti "08.00-21.00" atau "tutup"`);
   if (!Array.isArray(t.kategori) || !t.kategori.length) salah.push('"kategori" kosong');
   for (const k of t.kategori || []) for (const b of k.isi || []) if (!b.nama || !Number.isInteger(b.harga) || b.harga < 0) salah.push(`harga "${b.nama || '?'}" harus angka bulat tanpa titik`);
+  const y = t.bayar;
+  if (y) {
+    if (!y.tempat && !y.qris && !(y.rekening || []).length) salah.push('"bayar" harus berisi "tempat", "qris", atau "rekening"');
+    if (y.qris) {
+      if (!/^[\w-]+\.(png|jpe?g|webp|svg)$/i.test(y.qris.gambar || '')) salah.push('"qris.gambar" harus nama file gambar, contoh "nama-toko-qris.png"');
+      else if (!fs.existsSync(path.join(SRC, y.qris.gambar))) salah.push(`gambar QRIS toko/src/${y.qris.gambar} tidak ditemukan`);
+      if (!y.qris.nama) salah.push('"qris.nama" (nama penerima yang muncul saat QRIS dipindai) kosong');
+    }
+    for (const r of y.rekening || []) if (!r.bank || !r.nama || !/^\d{6,20}$/.test(r.nomor || '')) salah.push(`rekening "${r.bank || '?'}" harus punya bank, nama pemilik, dan nomor berupa angka tanpa spasi`);
+  }
   if (salah.length) throw new Error(`${slug}.json:\n  - ` + salah.join('\n  - '));
+}
+
+const qrisFile = (t) => 'qris' + path.extname(t.bayar.qris.gambar).toLowerCase();
+function bayar(t) {
+  const y = t.bayar;
+  if (!y) return '';
+  const pilihan = [];
+  if (y.tempat) pilihan.push([y.tempat, '']);
+  if (y.qris) pilihan.push(['QRIS', `<img src="${qrisFile(t)}" alt="Kode QRIS ${esc(y.qris.nama)}" width="260" loading="lazy">
+<p>Simpan gambar ini, lalu buka dari galeri di aplikasi bank atau e-wallet. Pastikan penerimanya <b>${esc(y.qris.nama)}</b>.</p>
+<a class="simpan" href="${qrisFile(t)}" download="${esc('QRIS ' + y.qris.nama + path.extname(qrisFile(t)))}">Simpan gambar QRIS</a>`]);
+  if ((y.rekening || []).length) pilihan.push(['Transfer bank', y.rekening.map((r) => `<div class="rek"><p>${esc(r.bank)}<br><b>${esc(r.nomor)}</b><br>a.n. ${esc(r.nama)}</p><button type="button" data-salin="${esc(r.nomor)}" aria-label="Salin nomor rekening ${esc(r.bank)}">Salin</button></div>`).join('')]);
+  return `<fieldset class="bayar"><legend>Cara bayar</legend>
+${pilihan.map(([l, isi], n) => `<label class="cara"><input type="radio" name="bayar" value="${esc(l)}"${isi && !y.catatan ? ' data-bukti' : ''}${n ? '' : ' checked'}>${esc(l)}</label>${isi ? `<div class="rinci">${isi}<p class="ket">${esc(y.catatan || 'Kirim bukti bayar di chat WhatsApp setelah pesanan terkirim.')}</p></div>` : ''}`).join('\n')}
+</fieldset>
+`;
 }
 
 function halaman(t) {
@@ -86,7 +112,7 @@ ${t.kategori.map((k, n) => `<section id="${id(n)}"><h2>${esc(k.nama)}</h2><ul>${
 <label>Nama<input name="nama" autocomplete="name" maxlength="60" required></label>
 <label>${esc(t.tanya)}<input name="tanya" maxlength="160" required></label>
 <label>Catatan (boleh kosong)<textarea name="catatan" rows="2" maxlength="300"></textarea></label>
-<div class="tombol"><button type="button" id="batal">Kembali</button><button type="submit">Kirim lewat WhatsApp</button></div>
+${bayar(t)}<div class="tombol"><button type="button" id="batal">Kembali</button><button type="submit">Kirim lewat WhatsApp</button></div>
 </form>
 </dialog>
 <script type="application/json" id="data-toko">${data}</script>
@@ -144,6 +170,7 @@ for (const slug of minta.length ? minta : semua) {
     const alamat = `${SITUS}/toko/${slug}/`;
     fs.mkdirSync(path.join(ROOT, 'toko', slug), { recursive: true });
     fs.writeFileSync(path.join(ROOT, 'toko', slug, 'index.html'), halaman(t));
+    if (t.bayar && t.bayar.qris) fs.copyFileSync(path.join(SRC, t.bayar.qris.gambar), path.join(ROOT, 'toko', slug, qrisFile(t)));
     if (buatStand) cetak(slug, stand(t, alamat));
     console.log(`✓ ${slug}  ${alamat}${buatStand ? '  + stand QR' : ''}`);
   } catch (e) { gagal++; console.error('✗ ' + e.message); }

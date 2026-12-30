@@ -6,10 +6,11 @@ Satu stand akrilik A6 dengan QR. Pelanggan memindai, melihat daftar harga, memil
 
 - Halaman toko: daftar harga, status buka/tutup otomatis, petunjuk arah, Instagram, dan link ulasan
 - Pesanan masuk rapi ke WhatsApp toko, lengkap dengan perkiraan total
+- Pilihan cara bayar: di tempat, QRIS toko, atau transfer ke rekening toko
 - Stand akrilik A6 siap pajang
 - Perubahan harga dan menu tanpa mencetak ulang QR
 
-Belum termasuk: pembayaran online, QRIS, foto menu, dan stok otomatis. QRIS tetap dipajang terpisah oleh toko.
+Belum termasuk: pembayaran otomatis, foto menu, dan stok otomatis. Uang langsung masuk ke toko, dan **toko mengecek sendiri** apakah pembayaran sudah diterima.
 
 ## Membuat toko baru
 
@@ -20,12 +21,31 @@ Belum termasuk: pembayaran online, QRIS, foto menu, dan stok otomatis. QRIS teta
    - `wa`: diawali 62, contoh `6281234567890`
    - `harga`: angka tanpa titik, contoh `18000`
    - barang kosong: tambahkan `"habis": true`
+   - cara bayar: isi bagian `bayar` (lihat "Cara bayar" di bawah), atau hapus kalau tidak dipakai
 4. Jalankan `node tools/toko.js <nama-toko>`. Data yang salah akan ditolak dengan penjelasannya.
 5. Push ke `main`, lalu buka alamat halamannya di HP.
 6. Kirim `output/stand-qr/<nama-toko>.pdf` ke percetakan.
 7. Sebelum dikirim ke pembeli, **pindai stand yang sudah jadi** dan coba kirim satu pesanan.
 
 Untuk mengubah harga: edit file JSON, ulangi langkah 4 dan 5. QR tidak berubah.
+
+## Cara bayar
+
+```json
+"bayar": {
+  "tempat": "Bayar di kasir",
+  "qris": { "gambar": "nama-toko-qris.png", "nama": "NAMA PENERIMA QRIS" },
+  "rekening": [ { "bank": "BCA", "nomor": "1234567890", "nama": "Nama Pemilik" } ],
+  "catatan": "Transfer setelah total kami konfirmasi."
+}
+```
+
+- Isi hanya yang dipakai toko. `catatan` boleh dihapus.
+- Simpan gambar QRIS di `toko/src/`. Minta file asli dari pemilik toko, bukan foto miring, dan potong sampai kodenya terlihat jelas.
+- `qris.nama` harus sama persis dengan nama yang muncul saat QRIS dipindai, karena pelanggan diminta mencocokkannya.
+- QRIS dan rekening harus **milik toko itu sendiri**. Jangan pakai milikmu.
+- **Sebelum tayang:** pindai QRIS dari halaman dan cocokkan nama penerimanya. Minta pemilik toko memeriksa ulang nomor rekening. Salah satu angka berarti uang masuk ke orang lain.
+- Ubah QRIS atau rekening hanya atas permintaan pemilik toko lewat nomor yang terdaftar.
 
 ## Pesan untuk percetakan
 
@@ -58,6 +78,9 @@ Link Google Maps:
 Instagram (kalau ada):
 Jam buka tiap hari:
 Daftar menu/layanan dan harga (boleh foto):
+Cara bayar (di tempat / QRIS / transfer):
+Gambar QRIS dan nama penerimanya (kalau dipakai):
+Bank, nomor rekening, dan nama pemilik (kalau dipakai):
 Pilihan gaya: hijau / biru / hitam
 ```
 

@@ -79,6 +79,18 @@ dialog li, .jumlah { display: flex; justify-content: space-between; gap: 16px; p
 .jumlah { font-weight: 700; border-top: 1px solid var(--garis); margin: 6px 0 14px; padding-top: 12px; }
 label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 12px; }
 label input, label textarea { display: block; width: 100%; min-height: 48px; margin-top: 5px; padding: 11px 13px; border: 1.5px solid var(--redup); border-radius: var(--lengkung); background: transparent; font-weight: 400; font-size: 16px; }
+.bayar { margin: 0 0 16px; padding: 0; border: 0; min-width: 0; }
+.bayar legend { padding: 0; font-weight: 600; font-size: 15px; }
+.bayar .cara { display: flex; align-items: center; gap: 12px; min-height: 48px; margin: 0; border-bottom: 1px solid var(--garis); font-size: 16px; font-weight: 400; cursor: pointer; }
+.bayar .cara:has(:checked) { font-weight: 600; }
+.bayar .cara input { flex: none; width: 20px; height: 20px; min-height: 0; margin: 0; accent-color: var(--utama); }
+.rinci { display: none; padding: 14px 0; border-bottom: 1px solid var(--garis); }
+.cara:has(:checked) + .rinci { display: block; }
+.rinci img { display: block; width: min(260px, 100%); height: auto; margin: 0 auto 12px; background: #fff; border-radius: 8px; }
+.simpan, .rek button { display: inline-flex; align-items: center; justify-content: center; min-height: 44px; padding: 0 16px; border: 1.5px solid var(--utama); border-radius: var(--lengkung); background: none; font-weight: 600; font-size: 15px; text-decoration: none; cursor: pointer; }
+.simpan { margin: 10px 0; }
+.rek { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding-bottom: 12px; }
+.rek b { font-size: 19px; font-variant-numeric: tabular-nums; user-select: all; }
 .tombol { display: grid; grid-template-columns: auto 1fr; gap: 10px; }
 .tombol button { min-height: 52px; padding: 0 18px; border-radius: var(--lengkung); border: 1.5px solid var(--garis); background: none; font-weight: 700; cursor: pointer; }
 .tombol [type=submit] { background: var(--utama); color: var(--di-utama); border-color: var(--utama); }
