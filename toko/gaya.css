@@ -1,0 +1,86 @@
+/* Halaman toko. Tiga gaya: blirik (enamel hijau), kotak (kain gingham), pangkas (tiang barbershop). */
+:root { color-scheme: light; --latar: #fff; --teks: #17231d; --redup: #55635b; --garis: #dbe3de; --utama: #14573a; --di-utama: #fff; --kepala: #14573a; --di-kepala: #fff; --lunak: #eaf3ee; --judul: 'Gabarito'; --lengkung: 12px; }
+.g-kotak { --teks: #14264a; --redup: #52617f; --garis: #d5dfef; --utama: #1d4fa8; --kepala: #dfeafb; --di-kepala: #14264a; --lunak: #edf3fc; --judul: 'Baloo 2'; --lengkung: 18px; }
+.g-pangkas { color-scheme: dark; --latar: #141416; --teks: #f3f2ef; --redup: #aaa9a5; --garis: #35353a; --utama: #f3f2ef; --di-utama: #141416; --kepala: #141416; --di-kepala: #f3f2ef; --lunak: #212125; --judul: 'Big Shoulders Display'; --lengkung: 3px; }
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--latar); color: var(--teks); font: 400 16px/1.5 'Figtree', system-ui, sans-serif; }
+body.ada-bar { padding-bottom: calc(84px + env(safe-area-inset-bottom)); }
+.lebar { max-width: 620px; margin: 0 auto; padding-inline: 20px; }
+h1, h2, h3, p, ul, table { margin: 0; }
+h1, h2 { font-family: var(--judul), 'Figtree', sans-serif; text-wrap: balance; }
+ul { padding: 0; list-style: none; }
+a { color: inherit; }
+button, input, textarea { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--utama); outline-offset: 2px; }
+.contoh { background: #ffe27a; color: #2b2300; text-align: center; font-size: 14px; padding: 8px 20px; }
+
+/* Kepala */
+.kepala { position: relative; background: var(--kepala); color: var(--di-kepala); padding: 40px 0 30px; }
+.kepala :focus-visible { outline-color: currentColor; }
+.g-blirik .kepala { background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160' fill='%23fff'%3E%3Cellipse cx='48' cy='36' rx='0.5' ry='0.5'/%3E%3Cellipse cx='118' cy='119' rx='1.0' ry='0.9'/%3E%3Cellipse cx='128' cy='41' rx='1.6' ry='1.3'/%3E%3Cellipse cx='12' cy='108' rx='1.8' ry='1.5'/%3E%3Cellipse cx='23' cy='82' rx='2.4' ry='2.5'/%3E%3Cellipse cx='92' cy='143' rx='1.7' ry='1.8'/%3E%3Cellipse cx='131' cy='55' rx='0.8' ry='0.5'/%3E%3Cellipse cx='49' cy='146' rx='0.8' ry='0.7'/%3E%3Cellipse cx='13' cy='46' rx='2.2' ry='1.9'/%3E%3Cellipse cx='33' cy='142' rx='1.1' ry='0.7'/%3E%3Cellipse cx='105' cy='145' rx='0.8' ry='0.7'/%3E%3Cellipse cx='47' cy='59' rx='0.7' ry='0.6'/%3E%3Cellipse cx='97' cy='39' rx='1.0' ry='1.1'/%3E%3Cellipse cx='101' cy='100' rx='1.5' ry='1.3'/%3E%3Cellipse cx='147' cy='64' rx='1.4' ry='1.3'/%3E%3Cellipse cx='57' cy='54' rx='0.9' ry='0.7'/%3E%3Cellipse cx='21' cy='129' rx='2.3' ry='1.5'/%3E%3Cellipse cx='16' cy='155' rx='0.7' ry='0.5'/%3E%3Cellipse cx='73' cy='94' rx='0.7' ry='0.5'/%3E%3Cellipse cx='139' cy='139' rx='2.6' ry='2.7'/%3E%3Cellipse cx='6' cy='42' rx='1.0' ry='0.6'/%3E%3Cellipse cx='39' cy='117' rx='0.5' ry='0.4'/%3E%3Cellipse cx='138' cy='40' rx='0.9' ry='0.7'/%3E%3Cellipse cx='78' cy='4' rx='0.8' ry='0.8'/%3E%3Cellipse cx='7' cy='141' rx='2.0' ry='1.4'/%3E%3Cellipse cx='107' cy='44' rx='1.9' ry='1.4'/%3E%3Cellipse cx='12' cy='121' rx='0.8' ry='0.8'/%3E%3Cellipse cx='9' cy='21' rx='1.4' ry='1.5'/%3E%3Cellipse cx='140' cy='10' rx='0.7' ry='0.7'/%3E%3Cellipse cx='149' cy='120' rx='2.7' ry='2.2'/%3E%3Cellipse cx='138' cy='65' rx='1.0' ry='0.7'/%3E%3Cellipse cx='89' cy='57' rx='1.4' ry='1.3'/%3E%3Cellipse cx='114' cy='68' rx='1.1' ry='0.8'/%3E%3Cellipse cx='155' cy='100' rx='1.3' ry='1.3'/%3E%3Cellipse cx='102' cy='25' rx='1.0' ry='0.8'/%3E%3Cellipse cx='148' cy='77' rx='1.6' ry='1.1'/%3E%3Cellipse cx='105' cy='83' rx='0.7' ry='0.6'/%3E%3Cellipse cx='59' cy='118' rx='1.5' ry='0.9'/%3E%3Cellipse cx='35' cy='114' rx='0.9' ry='0.7'/%3E%3Cellipse cx='69' cy='15' rx='0.9' ry='0.9'/%3E%3Cellipse cx='142' cy='107' rx='2.5' ry='2.7'/%3E%3Cellipse cx='95' cy='114' rx='0.5' ry='0.5'/%3E%3Cellipse cx='16' cy='20' rx='0.5' ry='0.3'/%3E%3Cellipse cx='148' cy='33' rx='0.5' ry='0.3'/%3E%3Cellipse cx='41' cy='73' rx='0.9' ry='1.0'/%3E%3Cellipse cx='122' cy='64' rx='1.2' ry='1.0'/%3E%3C/svg%3E"); border-bottom: 7px solid #0b2f20; }
+.g-blirik .kepala .lebar > * { position: relative; }
+.g-blirik .papan { background: var(--kepala); border-radius: 14px; padding: 18px 20px; margin-inline: -8px; }
+.g-kotak .kepala { background-image: linear-gradient(90deg, #a9c7f280 50%, transparent 50%), linear-gradient(#a9c7f280 50%, transparent 50%); background-size: 36px 36px; }
+.g-kotak .papan { background: #fff; border-radius: 18px; padding: 20px; border: 2px dashed #9db8e2; }
+.g-pangkas .kepala { padding-top: 58px; }
+.g-pangkas .kepala::before { content: ''; position: absolute; inset: 0 0 auto; height: 22px; background: repeating-linear-gradient(115deg, #c62f34 0 22px, #f3f2ef 22px 44px, #2c56a5 44px 66px, #f3f2ef 66px 88px); }
+.jenis { font-size: 15px; }
+h1 { font-size: clamp(40px, 12vw, 60px); line-height: 1; font-weight: 800; margin: 4px 0 10px; overflow-wrap: break-word; }
+.g-pangkas h1 { font-size: clamp(58px, 18vw, 92px); line-height: .88; font-weight: 900; }
+.sapaan { font-size: 17px; }
+#status { display: inline-flex; align-items: center; gap: 8px; margin-top: 14px; font-weight: 600; }
+#status::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: #e5534b; }
+#status[data-buka=true]::before { background: #35c46f; }
+
+.tautan { display: flex; flex-wrap: wrap; gap: 8px; padding-block: 18px 6px; }
+.tautan a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border: 1px solid var(--garis); border-radius: var(--lengkung); text-decoration: none; font-weight: 600; font-size: 15px; }
+.tautan a:hover { background: var(--lunak); }
+
+/* Daftar */
+.pilah { position: sticky; top: 0; z-index: 2; background: var(--latar); border-bottom: 1px solid var(--garis); }
+.pilah .lebar { display: flex; gap: 22px; overflow-x: auto; scrollbar-width: none; }
+.pilah a { flex: none; display: flex; align-items: center; min-height: 50px; font-weight: 600; text-decoration: none; }
+.pilah a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.isi section { padding-top: 26px; scroll-margin-top: 50px; }
+.isi h2 { font-size: 27px; line-height: 1.15; font-weight: 700; }
+.g-pangkas .isi h2 { font-size: 36px; font-weight: 800; }
+.isi li { display: grid; grid-template-columns: 1fr auto; gap: 4px 16px; align-items: center; padding: 15px 0; border-bottom: 1px solid var(--garis); }
+.isi h3 { font-size: 17px; font-weight: 600; line-height: 1.3; }
+.ket { color: var(--redup); font-size: 15px; }
+.harga { font-variant-numeric: tabular-nums; margin-top: 3px; }
+.harga small { font-size: 15px; color: var(--redup); }
+.atur { display: flex; align-items: center; }
+.atur button { width: 44px; height: 44px; border: 1.5px solid var(--utama); border-radius: var(--lengkung); background: none; font-size: 23px; line-height: 1; cursor: pointer; touch-action: manipulation; }
+.atur [data-ubah='1'] { background: var(--utama); color: var(--di-utama); }
+.atur output { min-width: 34px; text-align: center; font-weight: 700; font-variant-numeric: tabular-nums; }
+.isi li:not(.ada) :is(output, [data-ubah='-1']) { display: none; }
+.habis h3, .habis .harga { color: var(--redup); }
+.habis > span { font-size: 15px; color: var(--redup); }
+
+/* Info toko */
+.info { padding-block: 40px 44px; }
+.info h2 { font-size: 27px; font-weight: 700; }
+.info p { margin: 6px 0 18px; }
+.jam { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+.jam th, .jam td { padding: 7px 0; text-align: left; font-weight: 400; text-transform: capitalize; }
+.jam td { text-align: right; }
+.jam .kini :is(th, td) { font-weight: 700; }
+
+/* Bar & ringkasan */
+#bar { position: fixed; z-index: 3; left: 50%; translate: -50% 0; bottom: calc(14px + env(safe-area-inset-bottom)); width: min(580px, calc(100% - 28px)); min-height: 58px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; gap: 14px; border: 0; border-radius: var(--lengkung); background: var(--utama); color: var(--di-utama); font-weight: 700; cursor: pointer; box-shadow: 0 6px 22px #0004; }
+#bar[hidden] { display: none; }
+#bar-total { font-variant-numeric: tabular-nums; }
+dialog { width: min(560px, 100%); max-width: 100%; max-height: 92dvh; margin: auto auto 0; padding: 24px 20px calc(20px + env(safe-area-inset-bottom)); border: 0; border-radius: 20px 20px 0 0; background: var(--latar); color: var(--teks); }
+dialog::backdrop { background: #000a; }
+dialog h2 { font-size: 29px; margin-bottom: 8px; }
+dialog li, .jumlah { display: flex; justify-content: space-between; gap: 16px; padding: 6px 0; font-variant-numeric: tabular-nums; }
+.jumlah { font-weight: 700; border-top: 1px solid var(--garis); margin: 6px 0 14px; padding-top: 12px; }
+label { display: block; font-weight: 600; font-size: 15px; margin-bottom: 12px; }
+label input, label textarea { display: block; width: 100%; min-height: 48px; margin-top: 5px; padding: 11px 13px; border: 1.5px solid var(--redup); border-radius: var(--lengkung); background: transparent; font-weight: 400; font-size: 16px; }
+.tombol { display: grid; grid-template-columns: auto 1fr; gap: 10px; }
+.tombol button { min-height: 52px; padding: 0 18px; border-radius: var(--lengkung); border: 1.5px solid var(--garis); background: none; font-weight: 700; cursor: pointer; }
+.tombol [type=submit] { background: var(--utama); color: var(--di-utama); border-color: var(--utama); }
+@media (min-width: 700px) { dialog { margin: auto; border-radius: 20px; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }

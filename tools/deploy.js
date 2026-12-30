@@ -11,7 +11,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, '.dist');
 const PROJECT = process.env.CF_PROJECT || 'aksaradigitalco';
-const IKUT = ['index.html', 'config.js', 'core', 'themes', 'assets', 'demo-data'];
+const IKUT = ['index.html', 'config.js', 'core', 'themes', 'assets', 'demo-data', 'toko'];
 // folder sumber/olahan yang tidak perlu dipublikasi
 const LEWATI = (rel) => /(^|\/)src(\/|$)/.test(rel) || /(^|\/)(Thumbs\.db|\.DS_Store)$/.test(rel) || /\.(psd|ai|wav)$/i.test(rel);
 
