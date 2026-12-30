@@ -65,13 +65,6 @@ Mau lihat contohnya dulu? Ketik CONTOH di chat.
 | 1 stand + halaman 1 tahun | Rp89.000 |
 | 2 stand + halaman 1 tahun | Rp139.000 |
 
-Perkiraan sisa per pesanan, dengan modal stand Rp35.000, kemasan Rp3.000, dan biaya Shopee 15%. **Ketiganya asumsi**, jadi hitung ulang setelah ada harga percetakan:
-
-- 1 stand: 89.000 - 13.350 - 35.000 - 3.000 = **Rp37.650**
-- 2 stand: 139.000 - 20.850 - 70.000 - 3.000 = **Rp45.150**
-
-Jangan ikutkan produk ini ke voucher atau kampanye yang memotong harga di bawah Rp79.000.
-
 ## Isian lain
 
 - **Kategori:** cari "stand akrilik" atau "display menu", lalu pilih kategori barang fisik yang disarankan Shopee.

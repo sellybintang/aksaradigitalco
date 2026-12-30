@@ -61,9 +61,8 @@ File PDF sudah siap, ukuran 11,1 x 15,4 cm termasuk bleed 3 mm.
 |---|---|
 | Harga jual uji | Rp89.000, termasuk halaman 1 tahun |
 | Perpanjangan | Rp49.000/tahun |
-| Modal stand maksimal | Rp35.000 |
 
-Kalau modal stand di atas Rp35.000, naikkan harga jual. Sampaikan biaya perpanjangan **sebelum** pembeli membayar.
+Sampaikan biaya perpanjangan **sebelum** pembeli membayar.
 
 ## Formulir data pembeli
 
