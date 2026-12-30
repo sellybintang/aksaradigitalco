@@ -2,6 +2,7 @@
 //   node tools/toko.js                 (semua toko, halaman saja)
 //   node tools/toko.js kopi-teras      (satu toko, halaman + stand QR)
 //   node tools/toko.js --stand         (semua toko, halaman + stand QR)
+//   node tools/toko.js --foto          (gambar stand untuk foto produk: QR contoh, tanpa alamat web)
 // Hasil: toko/<slug>/index.html  dan  output/stand-qr/<slug>.pdf / .png
 // Alamat situs di QR: ubah SITUS di bawah, atau SITUS=https://domainku.com node tools/toko.js
 const fs = require('fs');
@@ -13,7 +14,8 @@ const qrcode = require('./vendor/qrcode-generator.js');
 
 const ROOT = path.resolve(__dirname, '..');
 const SRC = path.join(ROOT, 'toko', 'src');
-const HASIL = path.join(ROOT, 'output', 'stand-qr');
+const FOTO = process.argv.includes('--foto');
+const HASIL = path.join(ROOT, 'output', 'stand-qr', FOTO ? 'foto' : '');
 const SITUS = (process.env.SITUS || 'https://aksaradigitalco.pages.dev').replace(/\/+$/, '');
 const HARI = ['senin', 'selasa', 'rabu', 'kamis', 'jumat', 'sabtu', 'minggu'];
 const FONT = { blirik: 'Gabarito:wght@700;800', kotak: 'Baloo+2:wght@700;800', pangkas: 'Big+Shoulders+Display:wght@800;900' };
@@ -125,7 +127,7 @@ ${bayar(t)}<div class="tombol"><button type="button" id="batal">Kembali</button>
 // Stand A6 (105x148 mm) + bleed 3 mm tiap sisi = 111x154 mm.
 function stand(t, alamat) {
   const qr = qrcode(0, 'Q'); // koreksi galat 25%: tetap terbaca walau tergores
-  qr.addData(alamat); qr.make();
+  qr.addData(FOTO ? 'Contoh stand QR. Ini bukan QR toko sungguhan.' : alamat); qr.make();
   const n = qr.getModuleCount();
   let d = '';
   for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (qr.isDark(r, c)) d += `M${c + 4} ${r + 4}h1v1h-1z`;
@@ -141,7 +143,7 @@ body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
 h1, .g-pangkas h1 { font-size: ${ukuran}mm; line-height: 1; margin: 0; } .g-pangkas h1 { font-size: ${ukuran * 1.35}mm; }
 .qr { flex: 1; min-height: 0; display: flex; align-items: center; } .qr svg { display: block; width: 72mm; height: 72mm; border-radius: 3mm; }
 .ajak { font: 700 5.4mm/1.2 'Figtree', sans-serif; text-wrap: balance; } .url { font: 400 2.9mm/1.3 'Figtree', sans-serif; margin-top: 1.6mm; overflow-wrap: anywhere; }
-</style></head><body class="g-${t.gaya}"><div class="kepala"><div class="papan"><h1>${esc(t.nama)}</h1></div><div class="qr">${svg}</div><div class="papan"><p class="ajak">${esc(t.ajakan)}</p><p class="url">${esc(alamat.replace(/^https:\/\//, ''))}</p></div></div></body></html>`;
+</style></head><body class="g-${t.gaya}"><div class="kepala"><div class="papan"><h1>${esc(t.nama)}</h1></div><div class="qr">${svg}</div><div class="papan"><p class="ajak">${esc(t.ajakan)}</p>${FOTO ? '' : `<p class="url">${esc(alamat.replace(/^https:\/\//, ''))}</p>`}</div></div></body></html>`;
 }
 
 const CHROME = [process.env.BROWSER, 'C:/Program Files/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Google/Chrome/Application/chrome.exe', 'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe', '/usr/bin/google-chrome'].find((p) => p && fs.existsSync(p));
@@ -160,7 +162,7 @@ function cetak(slug, html) {
 }
 
 const minta = process.argv.slice(2).filter((a) => !a.startsWith('--'));
-const buatStand = minta.length > 0 || process.argv.includes('--stand');
+const buatStand = minta.length > 0 || process.argv.includes('--stand') || FOTO;
 const semua = fs.readdirSync(SRC).filter((f) => f.endsWith('.json')).map((f) => f.slice(0, -5));
 let gagal = 0;
 for (const slug of minta.length ? minta : semua) {

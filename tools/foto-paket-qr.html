@@ -1,0 +1,69 @@
+<!doctype html><html lang="id"><head><meta charset="utf-8"><title>Foto Paket QR</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gabarito:wght@600;700;800&family=Figtree:wght@400;600;700&display=swap">
+<style>
+* { box-sizing: border-box; margin: 0; }
+body { width: 1080px; height: 1080px; overflow: hidden; background: #ffcf3a; color: #1b1a16; font: 600 32px/1.3 'Figtree', sans-serif; }
+section { position: absolute; inset: 0; padding: 60px; display: none; }
+h1 { font: 800 84px/.98 'Gabarito', sans-serif; letter-spacing: -.01em; text-wrap: balance; }
+h1.kecil { font-size: 70px; }
+.sub { font-size: 34px; margin-top: 16px; }
+.meja { position: absolute; left: 0; right: 0; bottom: 0; height: 250px; background: #e9ae12; }
+/* stand akrilik A6: gambar dipotong bleed 3 mm */
+.stand { position: absolute; width: 420px; aspect-ratio: 105/148; border-radius: 12px; overflow: hidden; outline: 9px solid #ffffffa8; box-shadow: 0 34px 34px -14px #0006; }
+.stand img { position: absolute; width: 105.72%; left: -2.86%; top: -2.03%; }
+.alas { position: absolute; height: 34px; border-radius: 8px; background: linear-gradient(#ffffffd0, #ffffff70); box-shadow: 0 16px 18px #0004; }
+.hp { position: absolute; width: 375px; height: 780px; border: 13px solid #17171a; border-radius: 50px; overflow: hidden; background: #fff; box-shadow: 0 30px 50px #0005; transform-origin: 0 0; box-sizing: content-box; }
+.hp iframe { width: 375px; height: 780px; border: 0; }
+.wa { position: absolute; background: #fff; border-radius: 26px 26px 26px 6px; padding: 26px 30px; font: 400 27px/1.42 'Figtree'; box-shadow: 0 14px 30px #0003; white-space: pre-line; }
+.catatan { position: absolute; left: 60px; bottom: 26px; font-size: 22px; font-weight: 400; }
+.kolom { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 44px; }
+.kartu { background: #fff; border-radius: 26px; padding: 34px 34px 38px; }
+.kartu h2 { font: 700 42px/1.1 'Gabarito'; margin-bottom: 20px; }
+.kartu ul { padding: 0; }
+.kartu li { margin: 0 0 15px 28px; font-size: 29px; font-weight: 400; }
+.kartu.gelap { background: #1b1a16; color: #fff; }
+ol.urut { list-style: none; padding: 0; margin-top: 40px; }
+ol.urut li { display: grid; grid-template-columns: 96px 1fr; align-items: center; padding: 42px 0; border-top: 3px solid #1b1a16; font-size: 38px; }
+ol.urut b { font: 800 66px/1 'Gabarito'; } ol.urut p { font-weight: 400; font-size: 31px; }
+</style></head><body>
+<section id="f1"><h1>Stand QR<br>untuk usahamu</h1><p class="sub">Scan, pilih menu, pesan lewat WhatsApp</p><div class="meja"></div>
+ <div class="alas" style="left:52px;top:950px;width:486px"></div><div class="stand" style="left:85px;top:366px"><img src="/output/stand-qr/foto/kopi-teras.png"></div>
+ <div class="hp" style="left:642px;top:330px;transform:scale(.88)"><iframe data-toko="kopi-teras" data-aksi="pilih"></iframe></div></section>
+<section id="f2"><h1 class="kecil">Pesanan masuk rapi ke WhatsApp toko</h1>
+ <div class="hp" style="left:60px;top:250px;transform:scale(.9)"><iframe data-toko="kopi-teras" data-aksi="ringkas"></iframe></div>
+ <div class="wa" style="left:500px;top:330px;width:520px">Halo Kopi Teras, saya mau pesan:
+
+- 2x Kopi Susu Teras (Rp36.000)
+- 1x Pisang Goreng (Rp15.000)
+
+Perkiraan total: Rp51.000
+
+Nama: Rina
+Nomor meja: 5
+Cara bayar: Bayar di kasir</div>
+ <p style="position:absolute;left:500px;top:880px;width:500px">Pembeli tidak perlu memasang aplikasi baru.</p></section>
+<section id="f3"><h1 class="kecil">Pilih gaya tokomu</h1><p class="sub">Nama toko dan isinya kami sesuaikan</p>
+ <div class="stand" style="width:300px;left:50px;top:330px"><img src="/output/stand-qr/foto/kopi-teras.png"></div><div class="stand" style="width:300px;left:390px;top:330px"><img src="/output/stand-qr/foto/laundry-kinclong.png"></div><div class="stand" style="width:300px;left:730px;top:330px"><img src="/output/stand-qr/foto/pangkas-jaya.png"></div>
+ <div style="position:absolute;left:50px;right:50px;top:800px;display:grid;grid-template-columns:repeat(3,300px);gap:40px;text-align:center"><p>Hijau<br><span style="font-weight:400;font-size:27px">kafe, warung, katering</span></p><p>Biru<br><span style="font-weight:400;font-size:27px">laundry, toko, jasa</span></p><p>Hitam<br><span style="font-weight:400;font-size:27px">barbershop, salon</span></p></div></section>
+<section id="f4"><h1 class="kecil" style="width:500px;font-size:62px">QRIS dan rekening tokomu bisa tampil</h1>
+ <p class="sub" style="width:480px">Uang langsung ke toko, tidak lewat kami.</p><p class="sub" style="width:470px;font-weight:400;font-size:29px">Pengecekan pembayaran dilakukan sendiri oleh toko.</p>
+ <div class="hp" style="left:592px;top:84px;transform:scale(1.08)"><iframe data-toko="pangkas-jaya" data-aksi="bayar"></iframe></div></section>
+<section id="f5"><h1 class="kecil">Harga berubah? QR tidak perlu dicetak ulang</h1>
+ <div class="kolom"><div class="kartu"><h2>Yang kamu dapat</h2><ul><li>Stand akrilik A6 dengan nama toko</li><li>Halaman toko aktif 1 tahun</li><li>Daftar harga sampai 30 item</li><li>Jam buka dan petunjuk arah</li><li>Pesanan lewat WhatsApp</li><li>Ubah harga 2 kali sebulan</li></ul></div>
+ <div class="kartu gelap"><h2>Belum termasuk</h2><ul><li>Konfirmasi lunas otomatis</li><li>Foto menu</li><li>Laporan penjualan dan stok</li></ul><p style="margin-top:34px;font-size:29px">Perpanjangan Rp49.000 per tahun, boleh tidak dilanjutkan.</p></div></div></section>
+<section id="f6"><h1 class="kecil">Cara pesan</h1><ol class="urut"><li><b>1</b><div>Checkout, pilih warna<p>Tulis nama toko di catatan pesanan</p></div></li><li><b>2</b><div>Isi data lewat chat<p>Daftar harga, jam buka, nomor WhatsApp, alamat</p></div></li><li><b>3</b><div>Cek contoh halamannya<p>Revisi sampai 2 kali sebelum dicetak</p></div></li><li><b>4</b><div>Stand dicetak dan dikirim<p>Kami scan dulu sebelum dikemas</p></div></li></ol></section>
+<script>
+const n = new URLSearchParams(location.search).get('n') || 1;
+const S = document.getElementById('f' + n); S.style.display = 'block';
+if (S.querySelector('.hp, .stand')) S.insertAdjacentHTML('beforeend', '<p class="catatan">Ilustrasi. Toko dan harga hanya contoh.</p>');
+S.querySelectorAll('iframe').forEach((f) => { f.onload = () => {
+  const d = f.contentDocument, $ = (s) => d.querySelector(s), t = d.querySelectorAll('[data-ubah="1"]');
+  $('.contoh').remove(); $('#status').textContent = 'Buka sampai 22.00'; $('#status').dataset.buka = true;
+  d.head.insertAdjacentHTML('beforeend', '<style>::-webkit-scrollbar{display:none}</style>');
+  t[0].click(); if (f.dataset.toko === 'kopi-teras') { t[0].click(); t[6].click(); }
+  if (f.dataset.aksi === 'pilih') return;
+  $('#bar').click(); $('[name=nama]').value = 'Rina'; $('[name=tanya]').value = f.dataset.toko === 'kopi-teras' ? '5' : 'Sabtu, 10.00';
+  d.activeElement.blur();
+  if (f.dataset.aksi === 'bayar') { d.querySelectorAll('[name=bayar]')[1].click(); $('.rinci img').loading = 'eager'; $('dialog').scrollTop = 9999; setTimeout(() => { $('dialog').scrollTop = 9999; }, 800); }
+}; f.src = '/toko/' + f.dataset.toko + '/'; });
+</script></body></html>
