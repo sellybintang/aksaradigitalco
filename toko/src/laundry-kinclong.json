@@ -1,0 +1,31 @@
+{
+  "contoh": true,
+  "nama": "Laundry Kinclong",
+  "jenis": "Laundry kiloan & satuan",
+  "sapaan": "Pilih layanan, kami jemput cucianmu.",
+  "gaya": "kotak",
+  "wa": "",
+  "alamat": "Jl. Contoh No. 8, Bekasi",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Alun-Alun+Kota+Bekasi",
+  "instagram": "",
+  "ulasan": "",
+  "zona": "Asia/Jakarta",
+  "jam": { "senin": "07.00-20.00", "selasa": "07.00-20.00", "rabu": "07.00-20.00", "kamis": "07.00-20.00", "jumat": "07.00-20.00", "sabtu": "07.00-20.00", "minggu": "tutup" },
+  "daftar": "Layanan",
+  "aksi": "Minta jemput",
+  "tanya": "Alamat penjemputan",
+  "ajakan": "Scan untuk lihat harga dan minta jemput",
+  "kategori": [
+    { "nama": "Kiloan", "isi": [
+      { "nama": "Cuci setrika", "harga": 8000, "satuan": "kg", "ket": "Selesai 2 hari" },
+      { "nama": "Cuci setrika kilat", "harga": 14000, "satuan": "kg", "ket": "Selesai 6 jam" },
+      { "nama": "Cuci lipat", "harga": 6000, "satuan": "kg", "ket": "Selesai 2 hari" }
+    ] },
+    { "nama": "Satuan", "isi": [
+      { "nama": "Bed cover", "harga": 30000, "satuan": "lembar" },
+      { "nama": "Jas atau kebaya", "harga": 35000, "satuan": "potong" },
+      { "nama": "Sepatu", "harga": 35000, "satuan": "pasang" },
+      { "nama": "Karpet", "harga": 15000, "satuan": "meter" }
+    ] }
+  ]
+}

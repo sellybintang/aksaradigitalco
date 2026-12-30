@@ -1,0 +1,30 @@
+{
+  "contoh": true,
+  "nama": "Pangkas Jaya",
+  "jenis": "Barbershop",
+  "sapaan": "Pilih potongan, datang sesuai jam.",
+  "gaya": "pangkas",
+  "wa": "",
+  "alamat": "Jl. Contoh No. 21, Bandung",
+  "maps": "https://www.google.com/maps/search/?api=1&query=Alun-Alun+Bandung",
+  "instagram": "",
+  "ulasan": "",
+  "zona": "Asia/Jakarta",
+  "jam": { "senin": "tutup", "selasa": "10.00-21.00", "rabu": "10.00-21.00", "kamis": "10.00-21.00", "jumat": "13.00-21.00", "sabtu": "09.00-22.00", "minggu": "09.00-22.00" },
+  "daftar": "Harga",
+  "aksi": "Booking",
+  "tanya": "Hari dan jam datang",
+  "ajakan": "Scan untuk lihat harga dan booking",
+  "kategori": [
+    { "nama": "Rambut", "isi": [
+      { "nama": "Potong dewasa", "harga": 35000, "ket": "Termasuk keramas dan pijat singkat" },
+      { "nama": "Potong anak", "harga": 25000, "ket": "Usia di bawah 10 tahun" },
+      { "nama": "Semir hitam", "harga": 50000 },
+      { "nama": "Creambath", "harga": 45000 }
+    ] },
+    { "nama": "Wajah", "isi": [
+      { "nama": "Cukur jenggot", "harga": 20000, "ket": "Handuk hangat" },
+      { "nama": "Rapikan kumis", "harga": 10000 }
+    ] }
+  ]
+}

@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Laundry Kinclong: Layanan &amp; jam buka</title>
+<meta name="description" content="Laundry kiloan &amp; satuan. Jl. Contoh No. 8, Bekasi">
+<meta property="og:title" content="Laundry Kinclong">
+<meta property="og:description" content="Laundry kiloan &amp; satuan. Jl. Contoh No. 8, Bekasi">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../gaya.css">
+</head>
+<body class="g-kotak">
+<p class="contoh">Halaman contoh. Toko dan harganya bukan sungguhan.</p>
+<header class="kepala"><div class="lebar"><div class="papan">
+<p class="jenis">Laundry kiloan &amp; satuan</p>
+<h1>Laundry Kinclong</h1>
+<p class="sapaan">Pilih layanan, kami jemput cucianmu.</p>
+<p id="status">Lihat jam buka di bawah</p>
+</div></div></header>
+<nav class="tautan lebar" aria-label="Tautan toko"><a href="https://www.google.com/maps/search/?api=1&amp;query=Alun-Alun+Kota+Bekasi" target="_blank" rel="noopener">Petunjuk arah</a></nav>
+<nav class="pilah" aria-label="Layanan"><div class="lebar"><a href="#k0">Kiloan</a><a href="#k1">Satuan</a></div></nav>
+<main class="isi lebar">
+<section id="k0"><h2>Kiloan</h2><ul><li data-i="0"><div><h3>Cuci setrika</h3><p class="ket">Selesai 2 hari</p><p class="harga">Rp8.000 <small>per kg</small></p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Cuci setrika">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Cuci setrika">+</button></div></li><li data-i="1"><div><h3>Cuci setrika kilat</h3><p class="ket">Selesai 6 jam</p><p class="harga">Rp14.000 <small>per kg</small></p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Cuci setrika kilat">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Cuci setrika kilat">+</button></div></li><li data-i="2"><div><h3>Cuci lipat</h3><p class="ket">Selesai 2 hari</p><p class="harga">Rp6.000 <small>per kg</small></p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Cuci lipat">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Cuci lipat">+</button></div></li></ul></section>
+<section id="k1"><h2>Satuan</h2><ul><li data-i="3"><div><h3>Bed cover</h3><p class="harga">Rp30.000 <small>per lembar</small></p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Bed cover">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Bed cover">+</button></div></li><li data-i="4"><div><h3>Jas atau kebaya</h3><p class="harga">Rp35.000 <small>per potong</small></p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Jas atau kebaya">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Jas atau kebaya">+</button></div></li><li data-i="5"><div><h3>Sepatu</h3><p class="harga">Rp35.000 <small>per pasang</small></p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Sepatu">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Sepatu">+</button></div></li><li data-i="6"><div><h3>Karpet</h3><p class="harga">Rp15.000 <small>per meter</small></p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Karpet">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Karpet">+</button></div></li></ul></section>
+</main>
+<footer class="info lebar">
+<h2>Jam buka</h2>
+<p>Jl. Contoh No. 8, Bekasi</p>
+<table class="jam"><tbody><tr data-hari="senin"><th scope="row">senin</th><td>07.00 – 20.00</td></tr><tr data-hari="selasa"><th scope="row">selasa</th><td>07.00 – 20.00</td></tr><tr data-hari="rabu"><th scope="row">rabu</th><td>07.00 – 20.00</td></tr><tr data-hari="kamis"><th scope="row">kamis</th><td>07.00 – 20.00</td></tr><tr data-hari="jumat"><th scope="row">jumat</th><td>07.00 – 20.00</td></tr><tr data-hari="sabtu"><th scope="row">sabtu</th><td>07.00 – 20.00</td></tr><tr data-hari="minggu"><th scope="row">minggu</th><td>tutup</td></tr></tbody></table>
+</footer>
+<button id="bar" type="button" hidden><span id="bar-isi"></span><span>Minta jemput</span><span id="bar-total"></span></button>
+<dialog id="ringkas" aria-labelledby="ringkas-judul">
+<h2 id="ringkas-judul">Minta jemput</h2>
+<ul id="ringkas-isi"></ul>
+<p class="jumlah"><span>Perkiraan total</span><span id="ringkas-total"></span></p>
+<form id="kirim">
+<label>Nama<input name="nama" autocomplete="name" maxlength="60" required></label>
+<label>Alamat penjemputan<input name="tanya" maxlength="160" required></label>
+<label>Catatan (boleh kosong)<textarea name="catatan" rows="2" maxlength="300"></textarea></label>
+<div class="tombol"><button type="button" id="batal">Kembali</button><button type="submit">Kirim lewat WhatsApp</button></div>
+</form>
+</dialog>
+<script type="application/json" id="data-toko">{"nama":"Laundry Kinclong","wa":"","zona":"Asia/Jakarta","jam":{"senin":"07.00-20.00","selasa":"07.00-20.00","rabu":"07.00-20.00","kamis":"07.00-20.00","jumat":"07.00-20.00","sabtu":"07.00-20.00","minggu":"tutup"},"aksi":"Minta jemput","tanya":"Alamat penjemputan","kategori":[{"nama":"Kiloan","isi":[{"nama":"Cuci setrika","harga":8000,"satuan":"kg","ket":"Selesai 2 hari"},{"nama":"Cuci setrika kilat","harga":14000,"satuan":"kg","ket":"Selesai 6 jam"},{"nama":"Cuci lipat","harga":6000,"satuan":"kg","ket":"Selesai 2 hari"}]},{"nama":"Satuan","isi":[{"nama":"Bed cover","harga":30000,"satuan":"lembar"},{"nama":"Jas atau kebaya","harga":35000,"satuan":"potong"},{"nama":"Sepatu","harga":35000,"satuan":"pasang"},{"nama":"Karpet","harga":15000,"satuan":"meter"}]}]}</script>
+<script src="../toko.js"></script>
+</body>
+</html>

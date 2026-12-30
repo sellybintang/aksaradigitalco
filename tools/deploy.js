@@ -11,7 +11,7 @@ const path = require('path');
 const ROOT = path.resolve(__dirname, '..');
 const DIST = path.join(ROOT, '.dist');
 const PROJECT = process.env.CF_PROJECT || 'aksaradigitalco';
-const IKUT = ['index.html', 'config.js', 'core', 'themes', 'assets', 'demo-data',
+const IKUT = ['index.html', 'config.js', 'core', 'themes', 'assets', 'demo-data', 'toko',
   // produk digital: hanya halaman aplikasinya (isi topik ada di Apps Script, bukan di repo)
   'produk-ai/parenting-islami/index.html',
   'produk-ai/teman-pengantin/index.html', 'produk-ai/teman-pengantin/app.js', 'produk-ai/teman-pengantin/app.css',

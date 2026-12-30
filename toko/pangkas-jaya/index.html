@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pangkas Jaya: Harga &amp; jam buka</title>
+<meta name="description" content="Barbershop. Jl. Contoh No. 21, Bandung">
+<meta property="og:title" content="Pangkas Jaya">
+<meta property="og:description" content="Barbershop. Jl. Contoh No. 21, Bandung">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@800;900&family=Figtree:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="../gaya.css">
+</head>
+<body class="g-pangkas">
+<p class="contoh">Halaman contoh. Toko dan harganya bukan sungguhan.</p>
+<header class="kepala"><div class="lebar"><div class="papan">
+<p class="jenis">Barbershop</p>
+<h1>Pangkas Jaya</h1>
+<p class="sapaan">Pilih potongan, datang sesuai jam.</p>
+<p id="status">Lihat jam buka di bawah</p>
+</div></div></header>
+<nav class="tautan lebar" aria-label="Tautan toko"><a href="https://www.google.com/maps/search/?api=1&amp;query=Alun-Alun+Bandung" target="_blank" rel="noopener">Petunjuk arah</a></nav>
+<nav class="pilah" aria-label="Harga"><div class="lebar"><a href="#k0">Rambut</a><a href="#k1">Wajah</a></div></nav>
+<main class="isi lebar">
+<section id="k0"><h2>Rambut</h2><ul><li data-i="0"><div><h3>Potong dewasa</h3><p class="ket">Termasuk keramas dan pijat singkat</p><p class="harga">Rp35.000</p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Potong dewasa">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Potong dewasa">+</button></div></li><li data-i="1"><div><h3>Potong anak</h3><p class="ket">Usia di bawah 10 tahun</p><p class="harga">Rp25.000</p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Potong anak">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Potong anak">+</button></div></li><li data-i="2"><div><h3>Semir hitam</h3><p class="harga">Rp50.000</p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Semir hitam">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Semir hitam">+</button></div></li><li data-i="3"><div><h3>Creambath</h3><p class="harga">Rp45.000</p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Creambath">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Creambath">+</button></div></li></ul></section>
+<section id="k1"><h2>Wajah</h2><ul><li data-i="4"><div><h3>Cukur jenggot</h3><p class="ket">Handuk hangat</p><p class="harga">Rp20.000</p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Cukur jenggot">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Cukur jenggot">+</button></div></li><li data-i="5"><div><h3>Rapikan kumis</h3><p class="harga">Rp10.000</p></div><div class="atur"><button type="button" data-ubah="-1" aria-label="Kurangi Rapikan kumis">−</button><output aria-live="polite"></output><button type="button" data-ubah="1" aria-label="Tambah Rapikan kumis">+</button></div></li></ul></section>
+</main>
+<footer class="info lebar">
+<h2>Jam buka</h2>
+<p>Jl. Contoh No. 21, Bandung</p>
+<table class="jam"><tbody><tr data-hari="senin"><th scope="row">senin</th><td>tutup</td></tr><tr data-hari="selasa"><th scope="row">selasa</th><td>10.00 – 21.00</td></tr><tr data-hari="rabu"><th scope="row">rabu</th><td>10.00 – 21.00</td></tr><tr data-hari="kamis"><th scope="row">kamis</th><td>10.00 – 21.00</td></tr><tr data-hari="jumat"><th scope="row">jumat</th><td>13.00 – 21.00</td></tr><tr data-hari="sabtu"><th scope="row">sabtu</th><td>09.00 – 22.00</td></tr><tr data-hari="minggu"><th scope="row">minggu</th><td>09.00 – 22.00</td></tr></tbody></table>
+</footer>
+<button id="bar" type="button" hidden><span id="bar-isi"></span><span>Booking</span><span id="bar-total"></span></button>
+<dialog id="ringkas" aria-labelledby="ringkas-judul">
+<h2 id="ringkas-judul">Booking</h2>
+<ul id="ringkas-isi"></ul>
+<p class="jumlah"><span>Perkiraan total</span><span id="ringkas-total"></span></p>
+<form id="kirim">
+<label>Nama<input name="nama" autocomplete="name" maxlength="60" required></label>
+<label>Hari dan jam datang<input name="tanya" maxlength="160" required></label>
+<label>Catatan (boleh kosong)<textarea name="catatan" rows="2" maxlength="300"></textarea></label>
+<div class="tombol"><button type="button" id="batal">Kembali</button><button type="submit">Kirim lewat WhatsApp</button></div>
+</form>
+</dialog>
+<script type="application/json" id="data-toko">{"nama":"Pangkas Jaya","wa":"","zona":"Asia/Jakarta","jam":{"senin":"tutup","selasa":"10.00-21.00","rabu":"10.00-21.00","kamis":"10.00-21.00","jumat":"13.00-21.00","sabtu":"09.00-22.00","minggu":"09.00-22.00"},"aksi":"Booking","tanya":"Hari dan jam datang","kategori":[{"nama":"Rambut","isi":[{"nama":"Potong dewasa","harga":35000,"ket":"Termasuk keramas dan pijat singkat"},{"nama":"Potong anak","harga":25000,"ket":"Usia di bawah 10 tahun"},{"nama":"Semir hitam","harga":50000},{"nama":"Creambath","harga":45000}]},{"nama":"Wajah","isi":[{"nama":"Cukur jenggot","harga":20000,"ket":"Handuk hangat"},{"nama":"Rapikan kumis","harga":10000}]}]}</script>
+<script src="../toko.js"></script>
+</body>
+</html>
